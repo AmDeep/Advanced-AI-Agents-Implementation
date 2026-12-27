@@ -1,0 +1,20 @@
+{
+  "forgotten": [],
+  "reference_tasks": 2,
+  "replay_sample": [
+    [
+      "sorting",
+      "sort ascending"
+    ],
+    [
+      "search",
+      "binary search"
+    ]
+  ],
+  "replay_size": 3,
+  "retained": [
+    "addition",
+    "multiplication"
+  ],
+  "retention": 1.0
+}

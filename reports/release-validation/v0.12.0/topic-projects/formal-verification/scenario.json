@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for formal-verification.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "formal-verification",
+  "workflow_name": "formal-verification-model-checking",
+  "workflow_version": "1.0.0"
+}

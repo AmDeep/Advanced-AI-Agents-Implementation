@@ -1,0 +1,13 @@
+{
+  "checkpoint_state": {
+    "cursor": 42
+  },
+  "idempotent_result": [
+    "committed",
+    "committed"
+  ],
+  "operation_executions": 1,
+  "resume_skips_completed_step": true,
+  "retry_attempts": 3,
+  "retry_result": "recovered"
+}

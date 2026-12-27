@@ -1,0 +1,44 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "model",
+    "verify"
+  ],
+  "duration_ms": 15.849,
+  "errors": {},
+  "event_count": 6,
+  "outputs": {
+    "model": {
+      "counterexample": [
+        "bypass_approval",
+        "VIOLATION: terminal_requires_approval"
+      ],
+      "safe_model": {
+        "counterexample": null,
+        "detail": "All 5 reachable states satisfy all invariants",
+        "passed": true,
+        "visited_states": 5
+      },
+      "safe_visited_states": 5,
+      "unsafe_model": {
+        "counterexample": [
+          "bypass_approval",
+          "VIOLATION: terminal_requires_approval"
+        ],
+        "detail": "completed state must have approval evidence",
+        "passed": false,
+        "visited_states": 2
+      }
+    },
+    "verify": {
+      "criteria": {
+        "safe_model_holds": true,
+        "unsafe_policy_counterexample_found": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "0d4cf2db02974bc5854de70201faefaa",
+  "workflow_name": "formal-verification-model-checking"
+}

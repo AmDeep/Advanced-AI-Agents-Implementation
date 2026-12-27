@@ -1,0 +1,9 @@
+{
+  "criteria": {
+    "compilation": true,
+    "manifest": true,
+    "multi_file_package": true,
+    "unit_tests": true
+  },
+  "passed": true
+}

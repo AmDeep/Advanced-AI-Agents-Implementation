@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "output_bounded": true,
+      "safe_code_runs": true,
+      "timeout_enforced": true
+    },
+    "passed": true,
+    "runtime_boundary": "Best-effort local process limits only; not a hardened security boundary for hostile code."
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "run_examples",
+    "verify"
+  ],
+  "duration_ms": 337.05,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 6,
+    "head_hash": "6aeb4dd8adf613ff2475b721547fac4d4316334d6e6b08a98186b9872467cec6",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "c37f6f02f12744639858c51532437a04"
+  },
+  "output_dir": ".",
+  "project_slug": "agent-sandboxes",
+  "run_id": "c37f6f02f12744639858c51532437a04",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:04.536925+00:00",
+  "status": "passed",
+  "workflow_name": "agent-sandbox-resource-boundaries"
+}

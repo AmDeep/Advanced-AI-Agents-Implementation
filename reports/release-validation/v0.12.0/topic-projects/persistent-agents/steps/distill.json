@@ -1,0 +1,14 @@
+{
+  "candidate_count": 1,
+  "candidates": [
+    {
+      "confidence": 0.667,
+      "requires_human_review": true,
+      "source_record_ids": [
+        1,
+        2
+      ],
+      "text": "Customer prefers concise project updates."
+    }
+  ]
+}

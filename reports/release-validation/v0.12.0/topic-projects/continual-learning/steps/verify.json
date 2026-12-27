@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "new_capability_added": true,
+    "no_reference_forgetting": true,
+    "rehearsal_buffer_bounded": true
+  },
+  "passed": true
+}

@@ -1,0 +1,14 @@
+{
+  "budget": 50,
+  "estimated_tokens": 47,
+  "included_ids": [
+    "goal",
+    "policy",
+    "evidence"
+  ],
+  "omitted_ids": [
+    "old-log",
+    "preference"
+  ],
+  "protected_preserved": true
+}

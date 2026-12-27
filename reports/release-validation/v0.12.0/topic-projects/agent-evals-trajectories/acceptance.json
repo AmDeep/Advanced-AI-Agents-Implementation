@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "all_reference_cases_pass": true,
+    "repeatable_trials": true,
+    "uncertainty_reported": true
+  },
+  "passed": true
+}

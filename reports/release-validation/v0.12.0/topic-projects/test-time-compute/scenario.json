@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for test-time-compute.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "test-time-compute",
+  "workflow_name": "test-time-compute-adaptive-search",
+  "workflow_version": "1.0.0"
+}

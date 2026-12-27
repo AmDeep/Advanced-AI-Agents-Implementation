@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for agent-evals-trajectories.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "agent-evals-trajectories",
+  "workflow_name": "agent-evaluations-trajectory-grading",
+  "workflow_version": "1.0.0"
+}

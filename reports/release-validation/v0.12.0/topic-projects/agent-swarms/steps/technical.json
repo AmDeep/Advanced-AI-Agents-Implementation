@@ -1,0 +1,9 @@
+{
+  "agent": "technical-analyst",
+  "checks": [
+    "connection saturation",
+    "pool wait time"
+  ],
+  "confidence": 0.78,
+  "hypothesis": "database connection pool exhaustion"
+}

@@ -1,0 +1,7 @@
+{
+  "checkpoint_path": "long_horizon.sqlite3",
+  "recovered": {
+    "artifact": "part-1.json",
+    "completed_units": 1
+  }
+}

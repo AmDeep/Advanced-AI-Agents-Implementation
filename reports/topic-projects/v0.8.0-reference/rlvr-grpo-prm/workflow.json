@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "rlvr-grpo-process-reward-model",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "train"
+    },
+    {
+      "depends_on": [
+        "train"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "process_reward"
+    },
+    {
+      "depends_on": [
+        "process_reward"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

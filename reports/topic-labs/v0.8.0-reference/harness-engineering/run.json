@@ -1,0 +1,20 @@
+{
+  "demo": "harness",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Run an agent through a controlled harness that owns budgets, context assembly, tool mediation, observability, stop conditions and reproducibility.",
+  "provider": "deterministic/offline",
+  "run_id": "c41058db-474c-41ad-aa75-c7676f0b9e20",
+  "runtime_ms": 0.152,
+  "scenario_path": "examples/topic-labs/13-harness-engineering/scenario.json",
+  "schema_version": "1.0",
+  "slug": "harness-engineering",
+  "status": "passed",
+  "title": "Harness engineering",
+  "topic_id": "T13"
+}

@@ -1,0 +1,10 @@
+{
+  "desktop_seed": "report-preview-demo",
+  "initial_observation": {
+    "clicks": 0,
+    "title": "Demo Browser",
+    "typed": "",
+    "url": "https://example.test",
+    "visible_text": "Welcome. Search field: agent systems. Button: Open report."
+  }
+}

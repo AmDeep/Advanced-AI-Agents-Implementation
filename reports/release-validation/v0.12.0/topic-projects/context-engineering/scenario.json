@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for context-engineering.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "context-engineering",
+  "workflow_name": "context-engineering-evidence-compaction",
+  "workflow_version": "1.0.0"
+}

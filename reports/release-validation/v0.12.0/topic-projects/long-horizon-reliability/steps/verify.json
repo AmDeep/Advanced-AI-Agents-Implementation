@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "checkpoint_recovered": true,
+    "idempotent_replay": true,
+    "transient_retry": true
+  },
+  "passed": true
+}

@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "accepted"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "compile_ok"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "execution_ok"
+    }
+  ],
+  "passed": true,
+  "passed_count": 3,
+  "slug": "software-factories",
+  "topic_id": "T12",
+  "total_count": 3
+}

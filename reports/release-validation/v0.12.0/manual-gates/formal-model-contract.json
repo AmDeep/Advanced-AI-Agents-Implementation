@@ -1,0 +1,15 @@
+{
+  "models_checked": [
+    {
+      "model": "formal/AgentQueue.tla",
+      "config": "formal/AgentQueue.cfg"
+    },
+    {
+      "model": "formal/AgentTaskLifecycle.tla",
+      "config": "formal/AgentTaskLifecycle.cfg"
+    }
+  ],
+  "passed": true,
+  "issues": [],
+  "evidence_boundary": "static artifact contract only; TLC/model-checker execution is not implied"
+}

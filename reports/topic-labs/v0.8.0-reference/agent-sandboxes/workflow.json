@@ -1,0 +1,67 @@
+{
+  "controls": [
+    "Use Firecracker microVMs, gVisor or a sandbox service for hostile code.",
+    "Apply egress allowlists, non-root identity, read-only mounts and quotas.",
+    "Test escape, denial-of-service and cleanup scenarios independently."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "A subprocess is not a security boundary.",
+    "Network access, inherited credentials or host mounts can expose the host.",
+    "Output flooding and process trees can exhaust resources."
+  ],
+  "implementation_files": [
+    "src/agentlab/sandbox.py"
+  ],
+  "objective": "Execute a controlled code sample in a temporary workspace, enforce time/output/resource budgets, test timeout behavior, and document the boundary between a process harness and hardened isolation.",
+  "runtime_boundary": "Subprocess controls are best-effort and are not a hostile-code isolation boundary; use hardened microVMs or equivalent isolation for untrusted code.",
+  "schema_version": "1.0",
+  "slug": "agent-sandboxes",
+  "test_files": [
+    "tests/test_runtime_sandbox_cua.py"
+  ],
+  "topic_id": "T07",
+  "workflow_steps": [
+    {
+      "description": "Create a per-task ephemeral workspace.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Pass only declared files and environment values.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Execute in a child process with explicit timeout and output ceilings.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Capture exit status, stdout/stderr, timeout and resource-limit metadata.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Destroy the workspace and verify cleanup.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "For untrusted workloads, delegate to a hardened VM/container sandbox with network and syscall policy.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

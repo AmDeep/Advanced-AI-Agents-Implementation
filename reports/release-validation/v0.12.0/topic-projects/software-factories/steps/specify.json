@@ -1,0 +1,13 @@
+{
+  "forbidden": [
+    "absolute paths",
+    "undeclared dependencies"
+  ],
+  "name": "generated-metrics-service",
+  "requirements": [
+    "pure Python",
+    "CSV input",
+    "JSON output",
+    "unit tests"
+  ]
+}

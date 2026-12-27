@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "terminated"
+    },
+    {
+      "actual": 5,
+      "expected": 10,
+      "operator": "lte",
+      "passed": true,
+      "path": "steps"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "graph-loop-engineering",
+  "topic_id": "T15",
+  "total_count": 2
+}

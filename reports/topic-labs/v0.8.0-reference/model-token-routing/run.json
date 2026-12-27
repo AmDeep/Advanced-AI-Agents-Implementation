@@ -1,0 +1,20 @@
+{
+  "demo": "model-routing",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Route a reasoning task to a compatible provider/model by capability, context capacity, estimated token usage and a hard cost ceiling.",
+  "provider": "deterministic/offline",
+  "run_id": "32d8435c-f3a5-4e6c-99a0-a0adf594c3a4",
+  "runtime_ms": 0.176,
+  "scenario_path": "examples/topic-labs/19-model-token-routing/scenario.json",
+  "schema_version": "1.0",
+  "slug": "model-token-routing",
+  "status": "passed",
+  "title": "Model and token routing",
+  "topic_id": "T19"
+}

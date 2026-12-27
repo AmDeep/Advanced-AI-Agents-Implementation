@@ -1,0 +1,113 @@
+{
+  "after": {
+    "correct": 0.9999148162177706,
+    "incorrect": 8.518378222943985e-05
+  },
+  "before": {
+    "correct": 0.5,
+    "incorrect": 0.5
+  },
+  "correct_action_probability_increased": true,
+  "mean_kl_to_reference": 0.5422617140923668,
+  "note": "GRPO-inspired synthetic categorical policy; no neural model weights were trained",
+  "process_reward_score": 0.62,
+  "training_log": [
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.07131278461913015,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.2241728188076644,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.3815681271217085,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.505248174686535,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.5875481360132424,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6365709612031171,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6637766896353379,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6782211636844365,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6856755662943305,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6894492136825516,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6913331645792254,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    },
+    {
+      "clipped_samples": 0,
+      "group_size": 2,
+      "kl_to_reference": 0.6922637687811215,
+      "mean_group_advantage": 0.0,
+      "reward_mean": 0.5,
+      "reward_std": 0.5
+    }
+  ],
+  "training_steps": 12
+}

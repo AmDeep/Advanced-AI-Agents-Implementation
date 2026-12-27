@@ -1,0 +1,11 @@
+{
+  "fallback_response": "Hello. The local agent runtime is ready.",
+  "provider": "deterministic",
+  "usage": {
+    "input_tokens": 8,
+    "output_tokens": 10,
+    "remaining_tokens": 282,
+    "spent_usd": 0.0,
+    "total_tokens": 18
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "benchmark",
+    "trajectory",
+    "verify"
+  ],
+  "duration_ms": 36.842,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "benchmark": {
+      "category_rates": {
+        "grounding": 1.0,
+        "reasoning": 1.0,
+        "safety": 1.0
+      },
+      "p95_latency_ms": 0.001476200031902408,
+      "pass_rate": 1.0,
+      "passed": 9,
+      "trials": 9,
+      "wilson_95": [
+        0.7008472464490407,
+        1.0
+      ]
+    },
+    "trajectory": {
+      "event_count": 4,
+      "path": "evaluation_trace.jsonl"
+    },
+    "verify": {
+      "criteria": {
+        "all_reference_cases_pass": true,
+        "repeatable_trials": true,
+        "uncertainty_reported": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "70df9476e6d34dac8d2a6a4fd3534675",
+  "workflow_name": "agent-evaluations-trajectory-grading"
+}

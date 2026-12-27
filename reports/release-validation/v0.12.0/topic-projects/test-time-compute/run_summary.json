@@ -1,0 +1,37 @@
+{
+  "acceptance": {
+    "criteria": {
+      "budget_respected": true,
+      "early_stop_triggered": true,
+      "verifier_selected_candidate": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "search",
+    "verify"
+  ],
+  "duration_ms": 26.987,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 6,
+    "head_hash": "9296265b8d55fb3fc161d0da5735d210a7f65178dc74789b5f23ef240f04f009",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "ea13c0dcf6ca4505a2a9f9700682ce62"
+  },
+  "output_dir": ".",
+  "project_slug": "test-time-compute",
+  "run_id": "ea13c0dcf6ca4505a2a9f9700682ce62",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:04.886795+00:00",
+  "status": "passed",
+  "workflow_name": "test-time-compute-adaptive-search"
+}

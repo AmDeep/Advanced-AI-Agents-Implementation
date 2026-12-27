@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for harness-engineering.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "harness-engineering",
+  "workflow_name": "agent-harness-policy-and-observability",
+  "workflow_version": "1.0.0"
+}

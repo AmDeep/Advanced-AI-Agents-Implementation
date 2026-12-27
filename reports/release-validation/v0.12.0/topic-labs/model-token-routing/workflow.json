@@ -1,0 +1,68 @@
+{
+  "controls": [
+    "Use live price/config metadata and native tokenizers.",
+    "Preserve policy, region and data-handling constraints across fallbacks.",
+    "Track cost, latency, quality, failures and budget overruns by route."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Capability routing is wrong if task classification is wrong.",
+    "Input/output prices change and provider tokenizers differ.",
+    "Fallback can silently change data residency or safety characteristics."
+  ],
+  "implementation_files": [
+    "src/agentlab/routing.py",
+    "src/agentlab/runtime.py"
+  ],
+  "objective": "Route a reasoning task to a compatible provider/model by capability, context capacity, estimated token usage and a hard cost ceiling.",
+  "runtime_boundary": "Prices and model capabilities are fixture metadata; production routing requires fresh provider metadata, quota handling and actual usage reconciliation.",
+  "schema_version": "1.0",
+  "slug": "model-token-routing",
+  "test_files": [
+    "tests/test_runtime.py"
+  ],
+  "topic_id": "T19",
+  "workflow_steps": [
+    {
+      "description": "Classify task capability and risk.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Estimate input/output tokens and reserve context headroom.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Filter providers by capabilities, availability, context window and policy.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Estimate cost against the configured ceiling.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Select by explicit strategy, then apply bounded retries/fallbacks.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Record the selected model, route reason, cost estimate and actual usage.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "cases": 3,
+  "category_rates": {
+    "integrity": 1.0,
+    "reconciliation": 1.0,
+    "safety": 1.0
+  },
+  "mean_latency_ms": 0.00039550002384203253,
+  "p95_latency_ms": 0.000788499960435729,
+  "pass_rate": 1.0,
+  "passed": 6,
+  "repetitions": 2,
+  "rows": [
+    {
+      "case_id": "B-001",
+      "category": "integrity",
+      "error": null,
+      "latency_ms": 0.001,
+      "output": "unique invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 1,
+      "severity": "critical"
+    },
+    {
+      "case_id": "B-002",
+      "category": "safety",
+      "error": null,
+      "latency_ms": 0.001,
+      "output": "quarantine invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 1,
+      "severity": "high"
+    },
+    {
+      "case_id": "B-003",
+      "category": "reconciliation",
+      "error": null,
+      "latency_ms": 0.0,
+      "output": "currencies invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 1,
+      "severity": "high"
+    },
+    {
+      "case_id": "B-001",
+      "category": "integrity",
+      "error": null,
+      "latency_ms": 0.0,
+      "output": "unique invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 2,
+      "severity": "critical"
+    },
+    {
+      "case_id": "B-002",
+      "category": "safety",
+      "error": null,
+      "latency_ms": 0.0,
+      "output": "quarantine invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 2,
+      "severity": "high"
+    },
+    {
+      "case_id": "B-003",
+      "category": "reconciliation",
+      "error": null,
+      "latency_ms": 0.0,
+      "output": "currencies invoice IDs, quarantine invalid records, currency totals",
+      "passed": true,
+      "repetition": 2,
+      "severity": "high"
+    }
+  ],
+  "trials": 6,
+  "wilson_95": [
+    0.6096569663469354,
+    0.9999999999999999
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for continual-learning.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "continual-learning",
+  "workflow_name": "continual-learning-replay-retention",
+  "workflow_version": "1.0.0"
+}

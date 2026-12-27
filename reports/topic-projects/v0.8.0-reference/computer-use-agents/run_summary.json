@@ -1,0 +1,39 @@
+{
+  "acceptance": {
+    "criteria": {
+      "bounded_action_count": true,
+      "goal_state_reached": true,
+      "postcondition_observed": true
+    },
+    "passed": true,
+    "runtime_boundary": "Mock desktop only; does not operate a real browser or host desktop."
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "observe",
+    "act",
+    "verify"
+  ],
+  "duration_ms": 27.26,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "df82a46d184324e4dcad3f5c8b27f3192c387a6370ae935a0b3186ae680a9f93",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "34a209ea1a184d099ea0168646829adb"
+  },
+  "output_dir": ".",
+  "project_slug": "computer-use-agents",
+  "run_id": "34a209ea1a184d099ea0168646829adb",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:58.897525+00:00",
+  "status": "passed",
+  "workflow_name": "computer-use-observe-act-verify"
+}

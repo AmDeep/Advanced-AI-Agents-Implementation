@@ -1,0 +1,24 @@
+{
+  "accepted": true,
+  "artifact": "counter.py",
+  "compile_ok": true,
+  "execution_ok": true,
+  "gates": [
+    {
+      "errors": [],
+      "gate": "brief-validation",
+      "passed": true
+    },
+    {
+      "detail": "AST parsed successfully",
+      "gate": "syntax-compile",
+      "passed": true
+    },
+    {
+      "detail": "{'count': 4, 'total': 20, 'mean': 5.0}",
+      "gate": "acceptance-execution",
+      "passed": true
+    }
+  ],
+  "output": "{'count': 4, 'total': 20, 'mean': 5.0}"
+}

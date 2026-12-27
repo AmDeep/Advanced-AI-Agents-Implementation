@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "capability_match": true,
+    "cost_within_ceiling": true,
+    "fallback_budgeted": true
+  },
+  "passed": true
+}

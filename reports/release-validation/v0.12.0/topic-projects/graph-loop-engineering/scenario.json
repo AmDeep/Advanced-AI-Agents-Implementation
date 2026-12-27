@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for graph-loop-engineering.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "graph-loop-engineering",
+  "workflow_name": "graph-loop-quality-convergence",
+  "workflow_version": "1.0.0"
+}

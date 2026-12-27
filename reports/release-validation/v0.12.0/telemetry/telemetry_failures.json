@@ -1,0 +1,50 @@
+[
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 1,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 2,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 3,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 4,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 5,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 6,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 7,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  },
+  {
+    "error": "OSError: simulated collector outage",
+    "sequence": 8,
+    "sink": "IntermittentCollector",
+    "workflow_id": "telemetry-example-001"
+  }
+]

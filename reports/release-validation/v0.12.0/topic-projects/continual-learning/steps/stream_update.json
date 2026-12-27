@@ -1,0 +1,33 @@
+{
+  "model_version": "rule-memory-v2",
+  "new_task_learned": "require exact action-bound approval before destructive actions",
+  "replay_examples": [
+    [
+      "ticket_triage",
+      "classify urgency and route to owner"
+    ],
+    [
+      "incident_summary",
+      "summarize impact and verified mitigations"
+    ],
+    [
+      "invoice_check",
+      "validate invoice identifiers and totals"
+    ],
+    [
+      "new_policy_check",
+      "require exact action-bound approval before destructive actions"
+    ]
+  ],
+  "retention": {
+    "forgotten": [],
+    "reference_tasks": 3,
+    "replay_size": 4,
+    "retained": [
+      "incident_summary",
+      "invoice_check",
+      "ticket_triage"
+    ],
+    "retention": 1.0
+  }
+}

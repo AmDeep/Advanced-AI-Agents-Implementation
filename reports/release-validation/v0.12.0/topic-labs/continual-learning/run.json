@@ -1,0 +1,20 @@
+{
+  "demo": "continual-learning",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Introduce new tasks over time, preserve a bounded replay buffer, measure retention on prior tasks and detect forgetting instead of reporting only new-task performance.",
+  "provider": "deterministic/offline",
+  "run_id": "204d4ccf-2afc-465b-9e88-4e836cb72966",
+  "runtime_ms": 0.328,
+  "scenario_path": "examples/topic-labs/11-continual-learning/scenario.json",
+  "schema_version": "1.0",
+  "slug": "continual-learning",
+  "status": "passed",
+  "title": "Continual learning for agents",
+  "topic_id": "T11"
+}

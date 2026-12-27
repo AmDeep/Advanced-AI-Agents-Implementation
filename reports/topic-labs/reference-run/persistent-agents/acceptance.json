@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "reopened_store"
+    },
+    {
+      "actual": 4,
+      "expected": 1,
+      "operator": "gte",
+      "passed": true,
+      "path": "records_recovered"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "remembered_rule_in_prompt"
+    }
+  ],
+  "passed": true,
+  "passed_count": 3,
+  "slug": "persistent-agents",
+  "topic_id": "T02",
+  "total_count": 3
+}

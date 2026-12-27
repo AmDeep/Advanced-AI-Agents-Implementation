@@ -1,0 +1,68 @@
+{
+  "controls": [
+    "Use held-out verifier tests and adversarial reward-hacking cases.",
+    "Track reward-model precision/recall and false-positive costs.",
+    "Use a framework such as TRL or verl for actual neural model post-training."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Heuristic step rewards are not learned PRMs.",
+    "Reward hacking can optimize a proxy instead of task success.",
+    "Small categorical updates do not reproduce token-level distributed GRPO."
+  ],
+  "implementation_files": [
+    "src/agentlab/learning.py"
+  ],
+  "objective": "Use verifiable rewards for a toy categorical policy update, compare rollouts within a group, inspect intermediate-step reward scores, and report the strict boundary between algorithmic illustration and model training.",
+  "runtime_boundary": "The trainer is a synthetic categorical-policy demonstration; it does not train neural network weights or reproduce large-model RLVR.",
+  "schema_version": "1.0",
+  "slug": "rlvr-grpo-prm",
+  "test_files": [
+    "tests/test_benchmark_learning.py",
+    "tests/test_safety_learning.py"
+  ],
+  "topic_id": "T10",
+  "workflow_steps": [
+    {
+      "description": "Define tasks with executable answer verification.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Sample a group of rollouts per prompt.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Compute group-relative advantages from rewards.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Apply a clipped policy-ratio objective and reference-policy KL control in the toy parameterization.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Score intermediate steps with a transparent PRM heuristic and calibration labels.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Track reward, KL, clipping, policy entropy and failure categories.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

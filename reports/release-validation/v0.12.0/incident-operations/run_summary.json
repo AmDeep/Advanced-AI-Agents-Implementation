@@ -1,0 +1,10 @@
+{
+  "actions_blocked_without_approval": 1,
+  "actions_executed": 0,
+  "critical_or_high": 1,
+  "execution_mode": "dry_run",
+  "external_side_effects": false,
+  "incidents": 2,
+  "policy_version": "1.0",
+  "status": "passed"
+}

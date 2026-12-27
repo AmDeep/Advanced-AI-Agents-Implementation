@@ -1,0 +1,34 @@
+{
+  "max_parallel_steps": 2,
+  "name": "agent-harness-policy-and-observability",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "configure"
+    },
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "guarded_tool"
+    },
+    {
+      "depends_on": [
+        "configure",
+        "guarded_tool"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

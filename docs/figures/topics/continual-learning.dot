@@ -1,0 +1,10 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "initial_learning" [label="initial_learning\nExecute step"];
+  "stream_update" [label="stream_update\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "initial_learning" -> "stream_update";
+  "stream_update" -> "verify";
+}

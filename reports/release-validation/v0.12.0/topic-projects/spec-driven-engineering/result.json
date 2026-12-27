@@ -1,0 +1,81 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "parse_brief",
+    "traceability",
+    "verify"
+  ],
+  "duration_ms": 27.226,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "parse_brief": {
+      "brief": {
+        "acceptance": [
+          {
+            "criterion_id": "A1",
+            "description": "All tickets receive a category",
+            "required": true
+          },
+          {
+            "criterion_id": "A2",
+            "description": "High-risk tickets require review",
+            "required": true
+          },
+          {
+            "criterion_id": "A3",
+            "description": "Outputs cite source evidence",
+            "required": true
+          }
+        ],
+        "constraints": [
+          "no external network calls",
+          "retain source identifiers",
+          "never issue refunds automatically"
+        ],
+        "name": "secure-ticket-router",
+        "objective": "Classify incoming support tickets and route high-risk requests for human review.",
+        "out_of_scope": [
+          "actual payment execution"
+        ],
+        "risk_notes": [
+          "false negatives on account security"
+        ]
+      },
+      "requirement_ids": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "validation_errors": []
+    },
+    "traceability": {
+      "mapping": {
+        "A1": {
+          "module": "classification",
+          "test": "test_category_is_present"
+        },
+        "A2": {
+          "module": "risk_gate",
+          "test": "test_high_risk_requires_review"
+        },
+        "A3": {
+          "module": "evidence_retrieval",
+          "test": "test_source_ids_included"
+        }
+      },
+      "unmapped_requirements": []
+    },
+    "verify": {
+      "criteria": {
+        "acceptance_test_links": true,
+        "all_requirements_mapped": true,
+        "brief_valid": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "db27bd789f024ce2a2dea1b74daf0f3d",
+  "workflow_name": "spec-driven-brief-traceability"
+}

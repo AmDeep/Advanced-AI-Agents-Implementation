@@ -1,0 +1,20 @@
+{
+  "demo": "graph-loops",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Model an agent workflow as explicit nodes, guarded edges and bounded feedback loops with measurable termination and error states.",
+  "provider": "deterministic/offline",
+  "run_id": "76c485f8-f9d3-4744-9779-f34a2f43f14a",
+  "runtime_ms": 0.215,
+  "scenario_path": "examples/topic-labs/15-graph-loop-engineering/scenario.json",
+  "schema_version": "1.0",
+  "slug": "graph-loop-engineering",
+  "status": "passed",
+  "title": "Graph and loop engineering",
+  "topic_id": "T15"
+}

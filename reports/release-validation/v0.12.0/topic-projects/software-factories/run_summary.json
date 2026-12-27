@@ -1,0 +1,39 @@
+{
+  "acceptance": {
+    "criteria": {
+      "compilation": true,
+      "manifest": true,
+      "multi_file_package": true,
+      "unit_tests": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "specify",
+    "build_project",
+    "verify"
+  ],
+  "duration_ms": 93.457,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "685a6e735b742181293cdb9d36c320d0dbe459b34873623ab659fc3e37b818d3",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "289ea56966ed4b8aa77ced107577e30d"
+  },
+  "output_dir": ".",
+  "project_slug": "software-factories",
+  "run_id": "289ea56966ed4b8aa77ced107577e30d",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:05.073467+00:00",
+  "status": "passed",
+  "workflow_name": "software-factory-build-and-verify"
+}

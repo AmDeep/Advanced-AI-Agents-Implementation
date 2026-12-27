@@ -1,0 +1,41 @@
+{
+  "acceptance": {
+    "criteria": {
+      "artifact_durable": true,
+      "capability_discovery": true,
+      "message_ack": true,
+      "task_lifecycle": true
+    },
+    "passed": true,
+    "runtime_boundary": "Local study adapter; not official A2A wire-protocol conformance."
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "discover",
+    "execute_task",
+    "recover_and_deliver",
+    "verify"
+  ],
+  "duration_ms": 78.826,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 10,
+    "head_hash": "2cbbd84da87843d173e2231fa2440e0dac6e05f1bc93d653b84c4494f1df687d",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "376eb23c76dc4695b279a7e1df6ba90b"
+  },
+  "output_dir": ".",
+  "project_slug": "cross-session-a2a",
+  "run_id": "376eb23c76dc4695b279a7e1df6ba90b",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:04.445478+00:00",
+  "status": "passed",
+  "workflow_name": "cross-session-a2a-task-coordination"
+}

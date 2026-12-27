@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "model-token-routing-budgeted-fallback",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "route"
+    },
+    {
+      "depends_on": [
+        "route"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "fallback_policy"
+    },
+    {
+      "depends_on": [
+        "fallback_policy"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

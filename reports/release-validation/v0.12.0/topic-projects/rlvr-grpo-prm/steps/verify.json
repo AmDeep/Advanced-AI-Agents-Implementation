@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "prm_calibration_reported": true,
+    "training_trace_present": true,
+    "verifiable_reward_update": true
+  },
+  "passed": true
+}

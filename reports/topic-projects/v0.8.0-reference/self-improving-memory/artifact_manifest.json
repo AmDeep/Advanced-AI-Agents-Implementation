@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "f84e9b10cf40ab61ea7255a6e7ff0d49326e2beba681fb06c8a07a44b8efaee0",
+      "size_bytes": 810
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "130017dd329a126d6710c59243dbd17d77cce957ab245daf89970c44e5838902",
+      "size_bytes": 117
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "fca440765caafc0415116764f7d53b0dd609ff294a08c6ae9e0ab5817dfa5773",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "b5d9fb2e55ccef890daec8fc11aaf37b159ad920dbb652dc15961f0f8aab2904",
+      "size_bytes": 4734
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "d142ca7b9a18d64c5ae3f8dfa61a33712f4c029a7aba0638964027e06c6fcee7",
+      "size_bytes": 132
+    },
+    {
+      "path": "result.json",
+      "sha256": "d976b83f2df66d3da72100f48a8b01c4f42eea3b10902f33d649a354abc00faf",
+      "size_bytes": 982
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "a6d68832435e134ca0c588a2418ed8d181ec7d4a2996c9340a443f715d3451a2",
+      "size_bytes": 978
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "55887d68fe0d620bf6424849701fb0b1861ce691a3d3070298e49717179280b5",
+      "size_bytes": 300
+    },
+    {
+      "path": "steps/approve.json",
+      "sha256": "58b667f5d589144d2271c9d972b583bf26bb353c7dafe06b7acfd3eab508dc69",
+      "size_bytes": 75
+    },
+    {
+      "path": "steps/collect.json",
+      "sha256": "83ecf1bd1183b59504d6748722f1b77d3a1b176f75c8c3cc67e91f7179cc1870",
+      "size_bytes": 63
+    },
+    {
+      "path": "steps/distill.json",
+      "sha256": "68b9c4e2a1bab10feea03ad2d994234785ed1c92bd5475dcfc302098bfaa7121",
+      "size_bytes": 228
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "130017dd329a126d6710c59243dbd17d77cce957ab245daf89970c44e5838902",
+      "size_bytes": 117
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "a9fda31b553e60e8b3081a303be1c73a77839297d6d1817f922a2e7ad96efacf",
+      "size_bytes": 867
+    },
+    {
+      "path": "workspace/distillation.sqlite3",
+      "sha256": "b6a952dbe7f8650c52da39bde9ddbdf9774e2281d65fcea1c063889b849038a5",
+      "size_bytes": 28672
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "da410400b65a4266a54e484824ecd1ca",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,45 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "route",
+    "fallback_policy",
+    "verify"
+  ],
+  "duration_ms": 27.892,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "fallback_policy": {
+      "fallback_response": "Hello. The local agent runtime is ready.",
+      "provider": "deterministic",
+      "usage": {
+        "input_tokens": 8,
+        "output_tokens": 10,
+        "remaining_tokens": 282,
+        "spent_usd": 0.0,
+        "total_tokens": 18
+      }
+    },
+    "route": {
+      "estimated_cost_usd": 5.04e-05,
+      "estimated_input_tokens": 12,
+      "max_output_tokens": 120,
+      "required_capabilities": [
+        "reasoning"
+      ],
+      "response": "Processed task: Check service health and cite verified evidence.",
+      "selected_model": "reasoning-reference"
+    },
+    "verify": {
+      "criteria": {
+        "capability_match": true,
+        "cost_within_ceiling": true,
+        "fallback_budgeted": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "156ff86a1c464e14b8bc15da5cc72e30",
+  "workflow_name": "model-token-routing-budgeted-fallback"
+}

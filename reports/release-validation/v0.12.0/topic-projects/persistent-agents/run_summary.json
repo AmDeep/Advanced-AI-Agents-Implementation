@@ -1,0 +1,39 @@
+{
+  "acceptance": {
+    "criteria": {
+      "cross_session_scope": true,
+      "human_review_gate": true,
+      "restart_recovery": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "write_episodes",
+    "recover",
+    "distill",
+    "verify"
+  ],
+  "duration_ms": 79.715,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 10,
+    "head_hash": "dc544dc273a09d9df8eae41c898be60a675e13c77503fe5fee60c5578c3c75d1",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "28a60d240a184db2b874781d1881363c"
+  },
+  "output_dir": ".",
+  "project_slug": "persistent-agents",
+  "run_id": "28a60d240a184db2b874781d1881363c",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:04.231343+00:00",
+  "status": "passed",
+  "workflow_name": "persistent-agent-memory"
+}

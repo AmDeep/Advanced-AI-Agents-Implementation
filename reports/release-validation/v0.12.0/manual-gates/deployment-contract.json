@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "loopback_only_host_binding": true,
+    "required_external_token": true,
+    "read_only_root_filesystem": true,
+    "capabilities_dropped": true,
+    "no_new_privileges": true,
+    "persistent_data_volume": true,
+    "healthcheck_configured": true,
+    "non_root_container_user": true,
+    "server_extra_installed": true,
+    "documented_exposure_boundary": true
+  },
+  "passed": true,
+  "evidence_boundary": "static deployment configuration contract; Docker image build and runtime were not executed by this checker"
+}

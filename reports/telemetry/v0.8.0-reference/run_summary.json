@@ -1,0 +1,15 @@
+{
+  "completed_steps": [
+    "validate",
+    "process",
+    "summarize"
+  ],
+  "expected_telemetry_failures": true,
+  "journal_event_count": 8,
+  "journal_hash_chain_valid": true,
+  "jsonl_sink_records": 8,
+  "memory_sink_records": 8,
+  "status": "completed",
+  "telemetry_failures": 8,
+  "workflow_id": "telemetry-example-001"
+}

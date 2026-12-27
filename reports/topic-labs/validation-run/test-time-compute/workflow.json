@@ -1,0 +1,78 @@
+{
+  "controls": [
+    "Use independent executable checks or environment rewards where possible.",
+    "Report pass@k and verifier calibration.",
+    "Benchmark multiple seeds and include compute/token/latency costs.",
+    "Compare strategies on the same task set and budget; report quality-versus-compute curves.",
+    "Calibrate verifiers independently and keep human-labelled challenge cases.",
+    "Record early-stop reason, all candidate scores, and compute spent/unspent."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "A weak verifier can select confident nonsense.",
+    "Sampling more candidates increases cost and may reduce diversity.",
+    "Best-of-N can overfit a judge.",
+    "A noisy or biased verifier can select a confidently wrong candidate.",
+    "Candidate diversity can collapse when sampling is not meaningfully stochastic.",
+    "A larger search budget can increase latency and cost without improving reliability."
+  ],
+  "implementation_files": [
+    "src/agentlab/scaling.py"
+  ],
+  "objective": "Compare four test-time compute strategies under explicit generation budgets: best-of-N, self-consistency voting, adaptive early stopping, and bounded beam search with verifier-based selection.",
+  "runtime_boundary": "This lab compares deterministic synthetic strategies. It is not a live LLM sampling benchmark and does not reproduce Tree of Thoughts, MCTS, LATS, or s1.",
+  "schema_version": "1.0",
+  "slug": "test-time-compute",
+  "test_files": [
+    "tests/test_benchmark_learning.py"
+  ],
+  "topic_id": "T08",
+  "workflow_steps": [
+    {
+      "description": "Define a fixed task set, verifier contract, compute unit and maximum budget.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Generate independent candidates with best-of-N and select using the same verifier.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Run self-consistency by normalizing candidate answers and measuring vote agreement.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Run adaptive sampling and stop only after the minimum sample count and verifier threshold are met.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Explore a bounded search tree with explicit beam width, branching factor and depth limits.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Compare quality signals, candidate counts, generated nodes, total spend and unspent budget.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    },
+    {
+      "description": "Retain all candidates and verifier scores so the selected answer is auditable.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 7
+    }
+  ]
+}

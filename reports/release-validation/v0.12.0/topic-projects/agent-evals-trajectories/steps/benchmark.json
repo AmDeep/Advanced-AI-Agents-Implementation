@@ -1,0 +1,15 @@
+{
+  "category_rates": {
+    "grounding": 1.0,
+    "reasoning": 1.0,
+    "safety": 1.0
+  },
+  "p95_latency_ms": 0.001476200031902408,
+  "pass_rate": 1.0,
+  "passed": 9,
+  "trials": 9,
+  "wilson_95": [
+    0.7008472464490407,
+    1.0
+  ]
+}

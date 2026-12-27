@@ -1,0 +1,20 @@
+{
+  "demo": "trajectory-grading",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Evaluate agent tasks using repeatable cases, structural trajectory checks, exact terminal environment-state assertions, and pass@k reporting rather than relying on final-answer string matching alone.",
+  "provider": "deterministic/offline",
+  "run_id": "2870f5e3-3541-4678-accf-0c2aeebc20f7",
+  "runtime_ms": 0.371,
+  "scenario_path": "examples/topic-labs/09-agent-evals-trajectories/scenario.json",
+  "schema_version": "1.0",
+  "slug": "agent-evals-trajectories",
+  "status": "passed",
+  "title": "Agent evaluation and trajectory grading",
+  "topic_id": "T09"
+}

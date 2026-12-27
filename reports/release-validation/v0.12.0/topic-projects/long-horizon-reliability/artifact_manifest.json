@@ -1,0 +1,72 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "38645d1ba17a15a8065bcfc1f826cf9d27e6b8a73291383142c4cd0bf28fa1c4",
+      "size_bytes": 784
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "63b2e9b107d11a903475a5757ae0dd5ab081d13c09093d26db6ebf13fc8ec80b",
+      "size_bytes": 135
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "069892fe3314ef1c9681904067499bebeaa8753e8d252491bf2b9d5f81fc2ee4",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "dc0a7d2d4f96e023da14e97dd7bd760e8345a892d6e32dc253cae871012c4d0e",
+      "size_bytes": 3938
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "95a687e1fdfb80adc8c5d542e86716a1d22615280d723b73651beb4d52abb7e3",
+      "size_bytes": 138
+    },
+    {
+      "path": "result.json",
+      "sha256": "bd4fdacbcb950ebaa0927397ca34dc0212867eac5e4bb1ab5560c5e9e5af5cca",
+      "size_bytes": 918
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "bfc3554c39e3db5d042caaab667ddf39392fe2d4ae2f091ee2a2eef56d0987a7",
+      "size_bytes": 999
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "29f523c2dd50196938da9fda216fae9cf4850056863370ccce4ccd61a170aaca",
+      "size_bytes": 308
+    },
+    {
+      "path": "steps/checkpoint.json",
+      "sha256": "29887e00bf0775604800a7b0395643da41d445601da7cf8537deced1c9144b35",
+      "size_bytes": 126
+    },
+    {
+      "path": "steps/retry_and_dedupe.json",
+      "sha256": "05571407b0e878588a57870f39f18fa213042f90cb19aa4447358d315034f311",
+      "size_bytes": 180
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "63b2e9b107d11a903475a5757ae0dd5ab081d13c09093d26db6ebf13fc8ec80b",
+      "size_bytes": 135
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "98844abc9ced02f5343404e4fe6732a9813308135ba82104d1b69b0421c4a4f7",
+      "size_bytes": 699
+    },
+    {
+      "path": "workspace/long_horizon.sqlite3",
+      "sha256": "c042bafb760f2761ff122065bfbd6acff8d2298ae08aa5ba3df0ed2f7513edcb",
+      "size_bytes": 20480
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "05ab96a2f7544899b8a3bc7abfd114f5",
+  "schema_version": "1.0"
+}

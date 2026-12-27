@@ -1,0 +1,20 @@
+{
+  "demo": "swarm",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Decompose one outcome into bounded specialist work, run the independent tasks concurrently, then aggregate in stable task order.",
+  "provider": "deterministic/offline",
+  "run_id": "dfe6cb46-a6cd-4c62-8d11-61cb0b25f9a6",
+  "runtime_ms": 0.96,
+  "scenario_path": "examples/topic-labs/01-agent-swarms/scenario.json",
+  "schema_version": "1.0",
+  "slug": "agent-swarms",
+  "status": "passed",
+  "title": "Agent swarms and delegation",
+  "topic_id": "T01"
+}

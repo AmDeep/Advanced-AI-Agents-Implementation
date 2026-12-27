@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "checkpoint_recovered": true,
+      "idempotent_replay": true,
+      "transient_retry": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "checkpoint",
+    "retry_and_dedupe",
+    "verify"
+  ],
+  "duration_ms": 34.204,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "4866a4eece1eb4a6ca7ccc6456a79f3ae3ce02305fc370e759c94b80bfb8bb5e",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "84e901c8e0a649f8bf0025a862b8f102"
+  },
+  "output_dir": ".",
+  "project_slug": "long-horizon-reliability",
+  "run_id": "84e901c8e0a649f8bf0025a862b8f102",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:59.695238+00:00",
+  "status": "passed",
+  "workflow_name": "long-horizon-checkpoint-retry-replay"
+}

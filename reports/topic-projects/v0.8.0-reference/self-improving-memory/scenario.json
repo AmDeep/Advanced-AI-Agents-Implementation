@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for self-improving-memory.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "self-improving-memory",
+  "workflow_name": "self-improving-memory-distillation",
+  "workflow_version": "1.0.0"
+}

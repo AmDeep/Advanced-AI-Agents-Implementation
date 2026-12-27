@@ -1,0 +1,6 @@
+{
+  "agent_ids": [
+    "risk-reviewer"
+  ],
+  "database": "a2a.sqlite3"
+}

@@ -1,0 +1,102 @@
+{
+  "duplicates_removed": 1,
+  "profile": {
+    "columns": [
+      "invoice_id",
+      "customer_id",
+      "amount",
+      "currency",
+      "invoice_date",
+      "status",
+      "updated_at"
+    ],
+    "currencies_seen": [
+      "CAD",
+      "EUR",
+      "JPY",
+      "USD",
+      "XYZ"
+    ],
+    "duplicate_invoice_ids": {
+      "INV-1002": 2
+    },
+    "duplicate_rows": 1,
+    "missing_required_columns": [],
+    "missing_values_by_column": {
+      "amount": 1,
+      "currency": 0,
+      "customer_id": 1,
+      "invoice_date": 0,
+      "invoice_id": 0,
+      "status": 0,
+      "updated_at": 0
+    },
+    "rows_seen": 14,
+    "source_file": "invoices.csv",
+    "unsupported_currencies": [
+      "XYZ"
+    ]
+  },
+  "quarantine_reasons": [
+    {
+      "invoice_id": "INV-1002",
+      "reasons": [
+        "duplicate invoice_id; superseded by source row 4"
+      ],
+      "source_row": 3
+    },
+    {
+      "invoice_id": "INV-1005",
+      "reasons": [
+        "amount must be a finite decimal number"
+      ],
+      "source_row": 7
+    },
+    {
+      "invoice_id": "INV-1006",
+      "reasons": [
+        "unsupported currency: XYZ"
+      ],
+      "source_row": 8
+    },
+    {
+      "invoice_id": "INV-1007",
+      "reasons": [
+        "missing required value: amount"
+      ],
+      "source_row": 9
+    },
+    {
+      "invoice_id": "INV-1008",
+      "reasons": [
+        "missing required value: customer_id"
+      ],
+      "source_row": 10
+    },
+    {
+      "invoice_id": "INV-1009",
+      "reasons": [
+        "amount must be non-negative"
+      ],
+      "source_row": 11
+    },
+    {
+      "invoice_id": "INV-1010",
+      "reasons": [
+        "invoice_date must use ISO YYYY-MM-DD format"
+      ],
+      "source_row": 12
+    }
+  ],
+  "quarantined_rows": 7,
+  "retained_rows": 7,
+  "rows_seen": 14,
+  "source_file": "invoices.csv",
+  "totals_by_currency": {
+    "CAD": "1220.00",
+    "EUR": "300.00",
+    "JPY": "15000.00",
+    "USD": "1450.00"
+  },
+  "unique_invoices_seen": 13
+}

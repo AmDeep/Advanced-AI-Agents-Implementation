@@ -1,0 +1,9 @@
+{
+  "criteria": {
+    "bounded_action_count": true,
+    "goal_state_reached": true,
+    "postcondition_observed": true
+  },
+  "passed": true,
+  "runtime_boundary": "Mock desktop only; does not operate a real browser or host desktop."
+}

@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for agent-sandboxes.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "agent-sandboxes",
+  "workflow_name": "agent-sandbox-resource-boundaries",
+  "workflow_version": "1.0.0"
+}

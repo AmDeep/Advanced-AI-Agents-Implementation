@@ -1,0 +1,10 @@
+{
+  "estimated_cost_usd": 5.04e-05,
+  "estimated_input_tokens": 12,
+  "max_output_tokens": 120,
+  "required_capabilities": [
+    "reasoning"
+  ],
+  "response": "Processed task: Check service health and cite verified evidence.",
+  "selected_model": "reasoning-reference"
+}

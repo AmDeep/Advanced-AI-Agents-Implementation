@@ -1,0 +1,47 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "b15bb878cfb5546893eca0eb9d001fe487f1cb271cd4e180262e94f950aedac0",
+      "size_bytes": 3580
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "d66895fbb2ad385d36212244fa6fcf38f6d6396bada109222c5b39a188c16d0b",
+      "size_bytes": 845
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "a7631e51e6f30deb3138e9ecf02a0dfb1ce852a0ad86e052d5778ecec103eb39",
+      "size_bytes": 3407
+    },
+    {
+      "path": "metrics.json",
+      "sha256": "324a3e6cfab7aded7d07aa19e21290299724e144e83d1d1eb5eb1f71b27e5793",
+      "size_bytes": 226
+    },
+    {
+      "path": "result.json",
+      "sha256": "ff4fa185965fe139d2f6a84a92db0087e88816de61e4f62a84c92138f6bd5614",
+      "size_bytes": 2362
+    },
+    {
+      "path": "run.json",
+      "sha256": "525c2d9d6883dd69f187413a68a0d6747bb6b4d724a971c962eb319bbef32d38",
+      "size_bytes": 1016
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "524c3f4d8ef6a2aa8db54af54b21247f9451332cbe72f44f3ebdacf2338b1741",
+      "size_bytes": 3381
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "da214e5605f43a6f87ce4f85b4e02688b8419e4ac270af88ede2e3ac28a069a2",
+      "size_bytes": 3354
+    }
+  ],
+  "run_id": "2870f5e3-3541-4678-accf-0c2aeebc20f7",
+  "schema_version": "1.0",
+  "topic_id": "T09"
+}

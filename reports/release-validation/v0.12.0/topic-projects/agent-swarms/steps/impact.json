@@ -1,0 +1,9 @@
+{
+  "affected_users": 120,
+  "agent": "impact-analyst",
+  "evidence": [
+    "error-rate 18%",
+    "checkout failures"
+  ],
+  "severity": "high"
+}

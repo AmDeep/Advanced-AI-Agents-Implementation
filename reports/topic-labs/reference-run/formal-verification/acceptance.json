@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "passed"
+    },
+    {
+      "actual": 3,
+      "expected": 2,
+      "operator": "gte",
+      "passed": true,
+      "path": "visited_states"
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "operator": "null",
+      "passed": true,
+      "path": "counterexample"
+    }
+  ],
+  "passed": true,
+  "passed_count": 3,
+  "slug": "formal-verification",
+  "topic_id": "T03",
+  "total_count": 3
+}

@@ -1,0 +1,20 @@
+{
+  "demo": "sandbox",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Execute a controlled code sample in a temporary workspace, enforce time/output/resource budgets, test timeout behavior, and document the boundary between a process harness and hardened isolation.",
+  "provider": "deterministic/offline",
+  "run_id": "59155117-2676-4b6c-81a7-aec0739a7a0d",
+  "runtime_ms": 319.054,
+  "scenario_path": "examples/topic-labs/07-agent-sandboxes/scenario.json",
+  "schema_version": "1.0",
+  "slug": "agent-sandboxes",
+  "status": "passed",
+  "title": "Agent execution sandboxes",
+  "topic_id": "T07"
+}

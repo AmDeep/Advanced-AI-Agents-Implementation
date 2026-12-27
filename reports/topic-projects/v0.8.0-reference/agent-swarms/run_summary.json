@@ -1,0 +1,40 @@
+{
+  "acceptance": {
+    "criteria": {
+      "all_specialists_contributed": true,
+      "no_unverified_root_cause": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "plan",
+    "communications",
+    "impact",
+    "technical",
+    "synthesize",
+    "verify"
+  ],
+  "duration_ms": 46.394,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 14,
+    "head_hash": "a87ca8d4bf6c89496eb778e3237394f4e7beb9e748cfc9156df8541abf6e9111",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "9e7621bde4c841e0bc7d2c39e6d7c535"
+  },
+  "output_dir": ".",
+  "project_slug": "agent-swarms",
+  "run_id": "9e7621bde4c841e0bc7d2c39e6d7c535",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:58.719013+00:00",
+  "status": "passed",
+  "workflow_name": "agent-swarm-incident-triage"
+}

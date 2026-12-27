@@ -1,0 +1,67 @@
+{
+  "controls": [
+    "Use typed state and deterministic reducers.",
+    "Set per-node and whole-run budgets.",
+    "Persist checkpoints before long-running or irreversible work."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Cycles can run forever without a stop condition.",
+    "Parallel branches can race on shared state.",
+    "A guard may inspect stale or partial state."
+  ],
+  "implementation_files": [
+    "src/agentlab/graph.py"
+  ],
+  "objective": "Model an agent workflow as explicit nodes, guarded edges and bounded feedback loops with measurable termination and error states.",
+  "runtime_boundary": "The graph runner bounds cycles and steps; production engines additionally need durable checkpoints, cancellation, concurrency and typed state merges.",
+  "schema_version": "1.0",
+  "slug": "graph-loop-engineering",
+  "test_files": [
+    "tests/test_factory_graph_context.py"
+  ],
+  "topic_id": "T15",
+  "workflow_steps": [
+    {
+      "description": "Define typed workflow state and node responsibilities.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Connect nodes with explicit guarded edges.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Use conditional routes for retry, review, escalation and completion.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Define termination criteria and a maximum step count.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Trace every node visit and state update.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Test no-path, node failure, infinite-loop and exhausted-budget cases.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

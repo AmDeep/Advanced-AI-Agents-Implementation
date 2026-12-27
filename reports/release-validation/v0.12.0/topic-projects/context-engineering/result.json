@@ -1,0 +1,38 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "assemble",
+    "verify"
+  ],
+  "duration_ms": 17.647,
+  "errors": {},
+  "event_count": 6,
+  "outputs": {
+    "assemble": {
+      "budget": 70,
+      "estimated_tokens": 69,
+      "included_ids": [
+        "policy",
+        "secret-1",
+        "task",
+        "log-1"
+      ],
+      "omitted_ids": [
+        "history-1",
+        "noise-1"
+      ],
+      "text": "[policy:policy] Never perform destructive actions without approval.\n[security:secret-1] Do not include credentials in the model context.\n[task:task] Investigate a payment failure and report verified evidence.\n[evidence:log-1] Gateway returned 502 for 18 percent of requests."
+    },
+    "verify": {
+      "criteria": {
+        "budget_respected": true,
+        "low_priority_dropped": true,
+        "protected_items_retained": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "6fd1d610c0934728a90c269873d2fd74",
+  "workflow_name": "context-engineering-evidence-compaction"
+}

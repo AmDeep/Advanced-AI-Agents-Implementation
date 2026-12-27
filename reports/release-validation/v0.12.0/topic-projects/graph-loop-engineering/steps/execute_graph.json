@@ -1,0 +1,22 @@
+{
+  "reason": "stop condition",
+  "state": {
+    "accepted": true,
+    "inspections": 4,
+    "last_repair": "added_missing_validation",
+    "quality_score": 1.0,
+    "repair_count": 3
+  },
+  "steps": 8,
+  "terminated": true,
+  "trace": [
+    "inspect",
+    "repair",
+    "inspect",
+    "repair",
+    "inspect",
+    "repair",
+    "inspect",
+    "done"
+  ]
+}

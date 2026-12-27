@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "all_release_gates_passed": true,
+    "all_requirements_trace_to_tests": true,
+    "cli_smoke_passed": true,
+    "factory_status_passed": true,
+    "generated_package_present": true,
+    "generated_tests_passed": true,
+    "manifest_valid": true,
+    "static_policy_clean": true
+  },
+  "details": {
+    "gate_count": 8,
+    "generated_test_count": 14,
+    "manifest": {
+      "checked": 25,
+      "expected": 25,
+      "failure_count": 0,
+      "failures": [],
+      "passed": true
+    },
+    "requirement_count": 6
+  },
+  "passed": 8,
+  "status": "passed",
+  "total": 8
+}

@@ -1,0 +1,11 @@
+{
+  "action_types": [
+    "observe",
+    "plan",
+    "act",
+    "observe"
+  ],
+  "final_title": "Report Preview",
+  "steps_in_trace": 4,
+  "success": true
+}

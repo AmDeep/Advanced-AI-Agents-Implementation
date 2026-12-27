@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "long-horizon-checkpoint-retry-replay",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "checkpoint"
+    },
+    {
+      "depends_on": [
+        "checkpoint"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "retry_and_dedupe"
+    },
+    {
+      "depends_on": [
+        "retry_and_dedupe"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

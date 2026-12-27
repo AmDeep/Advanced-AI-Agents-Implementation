@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "calibration_fixture_loaded": true,
+    "false_positive_exposed": true,
+    "weak_grader_rejected": true
+  },
+  "passed": true
+}

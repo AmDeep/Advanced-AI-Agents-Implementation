@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "safe_model_holds": true,
+    "unsafe_policy_counterexample_found": true
+  },
+  "passed": true
+}

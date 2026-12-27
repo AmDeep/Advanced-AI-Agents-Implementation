@@ -1,0 +1,62 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "eq",
+      "path": "task_count",
+      "value": 3
+    },
+    {
+      "op": "eq",
+      "path": "successful",
+      "value": 3
+    }
+  ],
+  "controls": [
+    "Require unique task IDs and specialist role ownership.",
+    "Bound concurrency and total tasks.",
+    "Treat partial failure as an explicit outcome; do not silently accept it."
+  ],
+  "demo": "swarm",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Unbounded fan-out can multiply cost and side effects.",
+    "A manager can hide a failed specialist by returning a partial answer.",
+    "Role overlap and unclear task ownership create contradictory outputs."
+  ],
+  "implementation_files": [
+    "src/agentlab/orchestration.py"
+  ],
+  "objective": "Decompose one outcome into bounded specialist work, run the independent tasks concurrently, then aggregate in stable task order.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://openai.github.io/openai-agents-python/multi_agent/",
+    "https://docs.langchain.com/oss/python/langgraph/overview",
+    "https://www.anthropic.com/research/building-effective-agents"
+  ],
+  "runtime_boundary": "Delegation is bounded by role ownership and worker limits; deterministic data tools remain the source of truth.",
+  "schema_version": "1.0",
+  "slug": "agent-swarms",
+  "test_files": [
+    "tests/test_memory_orchestration.py"
+  ],
+  "title": "Agent swarms and delegation",
+  "topic_id": "T01",
+  "workflow": [
+    "Define the objective, task contracts, roles and shared constraints.",
+    "Route each task to one specialist; reject unknown roles and duplicate task identifiers.",
+    "Run independent work in a bounded worker pool.",
+    "Collect completion/error outcomes in original task order.",
+    "Aggregate only after checking task coverage and specialist success."
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "execute_graph",
+    "verify"
+  ],
+  "duration_ms": 16.55,
+  "errors": {},
+  "event_count": 6,
+  "outputs": {
+    "execute_graph": {
+      "reason": "stop condition",
+      "state": {
+        "accepted": true,
+        "inspections": 4,
+        "last_repair": "added_missing_validation",
+        "quality_score": 1.0,
+        "repair_count": 3
+      },
+      "steps": 8,
+      "terminated": true,
+      "trace": [
+        "inspect",
+        "repair",
+        "inspect",
+        "repair",
+        "inspect",
+        "repair",
+        "inspect",
+        "done"
+      ]
+    },
+    "verify": {
+      "criteria": {
+        "bounded_steps": true,
+        "convergence": true,
+        "repair_occurred": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "28b20155e67a473080b72db11ded4332",
+  "workflow_name": "graph-loop-quality-convergence"
+}

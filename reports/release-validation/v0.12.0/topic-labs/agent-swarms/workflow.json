@@ -1,0 +1,62 @@
+{
+  "controls": [
+    "Require unique task IDs and specialist role ownership.",
+    "Bound concurrency and total tasks.",
+    "Treat partial failure as an explicit outcome; do not silently accept it."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Unbounded fan-out can multiply cost and side effects.",
+    "A manager can hide a failed specialist by returning a partial answer.",
+    "Role overlap and unclear task ownership create contradictory outputs."
+  ],
+  "implementation_files": [
+    "src/agentlab/orchestration.py"
+  ],
+  "objective": "Decompose one outcome into bounded specialist work, run the independent tasks concurrently, then aggregate in stable task order.",
+  "runtime_boundary": "Delegation is bounded by role ownership and worker limits; deterministic data tools remain the source of truth.",
+  "schema_version": "1.0",
+  "slug": "agent-swarms",
+  "test_files": [
+    "tests/test_memory_orchestration.py"
+  ],
+  "topic_id": "T01",
+  "workflow_steps": [
+    {
+      "description": "Define the objective, task contracts, roles and shared constraints.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Route each task to one specialist; reject unknown roles and duplicate task identifiers.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Run independent work in a bounded worker pool.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Collect completion/error outcomes in original task order.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Aggregate only after checking task coverage and specialist success.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    }
+  ]
+}

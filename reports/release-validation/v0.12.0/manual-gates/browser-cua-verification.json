@@ -1,0 +1,69 @@
+{
+  "passed": 20,
+  "reports": {
+    "policy_rejection": {
+      "checks": {
+        "action_values_redacted": true,
+        "ephemeral_context": true,
+        "manifest_valid": true,
+        "network_disabled": true,
+        "no_persistent_browser_state": true,
+        "trajectory_has_terminal_event": true
+      },
+      "details": {
+        "action_count": 0,
+        "manifest": {
+          "checked": 8,
+          "expected": 8,
+          "failure_count": 0,
+          "failures": [],
+          "passed": true
+        },
+        "observation_count": 1,
+        "result_status": "failed",
+        "trajectory_events": 2
+      },
+      "passed": 6,
+      "total": 6
+    },
+    "rejection_acceptance": {
+      "correct_policy_error": true,
+      "failure_event_recorded": true,
+      "rejected_before_action": true,
+      "unsafe_action_rejected": true
+    },
+    "success": {
+      "checks": {
+        "action_values_redacted": true,
+        "ephemeral_context": true,
+        "manifest_valid": true,
+        "network_disabled": true,
+        "no_persistent_browser_state": true,
+        "trajectory_has_terminal_event": true
+      },
+      "details": {
+        "action_count": 2,
+        "manifest": {
+          "checked": 9,
+          "expected": 9,
+          "failure_count": 0,
+          "failures": [],
+          "passed": true
+        },
+        "observation_count": 3,
+        "result_status": "completed",
+        "trajectory_events": 6
+      },
+      "passed": 6,
+      "total": 6
+    },
+    "success_acceptance": {
+      "success_completed": true,
+      "success_postcondition": true,
+      "three_observations": true,
+      "two_actions_executed": true
+    }
+  },
+  "status": "passed",
+  "total": 20
+}

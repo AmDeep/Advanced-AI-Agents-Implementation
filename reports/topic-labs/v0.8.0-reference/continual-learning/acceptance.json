@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "operator": "eq",
+      "passed": true,
+      "path": "retention"
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "operator": "gte",
+      "passed": true,
+      "path": "reference_tasks"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "continual-learning",
+  "topic_id": "T11",
+  "total_count": 2
+}

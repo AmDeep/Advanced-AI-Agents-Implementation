@@ -1,0 +1,63 @@
+{
+  "controls": [
+    "Use executable assertions for objective facts.",
+    "Keep human-labelled calibration and holdout sets separate.",
+    "Track grader version, threshold, prompt, examples and drift."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Keyword match is not semantic correctness.",
+    "High accuracy can hide false positives on imbalanced sets.",
+    "A model grader can agree with itself while being systematically wrong."
+  ],
+  "implementation_files": [
+    "src/agentlab/grading.py"
+  ],
+  "objective": "Score a candidate with transparent rubric checks, then independently audit the grader against labelled calibration cases and inspect its confusion matrix.",
+  "runtime_boundary": "The same nine-case labelled calibration fixture is used by the CLI and topic lab. The expected result is a rejected lexical grader (three false positives); this demonstrates failure detection, not a reliable semantic grader.",
+  "schema_version": "1.0",
+  "slug": "graders-meta-verification",
+  "test_files": [
+    "tests/test_deep_grading_and_data_quality.py",
+    "tests/test_verification_grading.py"
+  ],
+  "topic_id": "T04",
+  "workflow_steps": [
+    {
+      "description": "Define rubric dimensions and explicit pass thresholds.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Build a human-labelled calibration set with both positive and negative examples.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Run deterministic checks and calculate confusion matrix, precision, recall, specificity and F1.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Reject or revise a grader that misses its calibration thresholds.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Re-run calibration on held-out and adversarially phrased examples before deployment.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    }
+  ]
+}

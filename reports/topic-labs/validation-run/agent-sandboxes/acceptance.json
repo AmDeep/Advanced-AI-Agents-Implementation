@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": 0,
+      "expected": 0,
+      "operator": "eq",
+      "passed": true,
+      "path": "normal_run.returncode"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "timeout_enforced"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "agent-sandboxes",
+  "topic_id": "T07",
+  "total_count": 2
+}

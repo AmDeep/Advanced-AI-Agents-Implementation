@@ -1,0 +1,63 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "calibrate",
+    "slice_analysis",
+    "verify"
+  ],
+  "duration_ms": 29.758,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "calibrate": {
+      "audit": {
+        "accuracy": 0.666667,
+        "calibration_cases": 9,
+        "confusion_matrix": {
+          "false_negative": 0,
+          "false_positive": 3,
+          "true_negative": 2,
+          "true_positive": 4
+        },
+        "f1": 0.727273,
+        "precision": 0.571429,
+        "recall": 1.0,
+        "reliable": false,
+        "specificity": 0.4,
+        "thresholds": {
+          "minimum_accuracy": 0.8,
+          "minimum_precision": 0.9,
+          "minimum_recall": 0.9
+        },
+        "warnings": [
+          "false positives may allow unsupported answers through",
+          "grader failed one or more calibration thresholds; do not use it as a gate"
+        ]
+      },
+      "case_count": 9,
+      "grader_name": "answer-evidence-keywords-v1",
+      "release_decision": "reject"
+    },
+    "slice_analysis": {
+      "false_negatives": 0,
+      "false_positives": 3,
+      "precision": 0.571429,
+      "recall": 1.0,
+      "warnings": [
+        "false positives may allow unsupported answers through",
+        "grader failed one or more calibration thresholds; do not use it as a gate"
+      ]
+    },
+    "verify": {
+      "criteria": {
+        "calibration_fixture_loaded": true,
+        "false_positive_exposed": true,
+        "weak_grader_rejected": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "e0231210ad43463aa93211137b8bcbbc",
+  "workflow_name": "grader-calibration-meta-verification"
+}

@@ -1,0 +1,71 @@
+[
+  {
+    "action_result": {
+      "decision": "dry_run",
+      "error": "No separately issued action-bound approval; no change executed.",
+      "ok": false
+    },
+    "approval_present": false,
+    "approval_required": true,
+    "health_read": {
+      "approval_id": null,
+      "decision": "allow",
+      "ok": true,
+      "result": {
+        "replicas": 3,
+        "status": "degraded"
+      }
+    },
+    "incident": {
+      "error_rate": 0.24,
+      "incident_id": "INC-2026-001",
+      "observed_at": "2026-12-26T19:05:00Z",
+      "region": "ca-central-1",
+      "service": "checkout",
+      "symptom": "Elevated 5xx response rate and failed payment submissions"
+    },
+    "recommended_action": {
+      "replicas": 5,
+      "service": "checkout"
+    },
+    "severity": "critical",
+    "state_after": {
+      "replicas": 3,
+      "status": "degraded"
+    },
+    "status": "triaged"
+  },
+  {
+    "action_result": {
+      "decision": "monitor",
+      "ok": true,
+      "result": "No remediation action recommended."
+    },
+    "approval_present": false,
+    "approval_required": false,
+    "health_read": {
+      "approval_id": null,
+      "decision": "allow",
+      "ok": true,
+      "result": {
+        "replicas": 2,
+        "status": "healthy"
+      }
+    },
+    "incident": {
+      "error_rate": 0.08,
+      "incident_id": "INC-2026-002",
+      "observed_at": "2026-12-26T19:10:00Z",
+      "region": "ca-central-1",
+      "service": "billing",
+      "symptom": "Delayed invoice generation queue"
+    },
+    "recommended_action": null,
+    "severity": "medium",
+    "state_after": {
+      "replicas": 2,
+      "status": "healthy"
+    },
+    "status": "triaged"
+  }
+]

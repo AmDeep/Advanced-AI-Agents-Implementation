@@ -1,0 +1,21 @@
+{
+  "provider": "deterministic",
+  "response": "1. Clarify objective. 2. Split into independently verifiable tasks. 3. Execute within budget. 4. Check results.",
+  "tokens_spent": 48,
+  "trace": [
+    {
+      "estimated_tokens": 97,
+      "event": "model_request",
+      "provider": "deterministic",
+      "remaining_before": 500
+    },
+    {
+      "actual_tokens": 48,
+      "event": "model_response",
+      "input_tokens": 20,
+      "model": "agentlab-rule-engine",
+      "output_tokens": 28,
+      "remaining_after": 452
+    }
+  ]
+}

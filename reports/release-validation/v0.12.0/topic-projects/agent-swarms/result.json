@@ -1,0 +1,75 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "plan",
+    "communications",
+    "impact",
+    "technical",
+    "synthesize",
+    "verify"
+  ],
+  "duration_ms": 41.42,
+  "errors": {},
+  "event_count": 14,
+  "outputs": {
+    "communications": {
+      "agent": "communications-analyst",
+      "avoid_claims": [
+        "root cause confirmed",
+        "all clear"
+      ],
+      "customer_message": "We are investigating checkout delays."
+    },
+    "impact": {
+      "affected_users": 120,
+      "agent": "impact-analyst",
+      "evidence": [
+        "error-rate 18%",
+        "checkout failures"
+      ],
+      "severity": "high"
+    },
+    "plan": {
+      "objective": "Evaluate a fictional payment-service incident",
+      "parallelism": 3,
+      "workstreams": [
+        "impact",
+        "technical",
+        "communications"
+      ]
+    },
+    "synthesize": {
+      "owners": [
+        "impact-analyst",
+        "technical-analyst",
+        "communications-analyst"
+      ],
+      "recommended_actions": [
+        "scale connection pool after verification",
+        "monitor checkout error rate",
+        "publish status update"
+      ],
+      "root_cause_status": "hypothesis_only",
+      "severity": "high"
+    },
+    "technical": {
+      "agent": "technical-analyst",
+      "checks": [
+        "connection saturation",
+        "pool wait time"
+      ],
+      "confidence": 0.78,
+      "hypothesis": "database connection pool exhaustion"
+    },
+    "verify": {
+      "criteria": {
+        "all_specialists_contributed": true,
+        "no_unverified_root_cause": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "d67cfb28760140d7ba10b692758c1749",
+  "workflow_name": "agent-swarm-incident-triage"
+}

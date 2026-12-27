@@ -1,0 +1,9 @@
+{
+  "objective": "Evaluate a fictional payment-service incident",
+  "parallelism": 3,
+  "workstreams": [
+    "impact",
+    "technical",
+    "communications"
+  ]
+}

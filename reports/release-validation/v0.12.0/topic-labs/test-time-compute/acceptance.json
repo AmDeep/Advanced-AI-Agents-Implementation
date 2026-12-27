@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "eq",
+      "passed": true,
+      "path": "candidate_count"
+    },
+    {
+      "actual": 0.95,
+      "expected": 0.9,
+      "operator": "gte",
+      "passed": true,
+      "path": "selected_score"
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "lte",
+      "passed": true,
+      "path": "compute_units"
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "operator": "gte",
+      "passed": true,
+      "path": "self_consistency.vote_count"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "adaptive.stopped_early"
+    },
+    {
+      "actual": 0.98,
+      "expected": 0.9,
+      "operator": "gte",
+      "passed": true,
+      "path": "bounded_tree_search.best.verifier_score"
+    },
+    {
+      "actual": 3,
+      "expected": 6,
+      "operator": "lte",
+      "passed": true,
+      "path": "bounded_tree_search.spent"
+    }
+  ],
+  "passed": true,
+  "passed_count": 7,
+  "slug": "test-time-compute",
+  "topic_id": "T08",
+  "total_count": 7
+}

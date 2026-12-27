@@ -1,0 +1,236 @@
+{
+  "checks": [
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/policy-schemas.json",
+      "id": "application-policy-schemas",
+      "runtime_policies_loaded": 3,
+      "schemas_checked": 4,
+      "status": "passed"
+    },
+    {
+      "architectures": 3,
+      "evidence": "reports/benchmarks/v0.12.0-reference/",
+      "evidence_boundary": "Seeded synthetic simulator. Metrics validate trade-off analysis and reporting; they are not measurements of real LLM providers or production agents.",
+      "id": "architecture-benchmark",
+      "labelled_scenarios": 60,
+      "seeds": [
+        11,
+        29,
+        47,
+        71,
+        101
+      ],
+      "status": "passed",
+      "trials": 900
+    },
+    {
+      "checks_passed": 20,
+      "checks_total": 20,
+      "evidence": "reports/use-cases/browser-cua/v0.12.0-reference/ and reports/use-cases/browser-cua/policy-rejection-v0.12.0/",
+      "id": "browser-cua-positive-and-negative",
+      "rejected_actions": 0,
+      "status": "passed",
+      "successful_actions": 2
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/browser-schemas.json",
+      "id": "browser-cua-schemas",
+      "passed": 3,
+      "status": "passed",
+      "total": 3
+    },
+    {
+      "evidence": "python -m compileall -q src tests scripts",
+      "id": "compileall",
+      "status": "passed"
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/credential-scan.txt",
+      "id": "credential-scan",
+      "status": "passed"
+    },
+    {
+      "checks_passed": 10,
+      "checks_total": 10,
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/deployment-contract.json",
+      "evidence_boundary": "static deployment configuration contract; Docker image build and runtime were not executed by this checker",
+      "id": "deployment-static-contract",
+      "status": "passed"
+    },
+    {
+      "calibration_cases": 4,
+      "cases": 8,
+      "evidence": "reports/release-validation/v0.12.0/evaluation-workbench/",
+      "external_model_calls": 0,
+      "holdout_cases": 4,
+      "id": "evaluation-workbench",
+      "status": "passed"
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/formal-model-contract.json",
+      "evidence_boundary": "static artifact contract only; TLC/model-checker execution is not implied",
+      "id": "formal-model-artifacts",
+      "models_checked": 2,
+      "status": "passed"
+    },
+    {
+      "actions_blocked_without_approval": 1,
+      "evidence": "reports/release-validation/v0.12.0/incident-operations/",
+      "external_side_effects": false,
+      "id": "incident-operations",
+      "incidents": 2,
+      "status": "passed"
+    },
+    {
+      "acceptance_passed": 5,
+      "acceptance_total": 5,
+      "duplicates_removed": 1,
+      "evidence": "reports/release-validation/v0.12.0/invoice-quality/",
+      "id": "invoice-data-quality",
+      "input_rows": 14,
+      "quarantined_rows": 7,
+      "retained_rows": 7,
+      "status": "passed"
+    },
+    {
+      "count": 19,
+      "evidence": "reports/release-validation/v0.12.0/demos.json",
+      "id": "offline-demos",
+      "status": "passed"
+    },
+    {
+      "details": "Scans checked-in JSON, JSONL, Markdown, text, YAML, TOML, CSV and DOT outputs for build-machine absolute paths.",
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/portable-artifact-scan.txt",
+      "files_scanned": "repository text artifacts",
+      "id": "portable-generated-artifacts",
+      "issues": 0,
+      "status": "passed"
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/repository-contracts.json",
+      "id": "repository-contracts",
+      "json_files": 1125,
+      "jsonl_files": 142,
+      "local_links_checked": 679,
+      "markdown_files": 241,
+      "status": "passed"
+    },
+    {
+      "evidence": "reports/use-cases/software-delivery-factory/v0.12.0-reference/",
+      "gates_passed": 8,
+      "gates_total": 8,
+      "generated_tests": 14,
+      "id": "software-delivery-factory",
+      "requirements_traced": 6,
+      "status": "passed"
+    },
+    {
+      "drafts": 3,
+      "evidence": "reports/release-validation/v0.12.0/support-desk/",
+      "human_review_required": 2,
+      "id": "support-desk",
+      "messages_sent": 0,
+      "status": "passed",
+      "tickets": 3
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/telemetry/",
+      "hash_chain_valid": true,
+      "id": "telemetry-sinks",
+      "journal_events": 8,
+      "simulated_sink_failures": 8,
+      "status": "passed"
+    },
+    {
+      "artifacts_hashed": 152,
+      "evidence": "reports/release-validation/v0.12.0/topic-labs/",
+      "id": "topic-executable-labs",
+      "labs": 19,
+      "status": "passed",
+      "traces": 19
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/topic-projects/",
+      "id": "topic-independent-projects",
+      "projects": 19,
+      "status": "passed"
+    },
+    {
+      "events": 138,
+      "evidence": "reports/release-validation/v0.12.0/topic-lab-schema-validation.json",
+      "id": "topic-lab-schemas",
+      "manifests": 19,
+      "scenarios": 19,
+      "status": "passed"
+    },
+    {
+      "evidence": "reports/release-validation/v0.12.0/manual-gates/trajectory-fixtures.txt",
+      "id": "trajectory-positive-negative-fixtures",
+      "status": "passed"
+    },
+    {
+      "duration_ms": 44015.925,
+      "errors": 0,
+      "evidence": "reports/test-results/v0.12.0/test_matrix.json",
+      "failed": 0,
+      "id": "unit-integration-tests",
+      "passed": 235,
+      "skipped": 0,
+      "status": "passed",
+      "test_count": 235
+    },
+    {
+      "evidence": "docs/figures/README.md and docs/figures/figure_manifest.json",
+      "figure_count": 39,
+      "id": "visual-gallery",
+      "manifest_paths_portable": true,
+      "status": "passed",
+      "topic_workflow_diagrams": 19
+    },
+    {
+      "id": "wheel-build-and-isolated-import",
+      "isolated_imports": [
+        "agentlab",
+        "agentlab.topic_labs.run_all_topic_labs",
+        "agentlab.browser_cua.BrowserActionPolicy",
+        "agentlab.software_factory.SoftwareDeliveryFactory",
+        "agentlab.use_cases.evaluation_workbench.EvaluationWorkbench"
+      ],
+      "status": "passed",
+      "wheel": "agent_systems_lab-0.12.0-py3-none-any.whl",
+      "wheel_sha256": "c988cd3d54e4bd90b66bb5a47feecefc5cd4ff6bcbb0fa2490c2c8336dc8823c"
+    }
+  ],
+  "checks_failed": 0,
+  "checks_passed": 24,
+  "generated_at": "2026-12-27T10:21:05.194139+00:00",
+  "headline_metrics": {
+    "benchmark_trials": 900,
+    "figures": 39,
+    "json_files": 1125,
+    "jsonl_files": 142,
+    "local_links_checked": 679,
+    "markdown_files": 241,
+    "release_checks": 24,
+    "test_count": 235,
+    "tests_passed": 235,
+    "topic_lab_artifacts_hashed": 152,
+    "topic_labs": 19,
+    "topic_lifecycle_traces": 19,
+    "topic_projects": 19,
+    "topic_workflow_diagrams": 19
+  },
+  "limitations": [
+    "The architecture benchmark is a deterministic synthetic simulator, not live-model performance.",
+    "The browser CUA evidence uses a local fixture and ephemeral Chromium context; it is not arbitrary-web or desktop automation.",
+    "The formal-model report validates TLA+ artifact/config contracts; TLC model-checker execution is not implied.",
+    "Container deployment checks are static configuration checks; Docker image build/runtime was not executed by those checks.",
+    "GRPO/PRM demonstrations are synthetic mechanics, not distributed neural-model training.",
+    "The local A2A adapter is not full wire-protocol conformance.",
+    "No live Groq/provider request was executed in this release validation."
+  ],
+  "release": "0.12.0",
+  "schema_version": "1.0",
+  "status": "passed",
+  "verification_mode": "Evidence consolidated from independently executed commands and artifact verifiers. The repository also includes scripts/validate_release.py for a one-command rerun in a fully provisioned environment."
+}

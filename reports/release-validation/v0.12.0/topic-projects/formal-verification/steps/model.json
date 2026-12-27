@@ -1,0 +1,22 @@
+{
+  "counterexample": [
+    "bypass_approval",
+    "VIOLATION: terminal_requires_approval"
+  ],
+  "safe_model": {
+    "counterexample": null,
+    "detail": "All 5 reachable states satisfy all invariants",
+    "passed": true,
+    "visited_states": 5
+  },
+  "safe_visited_states": 5,
+  "unsafe_model": {
+    "counterexample": [
+      "bypass_approval",
+      "VIOLATION: terminal_requires_approval"
+    ],
+    "detail": "completed state must have approval evidence",
+    "passed": false,
+    "visited_states": 2
+  }
+}

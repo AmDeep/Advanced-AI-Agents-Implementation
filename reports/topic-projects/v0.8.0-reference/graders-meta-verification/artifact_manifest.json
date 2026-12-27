@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "6c7ed065deedc09be5330fdac7216c3e604fa22c17f0bf984f0c1670bfa1c2ef",
+      "size_bytes": 782
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "a30603643ff8823795fdff336488f9d457a9763a1ef7df5b2c8d6e6086ab2ea2",
+      "size_bytes": 151
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "951380d2542104f90b2fb6b703e3cccbce680da3dda4310ddd0f513d99d1e769",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "6ddb8e9f67e7836ad80e5d2a51ac8150c26015ad5380627f7290b266931a612b",
+      "size_bytes": 4494
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "3128ece05b34f667243df45f200579c82b97c2e1d6bff256beb064201783e9b7",
+      "size_bytes": 140
+    },
+    {
+      "path": "result.json",
+      "sha256": "fda07b8e26abb2f4a918e19db342ae1039077ba91dfcf34f8c531e3cf4168d78",
+      "size_bytes": 1677
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "1db4cc36ddde29eb39edce01eb61bda036beb363234d72501e0f737371e589c5",
+      "size_bytes": 1013
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "292c60c685e75367a26c425de22ef5cbea8939afbc79f43b5330b02decd150b1",
+      "size_bytes": 310
+    },
+    {
+      "path": "steps/calibrate.json",
+      "sha256": "f199a201455cddd0a6f9e5bb7a6fc257b08857ba4ef85a60e15ab8261200ff17",
+      "size_bytes": 712
+    },
+    {
+      "path": "steps/slice_analysis.json",
+      "sha256": "51b5301bcb59feae760bc3693d39d846ac83c1dfb50353bb3a9c6dbddfb36bd5",
+      "size_bytes": 255
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "a30603643ff8823795fdff336488f9d457a9763a1ef7df5b2c8d6e6086ab2ea2",
+      "size_bytes": 151
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "351b6e3adc49532594ec153800d824ee3b7f4924dc56eecc36ab42836d7313b2",
+      "size_bytes": 693
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "8028a5dd18f34d458edd7aebd2a970cf",
+  "schema_version": "1.0"
+}

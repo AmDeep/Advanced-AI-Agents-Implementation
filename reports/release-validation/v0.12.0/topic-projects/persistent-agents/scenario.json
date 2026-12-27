@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for persistent-agents.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "persistent-agents",
+  "workflow_name": "persistent-agent-memory",
+  "workflow_version": "1.0.0"
+}

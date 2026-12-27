@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "cross_session_scope": true,
+    "human_review_gate": true,
+    "restart_recovery": true
+  },
+  "passed": true
+}

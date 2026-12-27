@@ -1,0 +1,67 @@
+{
+  "max_parallel_steps": 3,
+  "name": "agent-swarm-incident-triage",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "decompose objective and assign specialists",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "plan"
+    },
+    {
+      "depends_on": [
+        "plan"
+      ],
+      "description": "parallel impact analysis",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "impact"
+    },
+    {
+      "depends_on": [
+        "plan"
+      ],
+      "description": "parallel technical hypothesis analysis",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "technical"
+    },
+    {
+      "depends_on": [
+        "plan"
+      ],
+      "description": "parallel customer communication analysis",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "communications"
+    },
+    {
+      "depends_on": [
+        "impact",
+        "technical",
+        "communications"
+      ],
+      "description": "reconcile specialist outputs",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "synthesize"
+    },
+    {
+      "depends_on": [
+        "synthesize"
+      ],
+      "description": "verify synthesis guardrails",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

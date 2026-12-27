@@ -1,0 +1,10 @@
+{
+  "allowed": {
+    "ok": true,
+    "output": {
+      "service": "checkout",
+      "status": "degraded"
+    }
+  },
+  "unknown_tool_denied": true
+}

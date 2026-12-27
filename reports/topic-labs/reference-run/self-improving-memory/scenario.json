@@ -1,0 +1,64 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "true",
+      "path": "requires_review"
+    },
+    {
+      "op": "len_gte",
+      "path": "distilled_facts",
+      "value": 1
+    }
+  ],
+  "controls": [
+    "Keep source-level provenance and review status.",
+    "Use expiry, conflict resolution and deletion workflows.",
+    "Do not autonomously promote shared memory without an explicit policy."
+  ],
+  "demo": "memory-distillation",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Repeated falsehoods can be distilled into a persistent misconception.",
+    "Cross-user memory can leak information.",
+    "A candidate is treated as approved merely because it recurs."
+  ],
+  "implementation_files": [
+    "src/agentlab/distillation.py",
+    "src/agentlab/memory.py"
+  ],
+  "objective": "Extract repeated episodes into provenance-linked memory candidates, require review before promotion, and keep semantic facts separate from raw logs.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://docs.letta.com/configuration/memory",
+    "https://github.com/mem0ai/mem0",
+    "https://github.com/getzep/graphiti",
+    "https://arxiv.org/abs/2304.03442"
+  ],
+  "runtime_boundary": "Memory candidates require provenance, conflict resolution, scope, deletion propagation and human review; repetition is not truth.",
+  "schema_version": "1.0",
+  "slug": "self-improving-memory",
+  "test_files": [
+    "tests/test_memory_reliability.py"
+  ],
+  "title": "Self-improving memory and distillation",
+  "topic_id": "T16",
+  "workflow": [
+    "Capture raw episodes with timestamps, source IDs and scope.",
+    "Normalize and cluster repeated patterns.",
+    "Estimate recurrence/confidence and retain source references.",
+    "Create a reviewable memory candidate.",
+    "Approve, reject or edit the candidate before promotion.",
+    "Retrieve approved memories by scope and monitor staleness/conflicts."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "all_quality_gates_passed": true,
+  "drafts_created": 3,
+  "human_review_required": 2,
+  "messages_sent": 0,
+  "policy_version": "1.0",
+  "ready_to_send": 1,
+  "status": "passed",
+  "ticket_count": 3
+}

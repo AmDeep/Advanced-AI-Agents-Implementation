@@ -1,0 +1,79 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "first_send_accepted"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "duplicate_rejected"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "operator": "eq",
+      "passed": true,
+      "path": "received_count"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "agent_discovered"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "task_created"
+    },
+    {
+      "actual": "completed",
+      "expected": "completed",
+      "operator": "eq",
+      "passed": true,
+      "path": "task_final_state"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "operator": "eq",
+      "passed": true,
+      "path": "artifact_count"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "operator": "eq",
+      "passed": true,
+      "path": "context_task_count"
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "task_persisted_after_store_reopen"
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "len_eq",
+      "passed": true,
+      "path": "task_state_history"
+    }
+  ],
+  "passed": true,
+  "passed_count": 10,
+  "slug": "cross-session-a2a",
+  "topic_id": "T06",
+  "total_count": 10
+}

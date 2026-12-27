@@ -1,0 +1,16 @@
+{
+  "noisy": {
+    "output_truncated": true,
+    "stdout_chars": 181
+  },
+  "resource_limits_applied": true,
+  "safe": {
+    "returncode": 0,
+    "stdout": "{'status': 'ok', 'sum': 45}\n",
+    "timed_out": false
+  },
+  "timeout": {
+    "returncode": 124,
+    "timed_out": true
+  }
+}

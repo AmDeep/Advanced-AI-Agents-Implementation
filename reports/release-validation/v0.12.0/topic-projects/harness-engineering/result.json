@@ -1,0 +1,55 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "configure",
+    "guarded_tool",
+    "verify"
+  ],
+  "duration_ms": 24.436,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "configure": {
+      "remaining_tokens": 350,
+      "response": "1. Clarify objective. 2. Split into independently verifiable tasks. 3. Execute within budget. 4. Check results.",
+      "spent_tokens": 50,
+      "trace": [
+        {
+          "estimated_tokens": 98,
+          "event": "model_request",
+          "provider": "deterministic",
+          "remaining_before": 400
+        },
+        {
+          "actual_tokens": 50,
+          "event": "model_response",
+          "input_tokens": 22,
+          "model": "agentlab-rule-engine",
+          "output_tokens": 28,
+          "remaining_after": 350
+        }
+      ]
+    },
+    "guarded_tool": {
+      "allowed": {
+        "ok": true,
+        "output": {
+          "service": "checkout",
+          "status": "degraded"
+        }
+      },
+      "unknown_tool_denied": true
+    },
+    "verify": {
+      "criteria": {
+        "budget_enforced": true,
+        "telemetry_recorded": true,
+        "tool_allowlist": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "e31b0efbe8db4a25a5b8bcd08ebb2c2a",
+  "workflow_name": "agent-harness-policy-and-observability"
+}

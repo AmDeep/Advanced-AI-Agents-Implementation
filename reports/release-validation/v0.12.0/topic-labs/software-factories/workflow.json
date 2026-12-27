@@ -1,0 +1,69 @@
+{
+  "controls": [
+    "Protect test policy and critical files.",
+    "Run in an ephemeral workspace and pin dependencies.",
+    "Require independent review and signed artifacts for production release."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Agents may alter tests to make a patch pass.",
+    "Generated code may leak secrets or include unsafe dependencies.",
+    "A green local run may not reproduce on clean CI."
+  ],
+  "implementation_files": [
+    "src/agentlab/factory.py",
+    "src/agentlab/pipeline.py"
+  ],
+  "objective": "Turn an approved specification into a multi-file artifact, compile and test it in an isolated workspace, enforce acceptance gates and publish a checksummed build manifest.",
+  "runtime_boundary": "Generated code runs only inside the declared local validation harness; promotion requires review, dependency checks and isolated execution.",
+  "schema_version": "1.0",
+  "slug": "software-factories",
+  "test_files": [
+    "tests/test_factory_project.py",
+    "tests/test_pipeline.py"
+  ],
+  "topic_id": "T12",
+  "workflow_steps": [
+    {
+      "description": "Ingest issue/brief and repository constraints.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Create plan and dependency-aware task list.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Generate source, tests and documentation as a patch set.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Run static checks, formatting, type checks, unit/integration tests and security scans.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Run acceptance tests against a clean checkout.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Require a release gate and produce artifact provenance.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

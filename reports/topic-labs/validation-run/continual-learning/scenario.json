@@ -1,0 +1,62 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "eq",
+      "path": "retention",
+      "value": 1.0
+    },
+    {
+      "op": "gte",
+      "path": "reference_tasks",
+      "value": 2
+    }
+  ],
+  "controls": [
+    "Report average accuracy, backward transfer/forgetting and task order.",
+    "Version memory and allow user deletion.",
+    "Distinguish retrieval augmentation, adapter updates and full model training."
+  ],
+  "demo": "continual-learning",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "New skill acquisition can overwrite prior behavior.",
+    "Replay buffers can retain stale or sensitive data.",
+    "Memory accumulation is mislabeled as weight-level continual learning."
+  ],
+  "implementation_files": [
+    "src/agentlab/learning.py"
+  ],
+  "objective": "Introduce new tasks over time, preserve a bounded replay buffer, measure retention on prior tasks and detect forgetting instead of reporting only new-task performance.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://voyager.minedojo.org/",
+    "https://arxiv.org/abs/2303.11366",
+    "https://arxiv.org/abs/2310.08560"
+  ],
+  "runtime_boundary": "The replay buffer demonstrates retention bookkeeping, not neural continual learning; measure transfer, forgetting and data governance in realistic tasks.",
+  "schema_version": "1.0",
+  "slug": "continual-learning",
+  "test_files": [
+    "tests/test_safety_learning.py"
+  ],
+  "title": "Continual learning for agents",
+  "topic_id": "T11",
+  "workflow": [
+    "Create a baseline task suite and record initial skill state.",
+    "Learn sequential tasks and maintain bounded rehearsal examples.",
+    "Evaluate both new-task acquisition and previous-task retention.",
+    "Report forgotten tasks and replay coverage.",
+    "Separate in-context memory updates from actual parameter updates."
+  ]
+}

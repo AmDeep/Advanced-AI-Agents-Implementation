@@ -1,0 +1,10 @@
+{
+  "false_negatives": 0,
+  "false_positives": 3,
+  "precision": 0.571429,
+  "recall": 1.0,
+  "warnings": [
+    "false positives may allow unsupported answers through",
+    "grader failed one or more calibration thresholds; do not use it as a gate"
+  ]
+}

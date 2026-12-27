@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "acceptance_test_links": true,
+      "all_requirements_mapped": true,
+      "brief_valid": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "parse_brief",
+    "traceability",
+    "verify"
+  ],
+  "duration_ms": 30.56,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "d2bce3dc03b778d46307563a2e2ce1cfa7a3668ec456321a004fa870943e2462",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "db27bd789f024ce2a2dea1b74daf0f3d"
+  },
+  "output_dir": ".",
+  "project_slug": "spec-driven-engineering",
+  "run_id": "db27bd789f024ce2a2dea1b74daf0f3d",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:05.216600+00:00",
+  "status": "passed",
+  "workflow_name": "spec-driven-brief-traceability"
+}

@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": 0,
+      "expected": 0,
+      "operator": "len_eq",
+      "passed": true,
+      "path": "valid_brief_errors"
+    },
+    {
+      "actual": 3,
+      "expected": 1,
+      "operator": "len_gte",
+      "passed": true,
+      "path": "invalid_brief_errors"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "spec-driven-engineering",
+  "topic_id": "T14",
+  "total_count": 2
+}

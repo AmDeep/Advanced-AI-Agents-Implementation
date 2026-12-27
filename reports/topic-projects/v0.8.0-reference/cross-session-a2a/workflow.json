@@ -1,0 +1,45 @@
+{
+  "max_parallel_steps": 4,
+  "name": "cross-session-a2a-task-coordination",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "discover"
+    },
+    {
+      "depends_on": [
+        "discover"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "execute_task"
+    },
+    {
+      "depends_on": [
+        "execute_task"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "recover_and_deliver"
+    },
+    {
+      "depends_on": [
+        "recover_and_deliver"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}
