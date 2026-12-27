@@ -1,0 +1,18 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "plan" [label="plan\ndecompose objective and assign specialists"];
+  "impact" [label="impact\nparallel impact analysis"];
+  "technical" [label="technical\nparallel technical hypothesis analysis"];
+  "communications" [label="communications\nparallel customer communication analysis"];
+  "synthesize" [label="synthesize\nreconcile specialist outputs"];
+  "verify" [label="verify\nverify synthesis guardrails"];
+  "plan" -> "impact";
+  "plan" -> "technical";
+  "plan" -> "communications";
+  "impact" -> "synthesize";
+  "technical" -> "synthesize";
+  "communications" -> "synthesize";
+  "synthesize" -> "verify";
+}

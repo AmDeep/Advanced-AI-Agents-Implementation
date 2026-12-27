@@ -1,0 +1,20 @@
+{
+  "demo": "persistent-agents",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Persist episodic run information, reopen the store in a later process, retrieve only the correct thread/session scope, and treat recalled content as untrusted context.",
+  "provider": "deterministic/offline",
+  "run_id": "a59d7360-7b26-489c-b0a5-1e14b6328d99",
+  "runtime_ms": 16.189,
+  "scenario_path": "examples/topic-labs/02-persistent-agents/scenario.json",
+  "schema_version": "1.0",
+  "slug": "persistent-agents",
+  "status": "passed",
+  "title": "Persistent agents and cross-session memory",
+  "topic_id": "T02"
+}

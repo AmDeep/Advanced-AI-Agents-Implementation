@@ -1,0 +1,14 @@
+{
+  "distilled_facts": [
+    {
+      "confidence": 0.667,
+      "requires_human_review": true,
+      "source_record_ids": [
+        1,
+        2
+      ],
+      "text": "validate tool output before acting"
+    }
+  ],
+  "requires_review": true
+}

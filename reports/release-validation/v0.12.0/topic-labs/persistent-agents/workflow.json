@@ -1,0 +1,68 @@
+{
+  "controls": [
+    "Separate thread checkpoint state from cross-session semantic memory.",
+    "Scope every record by tenant, agent and session in production.",
+    "Use provenance, expiry, deletion and review controls for durable memory."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Cross-tenant retrieval leaks private information.",
+    "Stale or malicious memory is treated as policy.",
+    "A store is mistaken for a workflow checkpoint or event log."
+  ],
+  "implementation_files": [
+    "src/agentlab/memory.py"
+  ],
+  "objective": "Persist episodic run information, reopen the store in a later process, retrieve only the correct thread/session scope, and treat recalled content as untrusted context.",
+  "runtime_boundary": "Thread checkpoints and cross-session semantic memory are distinct concerns; historical memory is treated as untrusted context.",
+  "schema_version": "1.0",
+  "slug": "persistent-agents",
+  "test_files": [
+    "tests/test_memory_orchestration.py",
+    "tests/test_memory_reliability.py"
+  ],
+  "topic_id": "T02",
+  "workflow_steps": [
+    {
+      "description": "Capture an episode with session and agent provenance.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Commit it to durable storage.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Close and reopen the storage layer to simulate process restart.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Retrieve only memory in the requested session scope.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Inject retrieved facts as untrusted context and keep policy in the system layer.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Record what was recalled so it can be audited.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

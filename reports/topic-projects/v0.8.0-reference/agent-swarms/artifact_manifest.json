@@ -1,0 +1,82 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "191898db29ccfd26884d1bae61baab559247f72e230d1562e4f2203722df0034",
+      "size_bytes": 949
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "f34c9e6aa9208919c879c67a97b2fa43d64ac73e87abe7940832496abdf3487c",
+      "size_bytes": 120
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "da7eb9cfc808c1b2e4497c72246d7170d6e2618a6f6532816543ec9de887d577",
+      "size_bytes": 28672
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "6c0841f0327f31c3a4d157db2d457db31d933cf35cad711242d8a33ff9e9335b",
+      "size_bytes": 7059
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "67d62b9a8f4be87a3029f00da16ee0f76709e43ef72df7ae3bbf3fbe741bfe1c",
+      "size_bytes": 114
+    },
+    {
+      "path": "result.json",
+      "sha256": "ae4509974ff1b1d9c5aa07a61899c169d2efbc59713d8c020485b8f4f8353e85",
+      "size_bytes": 1753
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "2023c18197f35f95897d622b085f32620a73a07e44e54c461587ad508376a030",
+      "size_bytes": 1003
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "9ee4f6a76fdee2e82a48ca713bd60dd1c6d2f16c63c605ba12fa80d3f5e88684",
+      "size_bytes": 275
+    },
+    {
+      "path": "steps/communications.json",
+      "sha256": "a1dc414c5510e0a977696edf2372216d8799aa73fac5e053d141b3993ae74120",
+      "size_bytes": 172
+    },
+    {
+      "path": "steps/impact.json",
+      "sha256": "1d1ebba007ef3cd81b91bdcf6562807de9f53ad16e979a8d767917f3a7960d9f",
+      "size_bytes": 146
+    },
+    {
+      "path": "steps/plan.json",
+      "sha256": "4f3717ffb74a7ee9eb29f2c1244e02ab7a10acff029463876cd7d07b36a36e8c",
+      "size_bytes": 163
+    },
+    {
+      "path": "steps/synthesize.json",
+      "sha256": "9d150b513bdd9455e77359a122d618fb563b5113f68817d5038e18af6ba50bb6",
+      "size_bytes": 305
+    },
+    {
+      "path": "steps/technical.json",
+      "sha256": "678dbd821211312d8938a5ed3992c0edd228c5e2d9a9fd1c3f9f26321c3a3436",
+      "size_bytes": 181
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "f34c9e6aa9208919c879c67a97b2fa43d64ac73e87abe7940832496abdf3487c",
+      "size_bytes": 120
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "d88aa0f647fa1fab5133262555a4d669090118dbe6c0a92689e6fd5e4f4b9b39",
+      "size_bytes": 1495
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "9e7621bde4c841e0bc7d2c39e6d7c535",
+  "schema_version": "1.0"
+}

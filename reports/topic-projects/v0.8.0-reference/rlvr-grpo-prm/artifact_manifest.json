@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "367c8a789fd22f88dcc5a547fe920c30dcdf67367f55706b6db90a45f5b467a8",
+      "size_bytes": 760
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "a2f5f84b0492be147ce0973e30ed13d7649d6aa16dc9bfb4b071b755f48e2ae2",
+      "size_bytes": 153
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "ea93340adc8bd74e641cfb672649ea212e43c277244a592553dbaaab47c657f9",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "9f491ce2d99da459391579ac3d7e37a7292c611b6c22c74dfd7b49359e903d23",
+      "size_bytes": 4202
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "2a35048b434db88671179a705aab6dbcc1080239bbe8b33b2e2fcc821b9c88f3",
+      "size_bytes": 116
+    },
+    {
+      "path": "result.json",
+      "sha256": "0fecb8183144e8f068a9bbc88d9880bf157e92d49788ebac75eb3dc718bb4e3c",
+      "size_bytes": 1269
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "e47b23aa0805bbf419a8e0428623341a8771e6d2a42000de32ec52e5279913d9",
+      "size_bytes": 993
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "820b3e18f811ea257ff2db09f88b6accde87871806ee3bfbc90fc70addaa7a5f",
+      "size_bytes": 280
+    },
+    {
+      "path": "steps/process_reward.json",
+      "sha256": "529e2b9bda32bfb6c068bc35bd16825e1684df17de53c41cdd7f13e70b80a6e5",
+      "size_bytes": 262
+    },
+    {
+      "path": "steps/train.json",
+      "sha256": "cbe2fb8f2d28432b4ecc9cd7dfd281caa7f522def83ce5c29de13b18d0f4c5ec",
+      "size_bytes": 361
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "a2f5f84b0492be147ce0973e30ed13d7649d6aa16dc9bfb4b071b755f48e2ae2",
+      "size_bytes": 153
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "024e9f7155805768f5d9a18996647a5a8165b98a1dca74953c38576ecbe17062",
+      "size_bytes": 679
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "b8a386ba1f5d4d25bff78ec5288d79a8",
+  "schema_version": "1.0"
+}

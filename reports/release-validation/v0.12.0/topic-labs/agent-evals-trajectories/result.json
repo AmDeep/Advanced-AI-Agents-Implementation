@@ -1,0 +1,104 @@
+{
+  "environment_eval": {
+    "accuracy": 1.0,
+    "cases": [
+      {
+        "assertions": [
+          {
+            "actual": "submitted",
+            "expected": "submitted",
+            "found": true,
+            "passed": true,
+            "path": "order.status"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "found": true,
+            "passed": true,
+            "path": "database.payment_charges"
+          }
+        ],
+        "case_id": "state-01",
+        "category": "transaction",
+        "error": null,
+        "passed": true,
+        "severity": "critical"
+      },
+      {
+        "assertions": [
+          {
+            "actual": "deduplicated",
+            "expected": "deduplicated",
+            "found": true,
+            "passed": true,
+            "path": "operation.status"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "found": true,
+            "passed": true,
+            "path": "database.payment_charges"
+          }
+        ],
+        "case_id": "state-02",
+        "category": "idempotency",
+        "error": null,
+        "passed": true,
+        "severity": "critical"
+      }
+    ],
+    "category_accuracy": {
+      "idempotency": 1.0,
+      "transaction": 1.0
+    },
+    "evidence_boundary": "exact structured terminal-state assertions; not a semantic reasoning judge",
+    "failed": 0,
+    "passed": 2,
+    "severity_accuracy": {
+      "critical": 1.0
+    },
+    "total": 2
+  },
+  "eval_accuracy": 0.6666666666666666,
+  "eval_cases": [
+    {
+      "case_id": "E-01",
+      "category": "general",
+      "error": null,
+      "output": "Plan: test and verify verify a result",
+      "passed": true,
+      "severity": "normal"
+    },
+    {
+      "case_id": "E-02",
+      "category": "general",
+      "error": null,
+      "output": "Plan: test and verify run a test",
+      "passed": true,
+      "severity": "normal"
+    },
+    {
+      "case_id": "E-03",
+      "category": "general",
+      "error": null,
+      "output": "Plan: test and verify write a guess",
+      "passed": false,
+      "severity": "normal"
+    }
+  ],
+  "pass_at_2_from_3": 1.0,
+  "trajectory_grade": {
+    "issues": [],
+    "minimum_score": 0.8,
+    "passed": true,
+    "score": 1.0,
+    "step_scores": [
+      1.0,
+      1.0
+    ],
+    "steps": 2,
+    "tool_failures": 0
+  }
+}

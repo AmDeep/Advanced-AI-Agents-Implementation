@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "capability_match": true,
+      "cost_within_ceiling": true,
+      "fallback_budgeted": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "route",
+    "fallback_policy",
+    "verify"
+  ],
+  "duration_ms": 30.504,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "ccaba85fa3e7b3b06a564ce05182467f755d8664b0a13f15e9e76fc7a46b324e",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "156ff86a1c464e14b8bc15da5cc72e30"
+  },
+  "output_dir": ".",
+  "project_slug": "model-token-routing",
+  "run_id": "156ff86a1c464e14b8bc15da5cc72e30",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:05.448621+00:00",
+  "status": "passed",
+  "workflow_name": "model-token-routing-budgeted-fallback"
+}

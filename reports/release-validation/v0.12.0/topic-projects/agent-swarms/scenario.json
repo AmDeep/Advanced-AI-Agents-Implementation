@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for agent-swarms.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "agent-swarms",
+  "workflow_name": "agent-swarm-incident-triage",
+  "workflow_version": "1.0.0"
+}

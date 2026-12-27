@@ -1,0 +1,265 @@
+{
+  "benchmark_figures": [
+    {
+      "png": "benchmark-completion.png",
+      "svg": "benchmark-completion.svg"
+    },
+    {
+      "png": "benchmark-safety.png",
+      "svg": "benchmark-safety.svg"
+    },
+    {
+      "png": "benchmark-cost-latency.png",
+      "svg": "benchmark-cost-latency.svg"
+    },
+    {
+      "png": "benchmark-difficulty.png",
+      "svg": "benchmark-difficulty.svg"
+    },
+    {
+      "png": "benchmark-risk-slices.png",
+      "svg": "benchmark-risk-slices.svg"
+    },
+    {
+      "png": "benchmark-p95-latency.png",
+      "svg": "benchmark-p95-latency.svg"
+    },
+    {
+      "png": "benchmark-family-heatmap.png",
+      "svg": "benchmark-family-heatmap.svg"
+    }
+  ],
+  "browser_cua_evidence": {
+    "negative_run_status": "failed",
+    "png": "browser-cua-evidence.png",
+    "rejected_action_count": 0,
+    "successful_action_count": 2,
+    "svg": "browser-cua-evidence.svg"
+  },
+  "figure_count": 39,
+  "platform_architecture": {
+    "png": "system-architecture.png",
+    "svg": "system-architecture.svg"
+  },
+  "software_factory_architecture": {
+    "png": "software-factory-architecture.png",
+    "svg": "software-factory-architecture.svg"
+  },
+  "software_factory_gate_results": {
+    "png": "software-factory-gate-results.png",
+    "svg": "software-factory-gate-results.svg"
+  },
+  "test_matrix_figure": {
+    "png": "test-matrix-by-module.png",
+    "svg": "test-matrix-by-module.svg"
+  },
+  "test_timing_figures": {
+    "distribution": {
+      "png": "test-duration-distribution.png",
+      "svg": "test-duration-distribution.svg"
+    },
+    "slowest": {
+      "png": "slowest-test-cases.png",
+      "svg": "slowest-test-cases.svg"
+    }
+  },
+  "topic_workflow_complexity": {
+    "png": "topic-workflow-complexity.png",
+    "svg": "topic-workflow-complexity.svg"
+  },
+  "topic_workflow_figures": [
+    {
+      "dependency_edges": 7,
+      "dot": "topics/agent-swarms.dot",
+      "png": "topics/agent-swarms.png",
+      "slug": "agent-swarms",
+      "steps": 6,
+      "svg": "topics/agent-swarms.svg",
+      "workflow": "agent-swarm-incident-triage"
+    },
+    {
+      "dependency_edges": 3,
+      "dot": "topics/persistent-agents.dot",
+      "png": "topics/persistent-agents.png",
+      "slug": "persistent-agents",
+      "steps": 4,
+      "svg": "topics/persistent-agents.svg",
+      "workflow": "persistent-agent-memory"
+    },
+    {
+      "dependency_edges": 1,
+      "dot": "topics/formal-verification.dot",
+      "png": "topics/formal-verification.png",
+      "slug": "formal-verification",
+      "steps": 2,
+      "svg": "topics/formal-verification.svg",
+      "workflow": "formal-verification-model-checking"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/graders-meta-verification.dot",
+      "png": "topics/graders-meta-verification.png",
+      "slug": "graders-meta-verification",
+      "steps": 3,
+      "svg": "topics/graders-meta-verification.svg",
+      "workflow": "grader-calibration-meta-verification"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/computer-use-agents.dot",
+      "png": "topics/computer-use-agents.png",
+      "slug": "computer-use-agents",
+      "steps": 3,
+      "svg": "topics/computer-use-agents.svg",
+      "workflow": "computer-use-observe-act-verify"
+    },
+    {
+      "dependency_edges": 3,
+      "dot": "topics/cross-session-a2a.dot",
+      "png": "topics/cross-session-a2a.png",
+      "slug": "cross-session-a2a",
+      "steps": 4,
+      "svg": "topics/cross-session-a2a.svg",
+      "workflow": "cross-session-a2a-task-coordination"
+    },
+    {
+      "dependency_edges": 1,
+      "dot": "topics/agent-sandboxes.dot",
+      "png": "topics/agent-sandboxes.png",
+      "slug": "agent-sandboxes",
+      "steps": 2,
+      "svg": "topics/agent-sandboxes.svg",
+      "workflow": "agent-sandbox-resource-boundaries"
+    },
+    {
+      "dependency_edges": 1,
+      "dot": "topics/test-time-compute.dot",
+      "png": "topics/test-time-compute.png",
+      "slug": "test-time-compute",
+      "steps": 2,
+      "svg": "topics/test-time-compute.svg",
+      "workflow": "test-time-compute-adaptive-search"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/agent-evals-trajectories.dot",
+      "png": "topics/agent-evals-trajectories.png",
+      "slug": "agent-evals-trajectories",
+      "steps": 3,
+      "svg": "topics/agent-evals-trajectories.svg",
+      "workflow": "agent-evaluations-trajectory-grading"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/rlvr-grpo-prm.dot",
+      "png": "topics/rlvr-grpo-prm.png",
+      "slug": "rlvr-grpo-prm",
+      "steps": 3,
+      "svg": "topics/rlvr-grpo-prm.svg",
+      "workflow": "rlvr-grpo-process-reward-model"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/continual-learning.dot",
+      "png": "topics/continual-learning.png",
+      "slug": "continual-learning",
+      "steps": 3,
+      "svg": "topics/continual-learning.svg",
+      "workflow": "continual-learning-replay-retention"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/software-factories.dot",
+      "png": "topics/software-factories.png",
+      "slug": "software-factories",
+      "steps": 3,
+      "svg": "topics/software-factories.svg",
+      "workflow": "software-factory-build-and-verify"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/harness-engineering.dot",
+      "png": "topics/harness-engineering.png",
+      "slug": "harness-engineering",
+      "steps": 3,
+      "svg": "topics/harness-engineering.svg",
+      "workflow": "agent-harness-policy-and-observability"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/spec-driven-engineering.dot",
+      "png": "topics/spec-driven-engineering.png",
+      "slug": "spec-driven-engineering",
+      "steps": 3,
+      "svg": "topics/spec-driven-engineering.svg",
+      "workflow": "spec-driven-brief-traceability"
+    },
+    {
+      "dependency_edges": 1,
+      "dot": "topics/graph-loop-engineering.dot",
+      "png": "topics/graph-loop-engineering.png",
+      "slug": "graph-loop-engineering",
+      "steps": 2,
+      "svg": "topics/graph-loop-engineering.svg",
+      "workflow": "graph-loop-quality-convergence"
+    },
+    {
+      "dependency_edges": 3,
+      "dot": "topics/self-improving-memory.dot",
+      "png": "topics/self-improving-memory.png",
+      "slug": "self-improving-memory",
+      "steps": 4,
+      "svg": "topics/self-improving-memory.svg",
+      "workflow": "self-improving-memory-distillation"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/long-horizon-reliability.dot",
+      "png": "topics/long-horizon-reliability.png",
+      "slug": "long-horizon-reliability",
+      "steps": 3,
+      "svg": "topics/long-horizon-reliability.svg",
+      "workflow": "long-horizon-checkpoint-retry-replay"
+    },
+    {
+      "dependency_edges": 1,
+      "dot": "topics/context-engineering.dot",
+      "png": "topics/context-engineering.png",
+      "slug": "context-engineering",
+      "steps": 2,
+      "svg": "topics/context-engineering.svg",
+      "workflow": "context-engineering-evidence-compaction"
+    },
+    {
+      "dependency_edges": 2,
+      "dot": "topics/model-token-routing.dot",
+      "png": "topics/model-token-routing.png",
+      "slug": "model-token-routing",
+      "steps": 3,
+      "svg": "topics/model-token-routing.svg",
+      "workflow": "model-token-routing-budgeted-fallback"
+    }
+  ],
+  "use_case_figures": {
+    "browser-cua": {
+      "png": "use-case-browser-cua.png",
+      "svg": "use-case-browser-cua.svg"
+    },
+    "evaluation-workbench": {
+      "png": "use-case-evaluation-workbench.png",
+      "svg": "use-case-evaluation-workbench.svg"
+    },
+    "incident-operations": {
+      "png": "use-case-incident-operations.png",
+      "svg": "use-case-incident-operations.svg"
+    },
+    "software-delivery-factory": {
+      "png": "use-case-software-delivery-factory.png",
+      "svg": "use-case-software-delivery-factory.svg"
+    },
+    "support-desk": {
+      "png": "use-case-support-desk.png",
+      "svg": "use-case-support-desk.svg"
+    }
+  }
+}

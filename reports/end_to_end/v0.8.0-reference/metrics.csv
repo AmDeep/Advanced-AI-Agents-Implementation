@@ -1,0 +1,10 @@
+metric,value
+rows_seen,14
+unique_invoices_seen,13
+duplicates_removed,1
+retained_rows,7
+quarantined_rows,7
+total_CAD,1220.00
+total_EUR,300.00
+total_JPY,15000.00
+total_USD,1450.00

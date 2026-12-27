@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "all_reference_cases_pass": true,
+      "repeatable_trials": true,
+      "uncertainty_reported": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "benchmark",
+    "trajectory",
+    "verify"
+  ],
+  "duration_ms": 40.38,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "8341044fec57241ff4449043f124903d3ba59d76c618169132678f57368aec87",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "70df9476e6d34dac8d2a6a4fd3534675"
+  },
+  "output_dir": ".",
+  "project_slug": "agent-evals-trajectories",
+  "run_id": "70df9476e6d34dac8d2a6a4fd3534675",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:04.923618+00:00",
+  "status": "passed",
+  "workflow_name": "agent-evaluations-trajectory-grading"
+}

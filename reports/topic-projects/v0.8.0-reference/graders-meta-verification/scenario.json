@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for graders-meta-verification.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "graders-meta-verification",
+  "workflow_name": "grader-calibration-meta-verification",
+  "workflow_version": "1.0.0"
+}

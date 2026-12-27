@@ -1,0 +1,12 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "discover" [label="discover\nExecute step"];
+  "execute_task" [label="execute_task\nExecute step"];
+  "recover_and_deliver" [label="recover_and_deliver\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "discover" -> "execute_task";
+  "execute_task" -> "recover_and_deliver";
+  "recover_and_deliver" -> "verify";
+}

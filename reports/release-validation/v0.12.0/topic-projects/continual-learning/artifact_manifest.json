@@ -1,0 +1,67 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "64050336b6381f09ae9c331d78ff4e68102791d6692f255f29a55a22c915e3fb",
+      "size_bytes": 780
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "9f777cef4ca00381bb72811017171b7f222585c299ed0fe6eb319d79ddcb436f",
+      "size_bytes": 150
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "aea6d012665a056858f93726b80abe64fa2f77a6ab361c4ded4ee66d857e7e5b",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "e7806a7332115ea01bfba721972e880e3c46f9288f43013e1ce4a87dffb36650",
+      "size_bytes": 4644
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "51248d3793e9229516299a79d1bed062853cea6480af3b38e4bd8b15ce8e1fc7",
+      "size_bytes": 126
+    },
+    {
+      "path": "result.json",
+      "sha256": "88dd1cd1aa805404ce62c49c2f1143d48d0db33497a3dd98b24725e0810b09a8",
+      "size_bytes": 1923
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "f6716112e74bd2c7fd8174a714308dfda10e2e94b27c7f7a1b29358573ce42d1",
+      "size_bytes": 1010
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "a39723d0530990835927df3922d0284201b4c7b15f4026388ad3b2a1d6d76393",
+      "size_bytes": 295
+    },
+    {
+      "path": "steps/initial_learning.json",
+      "sha256": "6cda801d34750778a657724c76d0d03e429f611a01b51e762bf46bf74096a76a",
+      "size_bytes": 429
+    },
+    {
+      "path": "steps/stream_update.json",
+      "sha256": "5705b98486fd7b07dbf2f31fadad8fe2576225167b58ec3c8a98996af3a0f3a2",
+      "size_bytes": 726
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "9f777cef4ca00381bb72811017171b7f222585c299ed0fe6eb319d79ddcb436f",
+      "size_bytes": 150
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "bc4668bc2324a5548eab295554d0961c7f208fae407e0476940994266493e0fe",
+      "size_bytes": 704
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "c9c7d73a31b6468182b472070f91440f",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,9 @@
+.git
+.venv
+__pycache__
+*.pyc
+*.sqlite3
+*.db
+.env
+reports/end_to_end/*
+reports/latest_demo_results.json

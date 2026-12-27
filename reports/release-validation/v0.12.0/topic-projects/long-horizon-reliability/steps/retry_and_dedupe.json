@@ -1,0 +1,10 @@
+{
+  "attempts": 2,
+  "first": {
+    "external_reference": "simulated-effect-001"
+  },
+  "replayed": {
+    "external_reference": "simulated-effect-001"
+  },
+  "same_result": true
+}

@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": 48,
+      "expected": 1,
+      "operator": "gte",
+      "passed": true,
+      "path": "tokens_spent"
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "operator": "len_gte",
+      "passed": true,
+      "path": "trace"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "harness-engineering",
+  "topic_id": "T13",
+  "total_count": 2
+}

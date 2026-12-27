@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "wheel": "agent_systems_lab-0.12.0-py3-none-any.whl",
+  "sha256": "c988cd3d54e4bd90b66bb5a47feecefc5cd4ff6bcbb0fa2490c2c8336dc8823c",
+  "build_command": "python -m pip wheel --no-deps --no-build-isolation --wheel-dir <wheel-dir> .",
+  "isolated_install_command": "python -m pip install --no-deps --target <install-dir> <wheel>",
+  "imports": ["agentlab", "agentlab.topic_labs.run_all_topic_labs", "agentlab.browser_cua.BrowserActionPolicy", "agentlab.software_factory.SoftwareDeliveryFactory", "agentlab.use_cases.evaluation_workbench.EvaluationWorkbench"],
+  "version_assertion": "0.12.0",
+  "evidence_boundary": "Local wheel build and isolated import smoke test; no external provider calls."
+}

@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "requires_review"
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "operator": "len_gte",
+      "passed": true,
+      "path": "distilled_facts"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "self-improving-memory",
+  "topic_id": "T16",
+  "total_count": 2
+}

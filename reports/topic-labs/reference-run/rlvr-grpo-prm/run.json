@@ -1,0 +1,20 @@
+{
+  "demo": "grpo",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Use verifiable rewards for a toy categorical policy update, compare rollouts within a group, inspect intermediate-step reward scores, and report the strict boundary between algorithmic illustration and model training.",
+  "provider": "deterministic/offline",
+  "run_id": "c12afa2f-937b-4151-b466-d81657aca82f",
+  "runtime_ms": 0.347,
+  "scenario_path": "examples/topic-labs/10-rlvr-grpo-prm/scenario.json",
+  "schema_version": "1.0",
+  "slug": "rlvr-grpo-prm",
+  "status": "passed",
+  "title": "RLVR, GRPO and process reward models",
+  "topic_id": "T10"
+}

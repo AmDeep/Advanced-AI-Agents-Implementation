@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for rlvr-grpo-prm.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "rlvr-grpo-prm",
+  "workflow_name": "rlvr-grpo-process-reward-model",
+  "workflow_version": "1.0.0"
+}

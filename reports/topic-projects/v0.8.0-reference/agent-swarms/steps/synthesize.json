@@ -1,0 +1,14 @@
+{
+  "owners": [
+    "impact-analyst",
+    "technical-analyst",
+    "communications-analyst"
+  ],
+  "recommended_actions": [
+    "scale connection pool after verification",
+    "monitor checkout error rate",
+    "publish status update"
+  ],
+  "root_cause_status": "hypothesis_only",
+  "severity": "high"
+}

@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "budget_respected": true,
+    "low_priority_dropped": true,
+    "protected_items_retained": true
+  },
+  "passed": true
+}

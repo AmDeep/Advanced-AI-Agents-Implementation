@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "grader-calibration-meta-verification",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "calibrate"
+    },
+    {
+      "depends_on": [
+        "calibrate"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "slice_analysis"
+    },
+    {
+      "depends_on": [
+        "slice_analysis"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

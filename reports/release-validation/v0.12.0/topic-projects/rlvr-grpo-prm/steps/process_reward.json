@@ -1,0 +1,12 @@
+{
+  "calibration": {
+    "accuracy": 1.0,
+    "cases": 4,
+    "false_negative": 0,
+    "false_positive": 0,
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  "trajectory_score": 0.62,
+  "warning": "Transparent lexical scorer; not a learned process reward model."
+}

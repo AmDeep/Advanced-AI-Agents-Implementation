@@ -1,0 +1,14 @@
+{
+  "completion": "Processed task: Prove the invariants of the workflow.",
+  "provider": "deterministic",
+  "route": {
+    "estimated_cost_usd": 5.3e-05,
+    "estimated_input_tokens": 10,
+    "max_output_tokens": 100,
+    "reason": "capability=reasoning; cost<=0.010000 USD; latency tie-break",
+    "required_capabilities": [
+      "reasoning"
+    ],
+    "selected_model": "reasoner"
+  }
+}

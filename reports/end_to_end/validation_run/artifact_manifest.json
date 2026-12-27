@@ -1,0 +1,52 @@
+{
+  "artifacts": [
+    {
+      "path": "agent_state.sqlite3",
+      "sha256": "688d592d6c0c0aaa50fa99ec7aa935ec68b96294424826e458d72096410d4f56",
+      "size_bytes": 28672
+    },
+    {
+      "path": "benchmark.json",
+      "sha256": "d0d364d4a59fcff1c67551929dd3eb915fe10f2fa89f725f2047f07cdb8201fc",
+      "size_bytes": 1999
+    },
+    {
+      "path": "cleaned_invoices.csv",
+      "sha256": "551a6cd894a0ef8a1ee4f1427c69b87f28443a60a9fef8522185f068c3cc2cda",
+      "size_bytes": 549
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "abe8d0b90f68380cee50ada04cee732f136106e8b6272dd3578e0a074c73a761",
+      "size_bytes": 188
+    },
+    {
+      "path": "qa_report.json",
+      "sha256": "00b210a055b07350f1936b85252fb7f81104818ac3f89a55c62d689e00dd5bc6",
+      "size_bytes": 1989
+    },
+    {
+      "path": "quarantine.csv",
+      "sha256": "6a71aaa5e1d2134e42f92442c9017e0e3eaef9c932e9fdb9b01b5d45d6acdea6",
+      "size_bytes": 1842
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "c2161939baf0923c07f576c879c8ca716d05869ce73cf401498d5b66625fa483",
+      "size_bytes": 4313
+    },
+    {
+      "path": "summary.md",
+      "sha256": "675c0443efe204f048c736d274ce4190ea26a5afc5f7de59810da0644458ac9c",
+      "size_bytes": 1132
+    },
+    {
+      "path": "trajectory.jsonl",
+      "sha256": "c543fe3690b6c67bf7ff8938f5d5e339454cd80aae8388fb8310ebec0aeeafd5",
+      "size_bytes": 18106
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "34f1ce7ec101",
+  "schema_version": "1.0"
+}

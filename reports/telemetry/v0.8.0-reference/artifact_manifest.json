@@ -1,0 +1,27 @@
+{
+  "artifacts": [
+    {
+      "path": "events.jsonl",
+      "sha256": "07f4b7dd51dc39bafc11a96e1416eca26550f19e9f89f2d725990356aaec3cea",
+      "size_bytes": 3479
+    },
+    {
+      "path": "journal.sqlite3",
+      "sha256": "bb9ef3fb64e6ebb3296e7a3342a50ad1a40119ab97ccdf325111112d05a57338",
+      "size_bytes": 20480
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "02694cd3c4d4bf5e66f70ebac162c9a17af1a309efdefecae0abb8cd0a68546a",
+      "size_bytes": 330
+    },
+    {
+      "path": "telemetry_failures.json",
+      "sha256": "4efe2d1cdd3c63e8d71dcf2fa0dc3d73d9d0e979a8efcd2156a25f6971e4081e",
+      "size_bytes": 1283
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "telemetry-example-001",
+  "schema_version": "1.0"
+}

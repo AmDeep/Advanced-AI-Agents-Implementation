@@ -1,0 +1,14 @@
+{
+  "facts": [
+    {
+      "confidence": 0.75,
+      "requires_human_review": true,
+      "sources": [
+        1,
+        2,
+        3
+      ],
+      "text": "Always validate invoice currency before reconciliation."
+    }
+  ]
+}

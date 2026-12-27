@@ -1,0 +1,57 @@
+{
+  "brief": {
+    "acceptance": [
+      {
+        "criterion_id": "count",
+        "description": "Report item count",
+        "required": true
+      },
+      {
+        "criterion_id": "mean",
+        "description": "Report arithmetic mean",
+        "required": true
+      }
+    ],
+    "constraints": [
+      "stdlib only",
+      "paths must remain inside the target directory"
+    ],
+    "name": "generated-metrics-service",
+    "objective": "Build a tiny metrics package that parses numbers and emits deterministic summaries.",
+    "out_of_scope": [
+      "network access",
+      "external runtime dependencies"
+    ],
+    "risk_notes": [
+      "trusted generated fixture only"
+    ]
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9526e2d5cfd7245039988cc694ad6f8323bd260fd453f291638b6ee91e940f3a",
+      "size_bytes": 101
+    },
+    {
+      "path": "src/metrics_service/__init__.py",
+      "sha256": "fa2ae3648c0496f11bbaf56b580ae6b2dc016f7c7f3488089830da206dca9ff1",
+      "size_bytes": 52
+    },
+    {
+      "path": "src/metrics_service/core.py",
+      "sha256": "5a3c50f380e40449658f2a4afdc48fc8b590b49ff158bd83a82e4107e4df4036",
+      "size_bytes": 224
+    },
+    {
+      "path": "tests/test_core.py",
+      "sha256": "d16d4d20118b1ad64e593d6f5f312bf2ed9045729b396c5399d781ed5956df8c",
+      "size_bytes": 367
+    }
+  ],
+  "gates": {
+    "brief_validation": true,
+    "compile": true,
+    "tests": true
+  },
+  "schema_version": "1.0"
+}

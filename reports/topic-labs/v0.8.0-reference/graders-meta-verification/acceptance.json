@@ -1,0 +1,37 @@
+{
+  "checks": [
+    {
+      "actual": false,
+      "expected": false,
+      "operator": "false",
+      "passed": true,
+      "path": "meta_audit.reliable"
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "eq",
+      "passed": true,
+      "path": "meta_audit.confusion_matrix.false_positive"
+    },
+    {
+      "actual": "reject",
+      "expected": "reject",
+      "operator": "eq",
+      "passed": true,
+      "path": "deployment_decision"
+    },
+    {
+      "actual": 0.666667,
+      "expected": 0.7,
+      "operator": "lte",
+      "passed": true,
+      "path": "meta_audit.accuracy"
+    }
+  ],
+  "passed": true,
+  "passed_count": 4,
+  "slug": "graders-meta-verification",
+  "topic_id": "T04",
+  "total_count": 4
+}

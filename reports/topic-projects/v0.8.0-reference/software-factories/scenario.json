@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for software-factories.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "software-factories",
+  "workflow_name": "software-factory-build-and-verify",
+  "workflow_version": "1.0.0"
+}

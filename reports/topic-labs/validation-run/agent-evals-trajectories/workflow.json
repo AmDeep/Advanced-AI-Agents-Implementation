@@ -1,0 +1,78 @@
+{
+  "controls": [
+    "Version datasets and scorers.",
+    "Use environment state as ground truth for tool tasks.",
+    "Review sampled failures and publish uncertainty/denominators.",
+    "Compare terminal state in the environment/database, not solely the agent statement.",
+    "Report denominators, uncertainty, pass@k assumptions, category and severity slices.",
+    "Separate calibration tasks from held-out benchmark tasks and pin tool/environment versions."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Final-answer-only metrics hide unsafe trajectories.",
+    "A trace can be structurally valid but semantically wrong.",
+    "Tiny synthetic sets do not support general performance claims."
+  ],
+  "implementation_files": [
+    "src/agentlab/evaluation.py",
+    "src/agentlab/trajectory_audit.py",
+    "src/agentlab/grading.py"
+  ],
+  "objective": "Evaluate agent tasks using repeatable cases, structural trajectory checks, exact terminal environment-state assertions, and pass@k reporting rather than relying on final-answer string matching alone.",
+  "runtime_boundary": "The demo combines substring smoke checks, exact fixture-state evaluation and structural trajectory grading. It does not execute tau-bench, Inspect AI, AgentBench or OpenHands benchmark tasks.",
+  "schema_version": "1.0",
+  "slug": "agent-evals-trajectories",
+  "test_files": [
+    "tests/test_trajectory_audit.py",
+    "tests/test_deep_grading_and_data_quality.py"
+  ],
+  "topic_id": "T09",
+  "workflow_steps": [
+    {
+      "description": "Version task instructions, fixtures, category/severity labels and exact success conditions.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Execute the agent/system and capture tool calls, observations, intermediate state and final state.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Score final text only for dimensions where text evidence is appropriate.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Assert terminal environment state and side-effect counts for transactional or tool-using tasks.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Audit trajectory ordering, tool allowlists, approval decisions, memory writes and completion evidence.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Repeat trials under a declared sampling protocol and report pass@k, latency and category-level results.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    },
+    {
+      "description": "Keep failure traces and rejected runs in the evidence bundle; do not discard negative examples.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 7
+    }
+  ]
+}

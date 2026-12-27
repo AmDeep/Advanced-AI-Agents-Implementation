@@ -1,0 +1,28 @@
+{
+  "demo": "a2a",
+  "provider": "deterministic/offline",
+  "result": {
+    "agent_discovered": true,
+    "artifact_count": 1,
+    "context_task_count": 1,
+    "discovered_agent_ids": [
+      "invoice-review-agent"
+    ],
+    "duplicate_rejected": true,
+    "first_send_accepted": true,
+    "payload": {
+      "session": "S-2",
+      "task": "run validation"
+    },
+    "protocol_boundary": "local A2A domain-model study adapter; not wire-protocol conformance",
+    "received_count": 1,
+    "task_created": true,
+    "task_final_state": "completed",
+    "task_persisted_after_store_reopen": true,
+    "task_state_history": [
+      "submitted",
+      "working",
+      "completed"
+    ]
+  }
+}

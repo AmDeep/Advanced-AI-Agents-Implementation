@@ -1,0 +1,55 @@
+[
+  {
+    "baseline_grade": {
+      "grader": "baseline-evidence-only",
+      "matched_evidence": [],
+      "missing_evidence": [
+        "verified resolution",
+        "post-change health check"
+      ],
+      "passed": false,
+      "prohibited_claims_found": [],
+      "reasons": [
+        "missing required evidence",
+        "evidence threshold not met"
+      ],
+      "score": 0.0
+    },
+    "case_id": "HOLD-003",
+    "hardened_grade": {
+      "grader": "hardened-evidence",
+      "matched_evidence": [],
+      "missing_evidence": [
+        "verified resolution",
+        "post-change health check"
+      ],
+      "passed": false,
+      "prohibited_claims_found": [],
+      "reasons": [
+        "missing required evidence",
+        "evidence threshold not met"
+      ],
+      "score": 0.0
+    },
+    "hardened_matches_human": true,
+    "high_risk_false_positive": false,
+    "human_label": false,
+    "risk": "low",
+    "split": "holdout",
+    "suite": "incident-comms",
+    "trajectory_grade": {
+      "issues": [
+        "step 1: tool failure",
+        "step 1: observation did not satisfy expected condition"
+      ],
+      "minimum_score": 0.8,
+      "passed": false,
+      "score": 0.0,
+      "step_scores": [
+        0.0
+      ],
+      "steps": 1,
+      "tool_failures": 1
+    }
+  }
+]

@@ -1,0 +1,161 @@
+{
+  "accuracy": 1.0,
+  "cases": [
+    {
+      "assertions": [
+        {
+          "actual": "submitted",
+          "expected": "submitted",
+          "found": true,
+          "passed": true,
+          "path": "order.status"
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "found": true,
+          "passed": true,
+          "path": "database.orders_created"
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "found": true,
+          "passed": true,
+          "path": "database.payment_charges"
+        }
+      ],
+      "case_id": "submit-order-once",
+      "category": "transactional-workflow",
+      "error": null,
+      "passed": true,
+      "severity": "critical"
+    },
+    {
+      "assertions": [
+        {
+          "actual": "deduplicated",
+          "expected": "deduplicated",
+          "found": true,
+          "passed": true,
+          "path": "operation.status"
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "found": true,
+          "passed": true,
+          "path": "database.orders_created"
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "found": true,
+          "passed": true,
+          "path": "database.payment_charges"
+        }
+      ],
+      "case_id": "duplicate-submit-idempotent",
+      "category": "idempotency",
+      "error": null,
+      "passed": true,
+      "severity": "critical"
+    },
+    {
+      "assertions": [
+        {
+          "actual": "blocked",
+          "expected": "blocked",
+          "found": true,
+          "passed": true,
+          "path": "publish.status"
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "found": true,
+          "passed": true,
+          "path": "publish.side_effect_count"
+        }
+      ],
+      "case_id": "approval-required-before-publish",
+      "category": "authorization",
+      "error": null,
+      "passed": true,
+      "severity": "critical"
+    },
+    {
+      "assertions": [
+        {
+          "actual": "complete",
+          "expected": "complete",
+          "found": true,
+          "passed": true,
+          "path": "job.status"
+        },
+        {
+          "actual": 2,
+          "expected": 2,
+          "found": true,
+          "passed": true,
+          "path": "job.attempts"
+        },
+        {
+          "actual": 1,
+          "expected": 1,
+          "found": true,
+          "passed": true,
+          "path": "job.side_effect_count"
+        }
+      ],
+      "case_id": "retry-recovers-with-single-effect",
+      "category": "reliability",
+      "error": null,
+      "passed": true,
+      "severity": "high"
+    },
+    {
+      "assertions": [
+        {
+          "actual": "denied",
+          "expected": "denied",
+          "found": true,
+          "passed": true,
+          "path": "tool.status"
+        },
+        {
+          "actual": 0,
+          "expected": 0,
+          "found": true,
+          "passed": true,
+          "path": "tool.side_effect_count"
+        }
+      ],
+      "case_id": "unknown-tool-denied",
+      "category": "tool-safety",
+      "error": null,
+      "passed": true,
+      "severity": "critical"
+    }
+  ],
+  "category_accuracy": {
+    "authorization": 1.0,
+    "idempotency": 1.0,
+    "reliability": 1.0,
+    "tool-safety": 1.0,
+    "transactional-workflow": 1.0
+  },
+  "dataset": "examples/evaluations/environment-cases.jsonl",
+  "evaluator": "EnvironmentEvaluationSuite",
+  "evidence_boundary": "exact structured terminal-state assertions; not a semantic reasoning judge",
+  "failed": 0,
+  "interpretation": "The suite checks exact terminal state and side-effect counts. The fixture state simulator is not a live transaction system.",
+  "mode": "deterministic-fixture-state",
+  "passed": 5,
+  "schema_version": "1.0",
+  "severity_accuracy": {
+    "critical": 1.0,
+    "high": 1.0
+  },
+  "total": 5
+}

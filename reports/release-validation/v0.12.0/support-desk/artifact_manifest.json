@@ -1,0 +1,62 @@
+{
+  "artifacts": [
+    {
+      "path": "drafts/SUP-1001.md",
+      "sha256": "83d90c0e3cab1537dd1766c5673b46d4948b2052b1622dc7518bb570f17316f5",
+      "size_bytes": 612
+    },
+    {
+      "path": "drafts/SUP-1002.md",
+      "sha256": "94d3cc95ba2456face04de4a86350ba3b4764336cdfc6c9ac893cb7d384d0963",
+      "size_bytes": 777
+    },
+    {
+      "path": "drafts/SUP-1003.md",
+      "sha256": "a2bcae83bc3e5b3d4cdcc34f4a592acc266c3e5d23fdf50206aa082bb011723a",
+      "size_bytes": 623
+    },
+    {
+      "path": "review_queue.json",
+      "sha256": "ebbe16c1d67e4db41416d47ad8cd470b64facc21311b575f47961c70cf114aed",
+      "size_bytes": 5083
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "25547fe58b63615b8ebf61202a7b13ef31fc97a9dd00bb1792b88ee3b4044255",
+      "size_bytes": 206
+    },
+    {
+      "path": "support_state.sqlite3",
+      "sha256": "73d1511c2b382e7e13f7dedc89f582ce5f110fab8fb4476b6c5fada356ba6004",
+      "size_bytes": 53248
+    },
+    {
+      "path": "ticket_events.jsonl",
+      "sha256": "d47843ab2390d3bcb94c2344b168ada405bb416fc12b633017a9b20dbe58ea8c",
+      "size_bytes": 14796
+    },
+    {
+      "path": "ticket_results.json",
+      "sha256": "ca11027dc1449c62289eb88df35d82ae0501cd4e9c9b2e7e4184c73a5c52c09a",
+      "size_bytes": 6844
+    },
+    {
+      "path": "tickets/SUP-1001.json",
+      "sha256": "db89b23ffcf993fd53158f0066c71ae396b2ac52352cfc0344a7ed2e86ac7141",
+      "size_bytes": 1682
+    },
+    {
+      "path": "tickets/SUP-1002.json",
+      "sha256": "182973583c1516a0ca46852858337a863bdbdf72230f084381bdedb3680cf19f",
+      "size_bytes": 3184
+    },
+    {
+      "path": "tickets/SUP-1003.json",
+      "sha256": "43bb2f0be89786aac934efd336e60095d7c0d77d3bc09e96808dbaebc3734bfe",
+      "size_bytes": 1702
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "support-desk-reference-run",
+  "schema_version": "1.0"
+}

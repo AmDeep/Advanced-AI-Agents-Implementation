@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for spec-driven-engineering.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "spec-driven-engineering",
+  "workflow_name": "spec-driven-brief-traceability",
+  "workflow_version": "1.0.0"
+}

@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "prm_calibration_reported": true,
+      "training_trace_present": true,
+      "verifiable_reward_update": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "train",
+    "process_reward",
+    "verify"
+  ],
+  "duration_ms": 25.555,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "ae620700ec21248e625ac6b9ce69f0768da62d267833ce0d3deb13c1a61ec64f",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "b8a386ba1f5d4d25bff78ec5288d79a8"
+  },
+  "output_dir": ".",
+  "project_slug": "rlvr-grpo-prm",
+  "run_id": "b8a386ba1f5d4d25bff78ec5288d79a8",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:59.393838+00:00",
+  "status": "passed",
+  "workflow_name": "rlvr-grpo-process-reward-model"
+}

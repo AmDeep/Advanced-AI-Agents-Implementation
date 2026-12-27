@@ -1,0 +1,9 @@
+{
+  "suite": "reports/release-validation/v0.12.0/topic-labs",
+  "labs_expected": 19,
+  "labs_seen": 19,
+  "files_checked": 152,
+  "traces_checked": 19,
+  "issues": [],
+  "passed": true
+}

@@ -1,0 +1,20 @@
+{
+  "demo": "graders",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Score a candidate with transparent rubric checks, then independently audit the grader against labelled calibration cases and inspect its confusion matrix.",
+  "provider": "deterministic/offline",
+  "run_id": "de60265e-5384-497f-ac9f-fad631f59533",
+  "runtime_ms": 0.35,
+  "scenario_path": "examples/topic-labs/04-graders-meta-verification/scenario.json",
+  "schema_version": "1.0",
+  "slug": "graders-meta-verification",
+  "status": "passed",
+  "title": "Graders and meta-verification",
+  "topic_id": "T04"
+}

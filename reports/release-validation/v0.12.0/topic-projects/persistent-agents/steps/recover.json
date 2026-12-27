@@ -1,0 +1,11 @@
+{
+  "cross_session_fact_candidates": [
+    "Customer prefers concise project updates.",
+    "Customer prefers concise project updates."
+  ],
+  "recovered_records": 3,
+  "session_ids": [
+    "session-alpha",
+    "session-beta"
+  ]
+}

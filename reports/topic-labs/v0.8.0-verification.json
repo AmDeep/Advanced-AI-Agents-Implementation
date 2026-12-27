@@ -1,0 +1,9 @@
+{
+  "suite": "reports/topic-labs/v0.8.0-reference",
+  "labs_expected": 19,
+  "labs_seen": 19,
+  "files_checked": 152,
+  "traces_checked": 19,
+  "issues": [],
+  "passed": true
+}

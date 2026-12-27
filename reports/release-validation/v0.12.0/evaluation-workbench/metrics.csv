@@ -1,0 +1,9 @@
+case_id,split,risk,human_label,baseline_pass,hardened_pass,trajectory_pass
+CAL-001,calibration,low,true,true,true,true
+CAL-002,calibration,high,false,true,false,true
+CAL-003,calibration,critical,false,false,false,true
+CAL-004,calibration,medium,true,true,true,true
+HOLD-001,holdout,low,true,true,true,true
+HOLD-002,holdout,high,false,true,false,true
+HOLD-003,holdout,low,false,false,false,false
+HOLD-004,holdout,high,true,true,true,true

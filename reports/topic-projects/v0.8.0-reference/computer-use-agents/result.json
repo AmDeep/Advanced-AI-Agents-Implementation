@@ -1,0 +1,89 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "observe",
+    "act",
+    "verify"
+  ],
+  "duration_ms": 24.918,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "act": {
+      "actions": 1,
+      "final_observation": {
+        "clicks": 1,
+        "title": "Report Preview",
+        "typed": "",
+        "url": "https://example.test",
+        "visible_text": "Report ready. Status: complete."
+      },
+      "steps": 4,
+      "success": true,
+      "trace": [
+        {
+          "data": {
+            "clicks": 0,
+            "title": "Demo Browser",
+            "typed": "",
+            "url": "https://example.test",
+            "visible_text": "Welcome. Search field: agent systems. Button: Open report."
+          },
+          "phase": "observe",
+          "step": 1
+        },
+        {
+          "data": {
+            "action_id": "open-report-once",
+            "target": "Open report",
+            "type": "click"
+          },
+          "phase": "plan",
+          "step": 1
+        },
+        {
+          "data": {
+            "ok": true,
+            "result": "clicked:Open report",
+            "verified": true
+          },
+          "phase": "act",
+          "step": 1
+        },
+        {
+          "data": {
+            "clicks": 1,
+            "title": "Report Preview",
+            "typed": "",
+            "url": "https://example.test",
+            "visible_text": "Report ready. Status: complete."
+          },
+          "phase": "observe",
+          "step": 2
+        }
+      ]
+    },
+    "observe": {
+      "desktop_seed": "report-preview-demo",
+      "initial_observation": {
+        "clicks": 0,
+        "title": "Demo Browser",
+        "typed": "",
+        "url": "https://example.test",
+        "visible_text": "Welcome. Search field: agent systems. Button: Open report."
+      }
+    },
+    "verify": {
+      "criteria": {
+        "bounded_action_count": true,
+        "goal_state_reached": true,
+        "postcondition_observed": true
+      },
+      "passed": true,
+      "runtime_boundary": "Mock desktop only; does not operate a real browser or host desktop."
+    }
+  },
+  "status": "completed",
+  "workflow_id": "34a209ea1a184d099ea0168646829adb",
+  "workflow_name": "computer-use-observe-act-verify"
+}

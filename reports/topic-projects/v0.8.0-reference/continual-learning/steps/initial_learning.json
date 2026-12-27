@@ -1,0 +1,18 @@
+{
+  "initial_retention": {
+    "forgotten": [],
+    "reference_tasks": 2,
+    "replay_size": 3,
+    "retained": [
+      "ticket_triage",
+      "invoice_check"
+    ],
+    "retention": 1.0
+  },
+  "known_tasks": {
+    "incident_summary": "summarize impact and verified mitigations",
+    "invoice_check": "validate invoice identifiers and totals",
+    "ticket_triage": "classify urgency and route to owner"
+  },
+  "replay_size": 3
+}

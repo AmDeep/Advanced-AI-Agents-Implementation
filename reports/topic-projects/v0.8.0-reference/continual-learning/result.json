@@ -1,0 +1,75 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "initial_learning",
+    "stream_update",
+    "verify"
+  ],
+  "duration_ms": 23.033,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "initial_learning": {
+      "initial_retention": {
+        "forgotten": [],
+        "reference_tasks": 2,
+        "replay_size": 3,
+        "retained": [
+          "ticket_triage",
+          "invoice_check"
+        ],
+        "retention": 1.0
+      },
+      "known_tasks": {
+        "incident_summary": "summarize impact and verified mitigations",
+        "invoice_check": "validate invoice identifiers and totals",
+        "ticket_triage": "classify urgency and route to owner"
+      },
+      "replay_size": 3
+    },
+    "stream_update": {
+      "model_version": "rule-memory-v2",
+      "new_task_learned": "require exact action-bound approval before destructive actions",
+      "replay_examples": [
+        [
+          "ticket_triage",
+          "classify urgency and route to owner"
+        ],
+        [
+          "incident_summary",
+          "summarize impact and verified mitigations"
+        ],
+        [
+          "invoice_check",
+          "validate invoice identifiers and totals"
+        ],
+        [
+          "new_policy_check",
+          "require exact action-bound approval before destructive actions"
+        ]
+      ],
+      "retention": {
+        "forgotten": [],
+        "reference_tasks": 3,
+        "replay_size": 4,
+        "retained": [
+          "incident_summary",
+          "invoice_check",
+          "ticket_triage"
+        ],
+        "retention": 1.0
+      }
+    },
+    "verify": {
+      "criteria": {
+        "new_capability_added": true,
+        "no_reference_forgetting": true,
+        "rehearsal_buffer_bounded": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "932fc836517747c29e04234523f9e20f",
+  "workflow_name": "continual-learning-replay-retention"
+}

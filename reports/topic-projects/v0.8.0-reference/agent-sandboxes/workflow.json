@@ -1,0 +1,25 @@
+{
+  "max_parallel_steps": 4,
+  "name": "agent-sandbox-resource-boundaries",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "run_examples"
+    },
+    {
+      "depends_on": [
+        "run_examples"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

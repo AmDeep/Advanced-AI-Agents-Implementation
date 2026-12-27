@@ -1,0 +1,20 @@
+{
+  "demo": "formal-verification",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Represent the workflow as a finite transition system and exhaustively check safety invariants, including a deliberately unsafe variant that must produce a counterexample.",
+  "provider": "deterministic/offline",
+  "run_id": "7e89a9be-40f7-420c-a061-710992678806",
+  "runtime_ms": 0.121,
+  "scenario_path": "examples/topic-labs/03-formal-verification/scenario.json",
+  "schema_version": "1.0",
+  "slug": "formal-verification",
+  "status": "passed",
+  "title": "Formal verification of agent workflows",
+  "topic_id": "T03"
+}

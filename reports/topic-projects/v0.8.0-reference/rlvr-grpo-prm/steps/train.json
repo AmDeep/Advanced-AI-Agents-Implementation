@@ -1,0 +1,14 @@
+{
+  "after": {
+    "correct": 0.9995783985919552,
+    "incorrect": 0.00042160140804488306
+  },
+  "before": {
+    "correct": 0.5,
+    "incorrect": 0.5
+  },
+  "correct_probability_increased": true,
+  "mean_kl_to_reference": 0.5123543635748053,
+  "note": "GRPO-inspired synthetic categorical policy; no neural model weights were trained",
+  "training_steps": 10
+}

@@ -1,0 +1,47 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "collect",
+    "distill",
+    "approve",
+    "verify"
+  ],
+  "duration_ms": 49.018,
+  "errors": {},
+  "event_count": 10,
+  "outputs": {
+    "approve": {
+      "promoted": true,
+      "semantic_record_id": 5,
+      "semantic_records": 1
+    },
+    "collect": {
+      "database": "distillation.sqlite3",
+      "episode_count": 4
+    },
+    "distill": {
+      "facts": [
+        {
+          "confidence": 0.75,
+          "requires_human_review": true,
+          "sources": [
+            1,
+            2,
+            3
+          ],
+          "text": "Always validate invoice currency before reconciliation."
+        }
+      ]
+    },
+    "verify": {
+      "criteria": {
+        "human_approval_recorded": true,
+        "semantic_record_persisted": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "da410400b65a4266a54e484824ecd1ca",
+  "workflow_name": "self-improving-memory-distillation"
+}

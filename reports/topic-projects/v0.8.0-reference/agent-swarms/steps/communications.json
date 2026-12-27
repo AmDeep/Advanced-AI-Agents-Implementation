@@ -1,0 +1,8 @@
+{
+  "agent": "communications-analyst",
+  "avoid_claims": [
+    "root cause confirmed",
+    "all clear"
+  ],
+  "customer_message": "We are investigating checkout delays."
+}

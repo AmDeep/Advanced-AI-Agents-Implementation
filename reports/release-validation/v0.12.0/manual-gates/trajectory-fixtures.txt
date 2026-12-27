@@ -1,0 +1,1 @@
+good_passed=True bad_rejected=True issues=6

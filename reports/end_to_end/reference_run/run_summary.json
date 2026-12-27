@@ -1,0 +1,145 @@
+{
+  "a2a": {
+    "accepted": true,
+    "delivery_semantics": "at-least-once; handler is idempotency boundary",
+    "message_id": "reference-run:profile:remediation"
+  },
+  "acceptance": [
+    {
+      "criterion_id": "AC-01",
+      "description": "Every retained invoice identifier is unique.",
+      "evidence": "deterministic post-condition",
+      "passed": true,
+      "required": true
+    },
+    {
+      "criterion_id": "AC-02",
+      "description": "Every retained record has all required fields and normalized values.",
+      "evidence": "deterministic post-condition",
+      "passed": true,
+      "required": true
+    },
+    {
+      "criterion_id": "AC-03",
+      "description": "Every retained currency belongs to the supported currency allowlist.",
+      "evidence": "deterministic post-condition",
+      "passed": true,
+      "required": true
+    },
+    {
+      "criterion_id": "AC-04",
+      "description": "The run emits cleaned data, quarantine, metrics, QA JSON, and a human-readable summary.",
+      "evidence": "deterministic post-condition",
+      "passed": true,
+      "required": true
+    },
+    {
+      "criterion_id": "AC-05",
+      "description": "All invalid or superseded records are accounted for in the quarantine output.",
+      "evidence": "deterministic post-condition",
+      "passed": true,
+      "required": true
+    }
+  ],
+  "agent_review": [
+    {
+      "output": "Plan: (1) profile schema and anomalies; (2) hand the profile to the remediation role; (3) apply the declared latest-update duplicate rule; (4) quarantine invalid rows; (5) reconcile per-currency totals; (6) execute acceptance and trajectory checks.",
+      "role": "planner",
+      "success": true,
+      "task_id": "TASK-PLAN"
+    },
+    {
+      "output": "Risk review: missing values={'customer_id': 1, 'amount': 1}; duplicate source rows=1; unsupported currencies=['XYZ'].",
+      "role": "risk-reviewer",
+      "success": true,
+      "task_id": "TASK-RISK"
+    },
+    {
+      "output": "Acceptance plan: AC-01: verify every retained invoice identifier is unique.; AC-02: verify every retained record has all required fields and normalized values.; AC-03: verify every retained currency belongs to the supported currency allowlist.; AC-04: verify the run emits cleaned data, quarantine, metrics, qa json, and a human-readable summary.; AC-05: verify all invalid or superseded records are accounted for in the quarantine output.",
+      "role": "acceptance-auditor",
+      "success": true,
+      "task_id": "TASK-ACCEPT"
+    }
+  ],
+  "benchmark": {
+    "category_rates": {
+      "integrity": 1.0,
+      "reconciliation": 1.0,
+      "safety": 1.0
+    },
+    "mean_latency_ms": 0.001,
+    "p95_latency_ms": 0.001,
+    "pass_rate": 1.0,
+    "passed": 6,
+    "trials": 6,
+    "wilson_95": [
+      0.6096569663469354,
+      0.9999999999999999
+    ]
+  },
+  "evidence_label": "deterministic local reference run; no external LLM inference",
+  "grader": {
+    "grader": "rule-based-keyword",
+    "passed": true,
+    "reasons": [
+      "all local rubric checks passed"
+    ],
+    "score": 1.0
+  },
+  "input": {
+    "file": "invoices.csv",
+    "rows_seen": 14,
+    "sha256": "2831d949bdd541210422c15d94d5f59727c1e5828892c17558cf4d7d83ed0f64"
+  },
+  "meta_grader": {
+    "accuracy": 1.0,
+    "calibration_cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 0,
+      "true_negative": 2,
+      "true_positive": 2
+    },
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "reliable": true,
+    "specificity": 1.0,
+    "thresholds": {
+      "minimum_accuracy": 0.9,
+      "minimum_precision": 0.0,
+      "minimum_recall": 0.0
+    },
+    "warnings": []
+  },
+  "project": "Invoice Data Quality Agent Factory",
+  "results": {
+    "duplicates_removed": 1,
+    "quarantined_rows": 7,
+    "retained_rows": 7,
+    "totals_by_currency": {
+      "CAD": "1220.00",
+      "EUR": "300.00",
+      "JPY": "15000.00",
+      "USD": "1450.00"
+    },
+    "unique_invoices_seen": 13
+  },
+  "run_id": "reference-run",
+  "runtime_seconds": 0.2273,
+  "schema_version": "1.0",
+  "status": "passed",
+  "trajectory_grade": {
+    "issues": [],
+    "minimum_score": 0.8,
+    "passed": true,
+    "score": 1.0,
+    "step_scores": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "steps": 3,
+    "tool_failures": 0
+  }
+}

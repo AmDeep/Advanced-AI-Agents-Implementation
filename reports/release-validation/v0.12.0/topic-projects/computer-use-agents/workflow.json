@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "computer-use-observe-act-verify",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "observe"
+    },
+    {
+      "depends_on": [
+        "observe"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "act"
+    },
+    {
+      "depends_on": [
+        "act"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

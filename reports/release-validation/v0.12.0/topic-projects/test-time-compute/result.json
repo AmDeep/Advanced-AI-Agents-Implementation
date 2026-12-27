@@ -1,0 +1,32 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "search",
+    "verify"
+  ],
+  "duration_ms": 24.001,
+  "errors": {},
+  "event_count": 6,
+  "outputs": {
+    "search": {
+      "budget": 4,
+      "candidate_count": 3,
+      "cost": 3,
+      "score": 1.0,
+      "selected": "candidate: 42; verified by arithmetic",
+      "stop_reason": "verifier_threshold_reached",
+      "stopped_early": true
+    },
+    "verify": {
+      "criteria": {
+        "budget_respected": true,
+        "early_stop_triggered": true,
+        "verifier_selected_candidate": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "ea13c0dcf6ca4505a2a9f9700682ce62",
+  "workflow_name": "test-time-compute-adaptive-search"
+}

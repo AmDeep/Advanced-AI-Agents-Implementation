@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "artifact_durable": true,
+    "capability_discovery": true,
+    "message_ack": true,
+    "task_lifecycle": true
+  },
+  "passed": true,
+  "runtime_boundary": "Local study adapter; not official A2A wire-protocol conformance."
+}

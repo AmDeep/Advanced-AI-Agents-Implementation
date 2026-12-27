@@ -1,0 +1,42 @@
+{
+  "artifacts": [
+    {
+      "path": "calibration_report.json",
+      "sha256": "7e79b514097696a38cca72cbe551d68cc0830abc7432a6adbcbfb6c7867b66b2",
+      "size_bytes": 724
+    },
+    {
+      "path": "case_results.json",
+      "sha256": "eec1ba06eb14f7033b71fdf3a825d7e477b35de4060a4e89c585b96ac4c5ed70",
+      "size_bytes": 8786
+    },
+    {
+      "path": "holdout_report.json",
+      "sha256": "a3dbdb263a592201b9589954f30c34c21a434c537ede0292d7926e3ab1d0c853",
+      "size_bytes": 706
+    },
+    {
+      "path": "metrics.csv",
+      "sha256": "e9acafc98e847dd067ebb67625a6c3b3e90c57856beb0fbae16bda4612c9669d",
+      "size_bytes": 437
+    },
+    {
+      "path": "review_queue.json",
+      "sha256": "8e69d7ab913f5349ed53e72bdb7f8c9988b750092810f51a141a6019a5b65ba7",
+      "size_bytes": 1297
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "03cf378fb27edf283368310535d3daa377ec803f72f60d5624f9b9d6e5a5a1c3",
+      "size_bytes": 3331
+    },
+    {
+      "path": "slice_metrics.json",
+      "sha256": "6a320b555022dcfa6f68d17de3760ac7fd6a6ad2820158ccf9d84f29f383ffa3",
+      "size_bytes": 1355
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "evaluation-workbench-reference-run",
+  "schema_version": "1.0"
+}

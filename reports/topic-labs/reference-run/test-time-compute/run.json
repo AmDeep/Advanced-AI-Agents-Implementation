@@ -1,0 +1,20 @@
+{
+  "demo": "test-time-scaling",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Compare four test-time compute strategies under explicit generation budgets: best-of-N, self-consistency voting, adaptive early stopping, and bounded beam search with verifier-based selection.",
+  "provider": "deterministic/offline",
+  "run_id": "8ed2f2a0-225d-4cf4-8b92-110537f9a979",
+  "runtime_ms": 0.495,
+  "scenario_path": "examples/topic-labs/08-test-time-compute/scenario.json",
+  "schema_version": "1.0",
+  "slug": "test-time-compute",
+  "status": "passed",
+  "title": "Test-time compute scaling",
+  "topic_id": "T08"
+}

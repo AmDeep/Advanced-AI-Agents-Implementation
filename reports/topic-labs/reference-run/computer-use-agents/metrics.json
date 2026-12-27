@@ -1,0 +1,10 @@
+{
+  "acceptance_passed": 3,
+  "acceptance_rate": 1.0,
+  "acceptance_total": 3,
+  "event_count": 7,
+  "provider_mode": "deterministic/offline",
+  "runtime_ms": 0.108,
+  "slug": "computer-use-agents",
+  "topic_id": "T05"
+}

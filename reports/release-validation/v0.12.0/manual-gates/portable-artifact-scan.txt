@@ -1,0 +1,1 @@
+Portability scan passed: no machine-specific paths in text artifacts

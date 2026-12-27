@@ -1,0 +1,25 @@
+{
+  "max_parallel_steps": 4,
+  "name": "graph-loop-quality-convergence",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "execute_graph"
+    },
+    {
+      "depends_on": [
+        "execute_graph"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

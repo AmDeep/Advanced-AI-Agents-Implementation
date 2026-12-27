@@ -1,0 +1,17 @@
+{
+  "mapping": {
+    "A1": {
+      "module": "classification",
+      "test": "test_category_is_present"
+    },
+    "A2": {
+      "module": "risk_gate",
+      "test": "test_high_risk_requires_review"
+    },
+    "A3": {
+      "module": "evidence_retrieval",
+      "test": "test_source_ids_included"
+    }
+  },
+  "unmapped_requirements": []
+}

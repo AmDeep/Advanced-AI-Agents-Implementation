@@ -1,0 +1,71 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "true",
+      "path": "correct_action_probability_increased"
+    },
+    {
+      "op": "gte",
+      "path": "training_steps",
+      "value": 1
+    },
+    {
+      "op": "gte",
+      "path": "process_reward_score",
+      "value": 0.5
+    }
+  ],
+  "controls": [
+    "Use held-out verifier tests and adversarial reward-hacking cases.",
+    "Track reward-model precision/recall and false-positive costs.",
+    "Use a framework such as TRL or verl for actual neural model post-training."
+  ],
+  "demo": "grpo",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Heuristic step rewards are not learned PRMs.",
+    "Reward hacking can optimize a proxy instead of task success.",
+    "Small categorical updates do not reproduce token-level distributed GRPO."
+  ],
+  "implementation_files": [
+    "src/agentlab/learning.py"
+  ],
+  "objective": "Use verifiable rewards for a toy categorical policy update, compare rollouts within a group, inspect intermediate-step reward scores, and report the strict boundary between algorithmic illustration and model training.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://arxiv.org/abs/2402.03300",
+    "https://arxiv.org/abs/2503.14476",
+    "https://github.com/BytedTsinghua-SIA/DAPO",
+    "https://github.com/verl-project/verl",
+    "https://huggingface.co/docs/trl/main/grpo_trainer",
+    "https://arxiv.org/abs/2305.20050"
+  ],
+  "runtime_boundary": "The trainer is a synthetic categorical-policy demonstration; it does not train neural network weights or reproduce large-model RLVR.",
+  "schema_version": "1.0",
+  "slug": "rlvr-grpo-prm",
+  "test_files": [
+    "tests/test_benchmark_learning.py",
+    "tests/test_safety_learning.py"
+  ],
+  "title": "RLVR, GRPO and process reward models",
+  "topic_id": "T10",
+  "workflow": [
+    "Define tasks with executable answer verification.",
+    "Sample a group of rollouts per prompt.",
+    "Compute group-relative advantages from rewards.",
+    "Apply a clipped policy-ratio objective and reference-policy KL control in the toy parameterization.",
+    "Score intermediate steps with a transparent PRM heuristic and calibration labels.",
+    "Track reward, KL, clipping, policy entropy and failure categories."
+  ]
+}

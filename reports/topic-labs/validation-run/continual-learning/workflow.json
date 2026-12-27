@@ -1,0 +1,62 @@
+{
+  "controls": [
+    "Report average accuracy, backward transfer/forgetting and task order.",
+    "Version memory and allow user deletion.",
+    "Distinguish retrieval augmentation, adapter updates and full model training."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "New skill acquisition can overwrite prior behavior.",
+    "Replay buffers can retain stale or sensitive data.",
+    "Memory accumulation is mislabeled as weight-level continual learning."
+  ],
+  "implementation_files": [
+    "src/agentlab/learning.py"
+  ],
+  "objective": "Introduce new tasks over time, preserve a bounded replay buffer, measure retention on prior tasks and detect forgetting instead of reporting only new-task performance.",
+  "runtime_boundary": "The replay buffer demonstrates retention bookkeeping, not neural continual learning; measure transfer, forgetting and data governance in realistic tasks.",
+  "schema_version": "1.0",
+  "slug": "continual-learning",
+  "test_files": [
+    "tests/test_safety_learning.py"
+  ],
+  "topic_id": "T11",
+  "workflow_steps": [
+    {
+      "description": "Create a baseline task suite and record initial skill state.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Learn sequential tasks and maintain bounded rehearsal examples.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Evaluate both new-task acquisition and previous-task retention.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Report forgotten tasks and replay coverage.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Separate in-context memory updates from actual parameter updates.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    }
+  ]
+}

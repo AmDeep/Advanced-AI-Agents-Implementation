@@ -1,0 +1,62 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "true",
+      "path": "protected_preserved"
+    },
+    {
+      "op": "lte",
+      "path": "estimated_tokens",
+      "value": 50
+    }
+  ],
+  "controls": [
+    "Use provider tokenizer when available and maintain safety margin.",
+    "Preserve source references and uncertainty in summaries.",
+    "Test task success across compaction boundaries and multi-session resets."
+  ],
+  "demo": "context-compaction",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Compaction can discard a critical constraint.",
+    "Stale summaries can be mistaken for source evidence.",
+    "Token estimates differ by tokenizer/model."
+  ],
+  "implementation_files": [
+    "src/agentlab/context.py"
+  ],
+  "objective": "Assemble the smallest relevant context under an explicit token budget, preserve protected invariants, and account for all omitted content.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "https://developers.openai.com/api/reference/resources/responses/methods/compact",
+    "https://arxiv.org/abs/2307.03172"
+  ],
+  "runtime_boundary": "Token counts are estimates unless a provider tokenizer is configured; compaction must preserve policy, citations, uncertainty and current state.",
+  "schema_version": "1.0",
+  "slug": "context-engineering",
+  "test_files": [
+    "tests/test_factory_graph_context.py"
+  ],
+  "title": "Context engineering and compaction",
+  "topic_id": "T18",
+  "workflow": [
+    "Classify context into goal, policy, evidence, current state, task notes and history.",
+    "Assign priority, scope, provenance and protected status.",
+    "Estimate the fully rendered prompt cost, including metadata and separators.",
+    "Pack complete items within budget and never silently truncate protected items.",
+    "Record included/omitted IDs and remaining capacity.",
+    "Rehydrate from durable notes and tools when omitted information becomes relevant."
+  ]
+}

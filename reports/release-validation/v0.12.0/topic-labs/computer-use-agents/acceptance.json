@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "success"
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "operator": "gte",
+      "passed": true,
+      "path": "steps_in_trace"
+    },
+    {
+      "actual": "Report Preview",
+      "expected": "Report Preview",
+      "operator": "eq",
+      "passed": true,
+      "path": "final_title"
+    }
+  ],
+  "passed": true,
+  "passed_count": 3,
+  "slug": "computer-use-agents",
+  "topic_id": "T05",
+  "total_count": 3
+}

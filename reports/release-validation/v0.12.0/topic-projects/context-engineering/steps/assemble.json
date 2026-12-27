@@ -1,0 +1,15 @@
+{
+  "budget": 70,
+  "estimated_tokens": 69,
+  "included_ids": [
+    "policy",
+    "secret-1",
+    "task",
+    "log-1"
+  ],
+  "omitted_ids": [
+    "history-1",
+    "noise-1"
+  ],
+  "text": "[policy:policy] Never perform destructive actions without approval.\n[security:secret-1] Do not include credentials in the model context.\n[task:task] Investigate a payment failure and report verified evidence.\n[evidence:log-1] Gateway returned 502 for 18 percent of requests."
+}

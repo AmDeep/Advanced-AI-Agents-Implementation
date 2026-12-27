@@ -1,0 +1,95 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "eq",
+      "path": "candidate_count",
+      "value": 3
+    },
+    {
+      "op": "gte",
+      "path": "selected_score",
+      "value": 0.9
+    },
+    {
+      "op": "lte",
+      "path": "compute_units",
+      "value": 3
+    },
+    {
+      "op": "gte",
+      "path": "self_consistency.vote_count",
+      "value": 2
+    },
+    {
+      "op": "true",
+      "path": "adaptive.stopped_early"
+    },
+    {
+      "op": "gte",
+      "path": "bounded_tree_search.best.verifier_score",
+      "value": 0.9
+    },
+    {
+      "op": "lte",
+      "path": "bounded_tree_search.spent",
+      "value": 6
+    }
+  ],
+  "controls": [
+    "Use independent executable checks or environment rewards where possible.",
+    "Report pass@k and verifier calibration.",
+    "Benchmark multiple seeds and include compute/token/latency costs.",
+    "Compare strategies on the same task set and budget; report quality-versus-compute curves.",
+    "Calibrate verifiers independently and keep human-labelled challenge cases.",
+    "Record early-stop reason, all candidate scores, and compute spent/unspent."
+  ],
+  "demo": "test-time-scaling",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "A weak verifier can select confident nonsense.",
+    "Sampling more candidates increases cost and may reduce diversity.",
+    "Best-of-N can overfit a judge.",
+    "A noisy or biased verifier can select a confidently wrong candidate.",
+    "Candidate diversity can collapse when sampling is not meaningfully stochastic.",
+    "A larger search budget can increase latency and cost without improving reliability."
+  ],
+  "implementation_files": [
+    "src/agentlab/scaling.py"
+  ],
+  "objective": "Compare four test-time compute strategies under explicit generation budgets: best-of-N, self-consistency voting, adaptive early stopping, and bounded beam search with verifier-based selection.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://arxiv.org/abs/2203.11171",
+    "https://arxiv.org/abs/2305.10601",
+    "https://proceedings.mlr.press/v235/zhou24r.html",
+    "https://aclanthology.org/2025.emnlp-main.1025/"
+  ],
+  "runtime_boundary": "This lab compares deterministic synthetic strategies. It is not a live LLM sampling benchmark and does not reproduce Tree of Thoughts, MCTS, LATS, or s1.",
+  "schema_version": "1.0",
+  "slug": "test-time-compute",
+  "test_files": [
+    "tests/test_benchmark_learning.py"
+  ],
+  "title": "Test-time compute scaling",
+  "topic_id": "T08",
+  "workflow": [
+    "Define a fixed task set, verifier contract, compute unit and maximum budget.",
+    "Generate independent candidates with best-of-N and select using the same verifier.",
+    "Run self-consistency by normalizing candidate answers and measuring vote agreement.",
+    "Run adaptive sampling and stop only after the minimum sample count and verifier threshold are met.",
+    "Explore a bounded search tree with explicit beam width, branching factor and depth limits.",
+    "Compare quality signals, candidate counts, generated nodes, total spend and unspent budget.",
+    "Retain all candidates and verifier scores so the selected answer is auditable."
+  ]
+}

@@ -1,0 +1,10 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "checkpoint" [label="checkpoint\nExecute step"];
+  "retry_and_dedupe" [label="retry_and_dedupe\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "checkpoint" -> "retry_and_dedupe";
+  "retry_and_dedupe" -> "verify";
+}

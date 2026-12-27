@@ -1,0 +1,12 @@
+{
+  "completed": true,
+  "events": 5,
+  "evidence_label": "deterministic structural and policy audit; not a semantic truth judge",
+  "issue_count": 0,
+  "issues": [],
+  "memory_writes": 0,
+  "passed": true,
+  "path": "examples/trajectories/good.jsonl",
+  "schema_version": "1.0",
+  "tool_calls": 2
+}

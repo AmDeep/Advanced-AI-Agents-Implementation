@@ -1,0 +1,72 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "false",
+      "path": "meta_audit.reliable"
+    },
+    {
+      "op": "eq",
+      "path": "meta_audit.confusion_matrix.false_positive",
+      "value": 3
+    },
+    {
+      "op": "eq",
+      "path": "deployment_decision",
+      "value": "reject"
+    },
+    {
+      "op": "lte",
+      "path": "meta_audit.accuracy",
+      "value": 0.7
+    }
+  ],
+  "controls": [
+    "Use executable assertions for objective facts.",
+    "Keep human-labelled calibration and holdout sets separate.",
+    "Track grader version, threshold, prompt, examples and drift."
+  ],
+  "demo": "graders",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Keyword match is not semantic correctness.",
+    "High accuracy can hide false positives on imbalanced sets.",
+    "A model grader can agree with itself while being systematically wrong."
+  ],
+  "implementation_files": [
+    "src/agentlab/grading.py"
+  ],
+  "objective": "Score a candidate with transparent rubric checks, then independently audit the grader against labelled calibration cases and inspect its confusion matrix.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://developers.openai.com/api/docs/guides/graders",
+    "https://inspect.aisi.org.uk/",
+    "https://www.promptfoo.dev/docs/configuration/expected-outputs/"
+  ],
+  "runtime_boundary": "The same nine-case labelled calibration fixture is used by the CLI and topic lab. The expected result is a rejected lexical grader (three false positives); this demonstrates failure detection, not a reliable semantic grader.",
+  "schema_version": "1.0",
+  "slug": "graders-meta-verification",
+  "test_files": [
+    "tests/test_deep_grading_and_data_quality.py",
+    "tests/test_verification_grading.py"
+  ],
+  "title": "Graders and meta-verification",
+  "topic_id": "T04",
+  "workflow": [
+    "Define rubric dimensions and explicit pass thresholds.",
+    "Build a human-labelled calibration set with both positive and negative examples.",
+    "Run deterministic checks and calculate confusion matrix, precision, recall, specificity and F1.",
+    "Reject or revise a grader that misses its calibration thresholds.",
+    "Re-run calibration on held-out and adversarially phrased examples before deployment."
+  ]
+}

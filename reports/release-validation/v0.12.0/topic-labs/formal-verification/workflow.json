@@ -1,0 +1,64 @@
+{
+  "controls": [
+    "Keep the model small and explicit.",
+    "Document assumptions and bounds.",
+    "Use TLC/Apalache/TLAPS or an appropriate verifier for production specifications; do not present Python predicates as TLA+ proof."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "An incomplete model omits real transitions.",
+    "A finite check does not prove unbounded or arbitrary program correctness.",
+    "Safety properties are confused with liveness properties."
+  ],
+  "implementation_files": [
+    "src/agentlab/verification.py",
+    "formal/AgentQueue.tla"
+  ],
+  "objective": "Represent the workflow as a finite transition system and exhaustively check safety invariants, including a deliberately unsafe variant that must produce a counterexample.",
+  "runtime_boundary": "The Python checker explores a finite transition system. TLC is an optional external tool and is not claimed to have run in bundled validation.",
+  "schema_version": "1.0",
+  "slug": "formal-verification",
+  "test_files": [
+    "tests/test_verification_edges.py",
+    "tests/test_verification_grading.py"
+  ],
+  "topic_id": "T03",
+  "workflow_steps": [
+    {
+      "description": "State the system state, initial state and transition relation.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Write safety invariants as executable predicates.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Explore all reachable states within the finite model.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Fail on the first invariant violation and preserve a counterexample trace.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Review model assumptions and state-space bounds before interpreting the result.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    }
+  ]
+}

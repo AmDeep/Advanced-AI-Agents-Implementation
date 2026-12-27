@@ -1,0 +1,20 @@
+{
+  "demo": "spec-driven",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Validate a brief before implementation, convert it into acceptance criteria and ensure vague or incomplete inputs are rejected before work begins.",
+  "provider": "deterministic/offline",
+  "run_id": "7bac74c9-76c7-4990-afa4-48ff8579ce12",
+  "runtime_ms": 0.097,
+  "scenario_path": "examples/topic-labs/14-spec-driven-engineering/scenario.json",
+  "schema_version": "1.0",
+  "slug": "spec-driven-engineering",
+  "status": "passed",
+  "title": "Spec-driven and brief engineering",
+  "topic_id": "T14"
+}

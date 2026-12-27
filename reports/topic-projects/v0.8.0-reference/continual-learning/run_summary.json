@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "new_capability_added": true,
+      "no_reference_forgetting": true,
+      "rehearsal_buffer_bounded": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "initial_learning",
+    "stream_update",
+    "verify"
+  ],
+  "duration_ms": 25.4,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "00950ce3a2160274bffa9ead6495ae13414d4e591b1f4b57405528f13699d036",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "932fc836517747c29e04234523f9e20f"
+  },
+  "output_dir": ".",
+  "project_slug": "continual-learning",
+  "run_id": "932fc836517747c29e04234523f9e20f",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:59.427632+00:00",
+  "status": "passed",
+  "workflow_name": "continual-learning-replay-retention"
+}

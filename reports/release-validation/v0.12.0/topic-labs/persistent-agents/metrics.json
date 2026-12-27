@@ -1,0 +1,10 @@
+{
+  "acceptance_passed": 3,
+  "acceptance_rate": 1.0,
+  "acceptance_total": 3,
+  "event_count": 7,
+  "provider_mode": "deterministic/offline",
+  "runtime_ms": 18.074,
+  "slug": "persistent-agents",
+  "topic_id": "T02"
+}

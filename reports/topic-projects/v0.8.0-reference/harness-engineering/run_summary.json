@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "budget_enforced": true,
+      "telemetry_recorded": true,
+      "tool_allowlist": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "configure",
+    "guarded_tool",
+    "verify"
+  ],
+  "duration_ms": 25.247,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "7a4698269d7feb73bfff46a33aa072e4dfa06f7cf3bf0c86d614e838ecf1c832",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "3590ac93bbde4343862e2314dccf893d"
+  },
+  "output_dir": ".",
+  "project_slug": "harness-engineering",
+  "run_id": "3590ac93bbde4343862e2314dccf893d",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:59.542033+00:00",
+  "status": "passed",
+  "workflow_name": "agent-harness-policy-and-observability"
+}

@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "bounded_steps": true,
+    "convergence": true,
+    "repair_occurred": true
+  },
+  "passed": true
+}

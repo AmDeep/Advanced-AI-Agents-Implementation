@@ -1,0 +1,7 @@
+{
+  "criteria": {
+    "all_specialists_contributed": true,
+    "no_unverified_root_cause": true
+  },
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "acceptance_ids": [
+    "A1"
+  ],
+  "invalid_brief_errors": [
+    "name must not be blank",
+    "objective must be at least 20 characters",
+    "at least one acceptance criterion is required"
+  ],
+  "valid_brief_errors": []
+}

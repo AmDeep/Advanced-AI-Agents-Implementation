@@ -1,0 +1,36 @@
+{
+  "acceptance": {
+    "criteria": {
+      "safe_model_holds": true,
+      "unsafe_policy_counterexample_found": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "model",
+    "verify"
+  ],
+  "duration_ms": 18.164,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 6,
+    "head_hash": "5747d7a92de8b8e2aa59497517ae4e1a521d390262f9248332fbb31f7c36dd37",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "0d4cf2db02974bc5854de70201faefaa"
+  },
+  "output_dir": ".",
+  "project_slug": "formal-verification",
+  "run_id": "0d4cf2db02974bc5854de70201faefaa",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:46:58.832723+00:00",
+  "status": "passed",
+  "workflow_name": "formal-verification-model-checking"
+}

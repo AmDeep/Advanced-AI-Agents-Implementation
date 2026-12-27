@@ -1,0 +1,45 @@
+{
+  "max_parallel_steps": 4,
+  "name": "persistent-agent-memory",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "write_episodes"
+    },
+    {
+      "depends_on": [
+        "write_episodes"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "recover"
+    },
+    {
+      "depends_on": [
+        "recover"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "distill"
+    },
+    {
+      "depends_on": [
+        "distill"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

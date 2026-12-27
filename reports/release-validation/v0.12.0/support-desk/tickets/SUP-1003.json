@@ -1,0 +1,39 @@
+{
+  "classification": {
+    "category": "billing",
+    "classification_version": "rules-v1",
+    "matched_rule": "billing",
+    "policy_version": "1.0",
+    "requires_human_review": true,
+    "severity": "medium"
+  },
+  "decision": "ready_for_review",
+  "draft": "Thank you for contacting support about: I was charged twice. We have recorded the issue and routed it to a specialist for review. No account, billing, or service changes have been made by this assistant. A support specialist will verify the details before taking action. Evidence: [KB:billing-invoices]",
+  "input_pii_redacted_in_internal_context": false,
+  "message_sent": false,
+  "quality_gate": {
+    "citation_ids": [
+      "billing-invoices"
+    ],
+    "invalid_citations": [],
+    "missing_citations": [],
+    "passed": true,
+    "policy_version": "1.0",
+    "retrieved_article_ids": [
+      "billing-invoices"
+    ],
+    "review_required": true,
+    "unsupported_action_claims": []
+  },
+  "raw_customer_body_written_to_draft": false,
+  "retrieval": [
+    {
+      "article_id": "billing-invoices",
+      "excerpt": "# Billing history and invoice downloads\n\nCustomers can view billing history and download monthly invoices from Settings, then Billing, then Invoice History. Select the required billing period and choose Download PDF. If an invoice is missing or a duplicate charge is suspected, route the case to Billing Operations for a ledger review. Do not promise or issue a refund until the transaction is reviewed by an authorized ",
+      "path": "examples/projects/support-desk/kb/billing-invoices.md",
+      "score": 3.577664,
+      "title": "Billing history and invoice downloads"
+    }
+  ],
+  "ticket_id": "SUP-1003"
+}

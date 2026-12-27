@@ -1,0 +1,62 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "true",
+      "path": "terminated"
+    },
+    {
+      "op": "lte",
+      "path": "steps",
+      "value": 10
+    }
+  ],
+  "controls": [
+    "Use typed state and deterministic reducers.",
+    "Set per-node and whole-run budgets.",
+    "Persist checkpoints before long-running or irreversible work."
+  ],
+  "demo": "graph-loops",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Cycles can run forever without a stop condition.",
+    "Parallel branches can race on shared state.",
+    "A guard may inspect stale or partial state."
+  ],
+  "implementation_files": [
+    "src/agentlab/graph.py"
+  ],
+  "objective": "Model an agent workflow as explicit nodes, guarded edges and bounded feedback loops with measurable termination and error states.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://docs.langchain.com/oss/python/langgraph/overview",
+    "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "https://docs.temporal.io/design-patterns"
+  ],
+  "runtime_boundary": "The graph runner bounds cycles and steps; production engines additionally need durable checkpoints, cancellation, concurrency and typed state merges.",
+  "schema_version": "1.0",
+  "slug": "graph-loop-engineering",
+  "test_files": [
+    "tests/test_factory_graph_context.py"
+  ],
+  "title": "Graph and loop engineering",
+  "topic_id": "T15",
+  "workflow": [
+    "Define typed workflow state and node responsibilities.",
+    "Connect nodes with explicit guarded edges.",
+    "Use conditional routes for retry, review, escalation and completion.",
+    "Define termination criteria and a maximum step count.",
+    "Trace every node visit and state update.",
+    "Test no-path, node failure, infinite-loop and exhausted-budget cases."
+  ]
+}

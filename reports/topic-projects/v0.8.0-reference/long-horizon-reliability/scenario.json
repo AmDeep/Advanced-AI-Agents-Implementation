@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for long-horizon-reliability.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "long-horizon-reliability",
+  "workflow_name": "long-horizon-checkpoint-retry-replay",
+  "workflow_version": "1.0.0"
+}

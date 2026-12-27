@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "spec-driven-brief-traceability",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "parse_brief"
+    },
+    {
+      "depends_on": [
+        "parse_brief"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "traceability"
+    },
+    {
+      "depends_on": [
+        "traceability"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

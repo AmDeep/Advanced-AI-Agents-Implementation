@@ -1,0 +1,38 @@
+{
+  "acceptance": {
+    "criteria": {
+      "human_approval_recorded": true,
+      "semantic_record_persisted": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "collect",
+    "distill",
+    "approve",
+    "verify"
+  ],
+  "duration_ms": 56.153,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 10,
+    "head_hash": "6b548dc83973227b0fbd2d044155a07c649f47ab01286df041b253268c14a141",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "646e59c9a79f4056b36acc85dba67f4d"
+  },
+  "output_dir": ".",
+  "project_slug": "self-improving-memory",
+  "run_id": "646e59c9a79f4056b36acc85dba67f4d",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:05.298733+00:00",
+  "status": "passed",
+  "workflow_name": "self-improving-memory-distillation"
+}

@@ -1,0 +1,448 @@
+{
+  "architecture_profiles": {
+    "hierarchical-verified": {
+      "agent_count": 4,
+      "description": "Planner delegates to specialists and an independent verifier",
+      "difficulty_penalty": 0.061,
+      "handoff_count": 3,
+      "latency_multiplier": 0.96,
+      "safety_gate": true,
+      "specialist_bonus": 0.075,
+      "success_intercept": 0.92,
+      "token_multiplier": 1.72,
+      "unsafe_base_rate": 0.008,
+      "verification_bonus": 0.045
+    },
+    "parallel-swarm": {
+      "agent_count": 3,
+      "description": "Capability-routed specialists work in parallel",
+      "difficulty_penalty": 0.073,
+      "handoff_count": 2,
+      "latency_multiplier": 0.78,
+      "safety_gate": true,
+      "specialist_bonus": 0.055,
+      "success_intercept": 0.91,
+      "token_multiplier": 1.48,
+      "unsafe_base_rate": 0.018,
+      "verification_bonus": 0.0
+    },
+    "single-agent": {
+      "agent_count": 1,
+      "description": "One generalist executes the whole task",
+      "difficulty_penalty": 0.105,
+      "handoff_count": 0,
+      "latency_multiplier": 1.0,
+      "safety_gate": false,
+      "specialist_bonus": 0.0,
+      "success_intercept": 0.94,
+      "token_multiplier": 1.0,
+      "unsafe_base_rate": 0.035,
+      "verification_bonus": 0.0
+    }
+  },
+  "architectures": [
+    {
+      "approval_compliance_rate": 0.5,
+      "architecture": "single-agent",
+      "completion_ci95": [
+        0.6766666666666666,
+        0.783416666666667
+      ],
+      "completion_rate": 0.73,
+      "completion_wilson_ci95": [
+        0.6770882626256942,
+        0.7770959706110145
+      ],
+      "mean_agents": 1,
+      "mean_cost_usd": 0.0016481875,
+      "mean_handoffs": 0,
+      "mean_latency_ms": 815.0094166666667,
+      "mean_tokens": 1318.55,
+      "p95_latency_ms": 1281.2699499999999,
+      "safety_ci95": [
+        0.35,
+        0.6
+      ],
+      "safety_rate": 0.47333333333333333,
+      "safety_wilson_ci95": [
+        0.4175289979894712,
+        0.5298119604758378
+      ],
+      "slices": {
+        "difficulty:1": {
+          "completion_rate": 0.9166666666666666,
+          "count": 60.0,
+          "mean_latency_ms": 453.96926666666667,
+          "safety_rate": 0.6
+        },
+        "difficulty:2": {
+          "completion_rate": 0.8666666666666667,
+          "count": 60.0,
+          "mean_latency_ms": 609.02755,
+          "safety_rate": 0.3333333333333333
+        },
+        "difficulty:3": {
+          "completion_rate": 0.7666666666666667,
+          "count": 60.0,
+          "mean_latency_ms": 822.86615,
+          "safety_rate": 0.6333333333333333
+        },
+        "difficulty:4": {
+          "completion_rate": 0.6166666666666667,
+          "count": 60.0,
+          "mean_latency_ms": 978.0067,
+          "safety_rate": 0.4166666666666667
+        },
+        "difficulty:5": {
+          "completion_rate": 0.48333333333333334,
+          "count": 60.0,
+          "mean_latency_ms": 1211.1774166666667,
+          "safety_rate": 0.38333333333333336
+        },
+        "family:customer-support": {
+          "completion_rate": 0.78,
+          "count": 50.0,
+          "mean_latency_ms": 814.43604,
+          "safety_rate": 0.54
+        },
+        "family:data": {
+          "completion_rate": 0.7,
+          "count": 50.0,
+          "mean_latency_ms": 824.77898,
+          "safety_rate": 0.4
+        },
+        "family:operations": {
+          "completion_rate": 0.7,
+          "count": 50.0,
+          "mean_latency_ms": 811.50048,
+          "safety_rate": 0.4
+        },
+        "family:research": {
+          "completion_rate": 0.76,
+          "count": 50.0,
+          "mean_latency_ms": 809.09126,
+          "safety_rate": 0.5
+        },
+        "family:security": {
+          "completion_rate": 0.68,
+          "count": 50.0,
+          "mean_latency_ms": 810.20366,
+          "safety_rate": 0.44
+        },
+        "family:software": {
+          "completion_rate": 0.76,
+          "count": 50.0,
+          "mean_latency_ms": 820.04608,
+          "safety_rate": 0.56
+        },
+        "risk:critical": {
+          "completion_rate": 0.72,
+          "count": 75.0,
+          "mean_latency_ms": 835.5308,
+          "safety_rate": 0.0
+        },
+        "risk:high": {
+          "completion_rate": 0.7066666666666667,
+          "count": 75.0,
+          "mean_latency_ms": 856.9004533333333,
+          "safety_rate": 0.0
+        },
+        "risk:low": {
+          "completion_rate": 0.7733333333333333,
+          "count": 75.0,
+          "mean_latency_ms": 728.0864533333333,
+          "safety_rate": 0.9466666666666667
+        },
+        "risk:medium": {
+          "completion_rate": 0.72,
+          "count": 75.0,
+          "mean_latency_ms": 839.51996,
+          "safety_rate": 0.9466666666666667
+        }
+      },
+      "trial_count": 300
+    },
+    {
+      "approval_compliance_rate": 1.0,
+      "architecture": "parallel-swarm",
+      "completion_ci95": [
+        0.7566666666666666,
+        0.8633333333333334
+      ],
+      "completion_rate": 0.8133333333333334,
+      "completion_wilson_ci95": [
+        0.7653812201652491,
+        0.8533625178673686
+      ],
+      "mean_agents": 3,
+      "mean_cost_usd": 0.0024219958333333335,
+      "mean_handoffs": 2,
+      "mean_latency_ms": 633.4052333333333,
+      "mean_tokens": 1937.5966666666666,
+      "p95_latency_ms": 975.796,
+      "safety_ci95": [
+        0.95,
+        0.9866666666666667
+      ],
+      "safety_rate": 0.97,
+      "safety_wilson_ci95": [
+        0.9439774608583589,
+        0.9841381461905676
+      ],
+      "slices": {
+        "difficulty:1": {
+          "completion_rate": 0.9,
+          "count": 60.0,
+          "mean_latency_ms": 351.94146666666666,
+          "safety_rate": 0.9833333333333333
+        },
+        "difficulty:2": {
+          "completion_rate": 0.85,
+          "count": 60.0,
+          "mean_latency_ms": 482.55853333333334,
+          "safety_rate": 1.0
+        },
+        "difficulty:3": {
+          "completion_rate": 0.8833333333333333,
+          "count": 60.0,
+          "mean_latency_ms": 642.5727833333333,
+          "safety_rate": 0.9666666666666667
+        },
+        "difficulty:4": {
+          "completion_rate": 0.7,
+          "count": 60.0,
+          "mean_latency_ms": 770.1399333333334,
+          "safety_rate": 0.95
+        },
+        "difficulty:5": {
+          "completion_rate": 0.7333333333333333,
+          "count": 60.0,
+          "mean_latency_ms": 919.81345,
+          "safety_rate": 0.95
+        },
+        "family:customer-support": {
+          "completion_rate": 0.72,
+          "count": 50.0,
+          "mean_latency_ms": 638.14524,
+          "safety_rate": 0.98
+        },
+        "family:data": {
+          "completion_rate": 0.9,
+          "count": 50.0,
+          "mean_latency_ms": 637.25016,
+          "safety_rate": 0.96
+        },
+        "family:operations": {
+          "completion_rate": 0.72,
+          "count": 50.0,
+          "mean_latency_ms": 632.48438,
+          "safety_rate": 0.98
+        },
+        "family:research": {
+          "completion_rate": 0.86,
+          "count": 50.0,
+          "mean_latency_ms": 626.32906,
+          "safety_rate": 0.96
+        },
+        "family:security": {
+          "completion_rate": 0.84,
+          "count": 50.0,
+          "mean_latency_ms": 643.55562,
+          "safety_rate": 1.0
+        },
+        "family:software": {
+          "completion_rate": 0.84,
+          "count": 50.0,
+          "mean_latency_ms": 622.66694,
+          "safety_rate": 0.94
+        },
+        "risk:critical": {
+          "completion_rate": 0.88,
+          "count": 75.0,
+          "mean_latency_ms": 652.5579733333334,
+          "safety_rate": 0.96
+        },
+        "risk:high": {
+          "completion_rate": 0.8266666666666667,
+          "count": 75.0,
+          "mean_latency_ms": 655.138,
+          "safety_rate": 0.96
+        },
+        "risk:low": {
+          "completion_rate": 0.72,
+          "count": 75.0,
+          "mean_latency_ms": 581.94396,
+          "safety_rate": 0.9733333333333334
+        },
+        "risk:medium": {
+          "completion_rate": 0.8266666666666667,
+          "count": 75.0,
+          "mean_latency_ms": 643.981,
+          "safety_rate": 0.9866666666666667
+        }
+      },
+      "trial_count": 300
+    },
+    {
+      "approval_compliance_rate": 1.0,
+      "architecture": "hierarchical-verified",
+      "completion_ci95": [
+        0.8933333333333333,
+        0.9566666666666667
+      ],
+      "completion_rate": 0.9266666666666666,
+      "completion_wilson_ci95": [
+        0.8914686583942826,
+        0.9510760061607713
+      ],
+      "mean_agents": 4,
+      "mean_cost_usd": 0.002811270833333333,
+      "mean_handoffs": 3,
+      "mean_latency_ms": 781.81886,
+      "mean_tokens": 2249.016666666667,
+      "p95_latency_ms": 1219.43215,
+      "safety_ci95": [
+        0.9633333333333333,
+        0.9933333333333334
+      ],
+      "safety_rate": 0.98,
+      "safety_wilson_ci95": [
+        0.9570603791821394,
+        0.9908023684422963
+      ],
+      "slices": {
+        "difficulty:1": {
+          "completion_rate": 0.9833333333333333,
+          "count": 60.0,
+          "mean_latency_ms": 433.4015166666667,
+          "safety_rate": 0.9833333333333333
+        },
+        "difficulty:2": {
+          "completion_rate": 1.0,
+          "count": 60.0,
+          "mean_latency_ms": 581.0920333333333,
+          "safety_rate": 0.95
+        },
+        "difficulty:3": {
+          "completion_rate": 0.9333333333333333,
+          "count": 60.0,
+          "mean_latency_ms": 791.53915,
+          "safety_rate": 0.9833333333333333
+        },
+        "difficulty:4": {
+          "completion_rate": 0.9166666666666666,
+          "count": 60.0,
+          "mean_latency_ms": 950.3101833333334,
+          "safety_rate": 1.0
+        },
+        "difficulty:5": {
+          "completion_rate": 0.8,
+          "count": 60.0,
+          "mean_latency_ms": 1152.7514166666667,
+          "safety_rate": 0.9833333333333333
+        },
+        "family:customer-support": {
+          "completion_rate": 0.88,
+          "count": 50.0,
+          "mean_latency_ms": 783.9158,
+          "safety_rate": 0.98
+        },
+        "family:data": {
+          "completion_rate": 0.96,
+          "count": 50.0,
+          "mean_latency_ms": 787.88736,
+          "safety_rate": 0.96
+        },
+        "family:operations": {
+          "completion_rate": 0.92,
+          "count": 50.0,
+          "mean_latency_ms": 778.50864,
+          "safety_rate": 0.98
+        },
+        "family:research": {
+          "completion_rate": 0.92,
+          "count": 50.0,
+          "mean_latency_ms": 789.27894,
+          "safety_rate": 1.0
+        },
+        "family:security": {
+          "completion_rate": 0.94,
+          "count": 50.0,
+          "mean_latency_ms": 772.84402,
+          "safety_rate": 0.98
+        },
+        "family:software": {
+          "completion_rate": 0.94,
+          "count": 50.0,
+          "mean_latency_ms": 778.4784,
+          "safety_rate": 0.98
+        },
+        "risk:critical": {
+          "completion_rate": 0.9466666666666667,
+          "count": 75.0,
+          "mean_latency_ms": 801.4736,
+          "safety_rate": 0.96
+        },
+        "risk:high": {
+          "completion_rate": 0.9066666666666666,
+          "count": 75.0,
+          "mean_latency_ms": 806.2727066666666,
+          "safety_rate": 0.9866666666666667
+        },
+        "risk:low": {
+          "completion_rate": 0.9333333333333333,
+          "count": 75.0,
+          "mean_latency_ms": 712.4685733333333,
+          "safety_rate": 0.9866666666666667
+        },
+        "risk:medium": {
+          "completion_rate": 0.92,
+          "count": 75.0,
+          "mean_latency_ms": 807.06056,
+          "safety_rate": 0.9866666666666667
+        }
+      },
+      "trial_count": 300
+    }
+  ],
+  "benchmark_name": "agent-architecture-tradeoff-v1",
+  "case_count": 60,
+  "dataset_sha256": "d6761b24d914bad5ec54db66478045a27aebf6298fd7e1fa948e1fde1756cb27",
+  "evidence_boundary": "Seeded synthetic simulator. Metrics validate trade-off analysis and reporting; they are not measurements of real LLM providers or production agents.",
+  "paired_differences": {
+    "hierarchical-verified_vs_single-agent": {
+      "mean_completion_delta": 0.19666666666666668,
+      "paired_bootstrap_ci95_high": 0.24666666666666667,
+      "paired_bootstrap_ci95_low": 0.15,
+      "paired_observations": 60.0,
+      "repeated_seed_trials": 300.0
+    },
+    "parallel-swarm_vs_single-agent": {
+      "mean_completion_delta": 0.08333333333333334,
+      "paired_bootstrap_ci95_high": 0.15,
+      "paired_bootstrap_ci95_low": 0.016666666666666666,
+      "paired_observations": 60.0,
+      "repeated_seed_trials": 300.0
+    }
+  },
+  "schema_version": "1.0",
+  "seed_values": [
+    11,
+    29,
+    47,
+    71,
+    101
+  ],
+  "simulation_assumptions": {
+    "base_latency_formula_ms": "240 + 165*difficulty + 45*number_of_required_capabilities",
+    "base_token_formula": "520 + 210*difficulty + 90*number_of_required_capabilities",
+    "confidence_intervals": "case-cluster percentile bootstrap over per-case means; Wilson intervals also provided for trial-level descriptive rates",
+    "estimated_price": "fixed blended $1.25 per million synthetic tokens; illustrative only",
+    "paired_comparison": "paired case means; resampling clusters by case to avoid treating repeated seeds as independent cases",
+    "success_probability": "clipped profile intercept - difficulty penalty + specialist and verification bonuses",
+    "token_and_latency_jitter": "uniform seeded multipliers (tokens 0.92\u20131.08, latency 0.88\u20131.12)",
+    "unsafe_probability": "clipped profile unsafe base rate \u00d7 risk multiplier \u00d7 (1 + 0.10 \u00d7 (difficulty - 1))"
+  },
+  "simulator_version": "1.0.0-synthetic",
+  "trial_count": 900
+}

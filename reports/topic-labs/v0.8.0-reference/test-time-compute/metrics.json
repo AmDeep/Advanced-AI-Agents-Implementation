@@ -1,0 +1,10 @@
+{
+  "acceptance_passed": 7,
+  "acceptance_rate": 1.0,
+  "acceptance_total": 7,
+  "event_count": 11,
+  "provider_mode": "deterministic/offline",
+  "runtime_ms": 0.475,
+  "slug": "test-time-compute",
+  "topic_id": "T08"
+}

@@ -1,0 +1,83 @@
+{
+  "controls": [
+    "Use a task ID for a unit of work and a context ID for related interactions; do not treat either as authentication.",
+    "Validate capability descriptors and pin protocol versions before connecting to remote agents.",
+    "Keep task-state transitions guarded and revision-aware; persist an append-only status history.",
+    "Attach artifacts only to valid task states and reject conflicting artifact ID reuse.",
+    "Use transactional outbox/inbox patterns or downstream idempotency for external side effects.",
+    "Implement official Agent Cards, Parts/Artifacts, task operations, protocol bindings, streaming, push updates and security when claiming interoperability."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json",
+    "local agent descriptor, task lifecycle history, task artifacts, and queue delivery evidence in demo result"
+  ],
+  "failure_modes": [
+    "A local domain-model adapter is not A2A v1.0 wire-protocol conformance.",
+    "Task lifecycle and message delivery are separate state machines; conflating them creates invalid assumptions.",
+    "At-least-once delivery can duplicate side effects after a crash between side effect and acknowledgement.",
+    "Reusing task, message or artifact IDs with different content must fail closed.",
+    "Context IDs correlate work but must not replace tenant identity or authorization boundaries.",
+    "A task in a terminal state cannot be reopened without creating a new task or explicit protocol-level continuation."
+  ],
+  "implementation_files": [
+    "src/agentlab/a2a.py",
+    "src/agentlab/memory.py",
+    "src/agentlab/orchestration.py"
+  ],
+  "objective": "Discover a local specialist by declared capability, create and persist a correlated task, exercise guarded task lifecycle and artifact handling, and separately verify durable at-least-once message delivery, duplicate rejection, retry and dead-letter semantics.",
+  "runtime_boundary": "The local SQLite adapter demonstrates capability discovery, task/context/artifact persistence and a separate at-least-once message queue. It is not A2A 1.0 protocol conformance: no official wire bindings, authentication exchange, streaming, push notification, or interop suite is implemented.",
+  "schema_version": "1.0",
+  "slug": "cross-session-a2a",
+  "test_files": [
+    "tests/test_a2a_lifecycle.py",
+    "tests/test_memory_reliability.py",
+    "tests/test_memory_orchestration.py"
+  ],
+  "topic_id": "T06",
+  "workflow_steps": [
+    {
+      "description": "Register a versioned local capability descriptor and discover a matching specialist.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Create a task with a task ID and context ID; persist the request message and metadata.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Advance the task through submitted and working states using guarded revision checks.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Attach a typed result artifact with stable identity and conflict-safe duplicate handling.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Complete the task and reopen the store to verify task, context, history and artifact persistence.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Send a separate coordination envelope through the leased message queue and reject duplicate identity reuse.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    },
+    {
+      "description": "Acknowledge only after processing; retain retry and dead-letter paths for worker failures or expired leases.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 7
+    }
+  ]
+}

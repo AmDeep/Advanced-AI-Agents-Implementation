@@ -1,0 +1,37 @@
+{
+  "acceptance": {
+    "criteria": {
+      "budget_respected": true,
+      "low_priority_dropped": true,
+      "protected_items_retained": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "assemble",
+    "verify"
+  ],
+  "duration_ms": 20.632,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 6,
+    "head_hash": "74d38d7329b6b64cf12704700b20d9737e091034b9e6c61be2806a44b8b37795",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "6fd1d610c0934728a90c269873d2fd74"
+  },
+  "output_dir": ".",
+  "project_slug": "context-engineering",
+  "run_id": "6fd1d610c0934728a90c269873d2fd74",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T09:55:05.418430+00:00",
+  "status": "passed",
+  "workflow_name": "context-engineering-evidence-compaction"
+}

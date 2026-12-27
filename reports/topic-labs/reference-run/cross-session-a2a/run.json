@@ -1,0 +1,20 @@
+{
+  "demo": "a2a",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Discover a local specialist by declared capability, create and persist a correlated task, exercise guarded task lifecycle and artifact handling, and separately verify durable at-least-once message delivery, duplicate rejection, retry and dead-letter semantics.",
+  "provider": "deterministic/offline",
+  "run_id": "910d083a-e5d1-4c7d-b596-61c132236788",
+  "runtime_ms": 37.023,
+  "scenario_path": "examples/topic-labs/06-cross-session-a2a/scenario.json",
+  "schema_version": "1.0",
+  "slug": "cross-session-a2a",
+  "status": "passed",
+  "title": "Cross-session coordination and A2A",
+  "topic_id": "T06"
+}

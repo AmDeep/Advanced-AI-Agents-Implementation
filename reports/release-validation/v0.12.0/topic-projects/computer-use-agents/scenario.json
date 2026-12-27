@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for computer-use-agents.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "computer-use-agents",
+  "workflow_name": "computer-use-observe-act-verify",
+  "workflow_version": "1.0.0"
+}

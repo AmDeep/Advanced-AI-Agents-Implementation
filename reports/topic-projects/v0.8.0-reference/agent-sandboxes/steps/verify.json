@@ -1,0 +1,9 @@
+{
+  "criteria": {
+    "output_bounded": true,
+    "safe_code_runs": true,
+    "timeout_enforced": true
+  },
+  "passed": true,
+  "runtime_boundary": "Best-effort local process limits only; not a hardened security boundary for hostile code."
+}

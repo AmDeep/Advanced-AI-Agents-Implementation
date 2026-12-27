@@ -1,0 +1,35 @@
+{
+  "max_parallel_steps": 4,
+  "name": "continual-learning-replay-retention",
+  "steps": [
+    {
+      "depends_on": [],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "initial_learning"
+    },
+    {
+      "depends_on": [
+        "initial_learning"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "stream_update"
+    },
+    {
+      "depends_on": [
+        "stream_update"
+      ],
+      "description": "",
+      "has_compensator": false,
+      "idempotent": true,
+      "max_attempts": 1,
+      "name": "verify"
+    }
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "acceptance_passed": 5,
+  "acceptance_rate": 1.0,
+  "acceptance_total": 5,
+  "event_count": 9,
+  "provider_mode": "deterministic/offline",
+  "runtime_ms": 0.304,
+  "slug": "agent-evals-trajectories",
+  "topic_id": "T09"
+}

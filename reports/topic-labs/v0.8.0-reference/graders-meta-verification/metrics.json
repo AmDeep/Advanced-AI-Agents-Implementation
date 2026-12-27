@@ -1,0 +1,10 @@
+{
+  "acceptance_passed": 4,
+  "acceptance_rate": 1.0,
+  "acceptance_total": 4,
+  "event_count": 8,
+  "provider_mode": "deterministic/offline",
+  "runtime_ms": 0.35,
+  "slug": "graders-meta-verification",
+  "topic_id": "T04"
+}

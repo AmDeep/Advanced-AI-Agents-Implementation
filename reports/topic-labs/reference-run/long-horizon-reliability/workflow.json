@@ -1,0 +1,68 @@
+{
+  "controls": [
+    "Prefer durable workflow engines for production, such as Temporal.",
+    "Use transactional outbox/inbox patterns or downstream idempotency.",
+    "Define manual recovery and reconciliation runbooks."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Retrying a non-idempotent action can double-charge or duplicate work.",
+    "A checkpoint can lag behind an external side effect.",
+    "A circuit breaker without observability hides outages."
+  ],
+  "implementation_files": [
+    "src/agentlab/reliability.py",
+    "src/agentlab/memory.py"
+  ],
+  "objective": "Demonstrate transient retries, persisted checkpoints and idempotent side effects; document recovery when a crash occurs between external commit and local acknowledgement.",
+  "runtime_boundary": "Local persistence illustrates retry and resume semantics; distributed workloads need transactional outbox/inbox, observability and operator recovery.",
+  "schema_version": "1.0",
+  "slug": "long-horizon-reliability",
+  "test_files": [
+    "tests/test_memory_reliability.py"
+  ],
+  "topic_id": "T17",
+  "workflow_steps": [
+    {
+      "description": "Split work into resumable, named steps.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Persist state and completion markers before advancing.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Apply bounded retries with exponential backoff and retryable-error classification.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Protect external effects with stable idempotency keys.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Use circuit breakers and dead-letter queues for exhausted failures.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "On restart, reconcile uncertain external effects before replay.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

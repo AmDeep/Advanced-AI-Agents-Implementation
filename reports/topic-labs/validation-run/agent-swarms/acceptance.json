@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "eq",
+      "passed": true,
+      "path": "task_count"
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "operator": "eq",
+      "passed": true,
+      "path": "successful"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "agent-swarms",
+  "topic_id": "T01",
+  "total_count": 2
+}

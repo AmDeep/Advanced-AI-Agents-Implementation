@@ -1,0 +1,10 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "route" [label="route\nExecute step"];
+  "fallback_policy" [label="fallback_policy\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "route" -> "fallback_policy";
+  "fallback_policy" -> "verify";
+}

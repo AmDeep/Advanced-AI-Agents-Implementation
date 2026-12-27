@@ -1,0 +1,37 @@
+{
+  "acceptance": {
+    "criteria": {
+      "calibration_fixture_loaded": true,
+      "false_positive_exposed": true,
+      "weak_grader_rejected": true
+    },
+    "passed": true
+  },
+  "compensated_steps": [],
+  "completed_steps": [
+    "calibrate",
+    "slice_analysis",
+    "verify"
+  ],
+  "duration_ms": 24.526,
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5"
+  },
+  "errors": {},
+  "event_chain": {
+    "event_count": 8,
+    "head_hash": "112a21e398925569d7cbf7c6e7f5d716d068af5d771be904c8912c5ba3ec9eb9",
+    "issues": [],
+    "valid": true,
+    "workflow_id": "cb33d8a7900c4a27a86c6650dec22bf0"
+  },
+  "project_slug": "graders-meta-verification",
+  "run_id": "cb33d8a7900c4a27a86c6650dec22bf0",
+  "schema_version": "1.0",
+  "started_at": "2026-12-27T08:29:01.117075+00:00",
+  "status": "passed",
+  "workflow_name": "grader-calibration-meta-verification"
+}

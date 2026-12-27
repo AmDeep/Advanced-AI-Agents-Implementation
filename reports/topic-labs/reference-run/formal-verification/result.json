@@ -1,0 +1,6 @@
+{
+  "counterexample": null,
+  "detail": "All 3 reachable states satisfy all invariants",
+  "passed": true,
+  "visited_states": 3
+}

@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "correct_action_probability_increased"
+    },
+    {
+      "actual": 12,
+      "expected": 1,
+      "operator": "gte",
+      "passed": true,
+      "path": "training_steps"
+    },
+    {
+      "actual": 0.62,
+      "expected": 0.5,
+      "operator": "gte",
+      "passed": true,
+      "path": "process_reward_score"
+    }
+  ],
+  "passed": true,
+  "passed_count": 3,
+  "slug": "rlvr-grpo-prm",
+  "topic_id": "T10",
+  "total_count": 3
+}

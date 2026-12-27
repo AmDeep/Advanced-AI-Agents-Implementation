@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "actual": true,
+      "expected": true,
+      "operator": "true",
+      "passed": true,
+      "path": "trajectory_grade.passed"
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "operator": "gte",
+      "passed": true,
+      "path": "trajectory_grade.steps"
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "operator": "eq",
+      "passed": true,
+      "path": "environment_eval.accuracy"
+    },
+    {
+      "actual": 2,
+      "expected": 2,
+      "operator": "gte",
+      "passed": true,
+      "path": "environment_eval.total"
+    },
+    {
+      "actual": 1.0,
+      "expected": 1.0,
+      "operator": "eq",
+      "passed": true,
+      "path": "pass_at_2_from_3"
+    }
+  ],
+  "passed": true,
+  "passed_count": 5,
+  "slug": "agent-evals-trajectories",
+  "topic_id": "T09",
+  "total_count": 5
+}

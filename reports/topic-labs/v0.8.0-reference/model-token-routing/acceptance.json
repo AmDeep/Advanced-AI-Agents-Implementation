@@ -1,0 +1,23 @@
+{
+  "checks": [
+    {
+      "actual": "reasoner",
+      "expected": "reasoner",
+      "operator": "eq",
+      "passed": true,
+      "path": "route.selected_model"
+    },
+    {
+      "actual": 5.3e-05,
+      "expected": 0.01,
+      "operator": "lte",
+      "passed": true,
+      "path": "route.estimated_cost_usd"
+    }
+  ],
+  "passed": true,
+  "passed_count": 2,
+  "slug": "model-token-routing",
+  "topic_id": "T19",
+  "total_count": 2
+}

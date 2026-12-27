@@ -1,0 +1,8 @@
+{
+  "criteria": {
+    "budget_enforced": true,
+    "telemetry_recorded": true,
+    "tool_allowlist": true
+  },
+  "passed": true
+}

@@ -1,0 +1,10 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "benchmark" [label="benchmark\nExecute step"];
+  "trajectory" [label="trajectory\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "benchmark" -> "trajectory";
+  "trajectory" -> "verify";
+}

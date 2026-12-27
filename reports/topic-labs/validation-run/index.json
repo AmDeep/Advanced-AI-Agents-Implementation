@@ -1,0 +1,937 @@
+{
+  "failed": 0,
+  "lab_count": 19,
+  "passed": 19,
+  "results": [
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "eq",
+            "passed": true,
+            "path": "task_count"
+          },
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "eq",
+            "passed": true,
+            "path": "successful"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "agent-swarms",
+        "topic_id": "T01",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.874,
+        "slug": "agent-swarms",
+        "topic_id": "T01"
+      },
+      "output_dir": "reports/topic-labs/validation-run/agent-swarms",
+      "run_id": "9e97623e-0ac3-4743-9f42-61646f11288c",
+      "slug": "agent-swarms",
+      "status": "passed",
+      "topic_id": "T01"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "reopened_store"
+          },
+          {
+            "actual": 4,
+            "expected": 1,
+            "operator": "gte",
+            "passed": true,
+            "path": "records_recovered"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "remembered_rule_in_prompt"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "persistent-agents",
+        "topic_id": "T02",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 12.967,
+        "slug": "persistent-agents",
+        "topic_id": "T02"
+      },
+      "output_dir": "reports/topic-labs/validation-run/persistent-agents",
+      "run_id": "5df58a20-5575-40ce-a634-6a668e2c9c00",
+      "slug": "persistent-agents",
+      "status": "passed",
+      "topic_id": "T02"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "passed"
+          },
+          {
+            "actual": 3,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "visited_states"
+          },
+          {
+            "actual": null,
+            "expected": null,
+            "operator": "null",
+            "passed": true,
+            "path": "counterexample"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "formal-verification",
+        "topic_id": "T03",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.108,
+        "slug": "formal-verification",
+        "topic_id": "T03"
+      },
+      "output_dir": "reports/topic-labs/validation-run/formal-verification",
+      "run_id": "ce81214a-8119-4413-80cc-8f0f5ef31e0c",
+      "slug": "formal-verification",
+      "status": "passed",
+      "topic_id": "T03"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": false,
+            "expected": false,
+            "operator": "false",
+            "passed": true,
+            "path": "meta_audit.reliable"
+          },
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "eq",
+            "passed": true,
+            "path": "meta_audit.confusion_matrix.false_positive"
+          },
+          {
+            "actual": "reject",
+            "expected": "reject",
+            "operator": "eq",
+            "passed": true,
+            "path": "deployment_decision"
+          },
+          {
+            "actual": 0.666667,
+            "expected": 0.7,
+            "operator": "lte",
+            "passed": true,
+            "path": "meta_audit.accuracy"
+          }
+        ],
+        "passed": true,
+        "passed_count": 4,
+        "slug": "graders-meta-verification",
+        "topic_id": "T04",
+        "total_count": 4
+      },
+      "metrics": {
+        "acceptance_passed": 4,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 4,
+        "event_count": 8,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.297,
+        "slug": "graders-meta-verification",
+        "topic_id": "T04"
+      },
+      "output_dir": "reports/topic-labs/validation-run/graders-meta-verification",
+      "run_id": "57e4d031-f0bc-4d88-b79c-5659a37bfaf1",
+      "slug": "graders-meta-verification",
+      "status": "passed",
+      "topic_id": "T04"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "success"
+          },
+          {
+            "actual": 4,
+            "expected": 4,
+            "operator": "gte",
+            "passed": true,
+            "path": "steps_in_trace"
+          },
+          {
+            "actual": "Report Preview",
+            "expected": "Report Preview",
+            "operator": "eq",
+            "passed": true,
+            "path": "final_title"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "computer-use-agents",
+        "topic_id": "T05",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.247,
+        "slug": "computer-use-agents",
+        "topic_id": "T05"
+      },
+      "output_dir": "reports/topic-labs/validation-run/computer-use-agents",
+      "run_id": "64f01939-ce1d-4a3e-b2ea-2880c5b8cc4d",
+      "slug": "computer-use-agents",
+      "status": "passed",
+      "topic_id": "T05"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "first_send_accepted"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "duplicate_rejected"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "operator": "eq",
+            "passed": true,
+            "path": "received_count"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "agent_discovered"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "task_created"
+          },
+          {
+            "actual": "completed",
+            "expected": "completed",
+            "operator": "eq",
+            "passed": true,
+            "path": "task_final_state"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "operator": "eq",
+            "passed": true,
+            "path": "artifact_count"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "operator": "eq",
+            "passed": true,
+            "path": "context_task_count"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "task_persisted_after_store_reopen"
+          },
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "len_eq",
+            "passed": true,
+            "path": "task_state_history"
+          }
+        ],
+        "passed": true,
+        "passed_count": 10,
+        "slug": "cross-session-a2a",
+        "topic_id": "T06",
+        "total_count": 10
+      },
+      "metrics": {
+        "acceptance_passed": 10,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 10,
+        "event_count": 14,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 21.505,
+        "slug": "cross-session-a2a",
+        "topic_id": "T06"
+      },
+      "output_dir": "reports/topic-labs/validation-run/cross-session-a2a",
+      "run_id": "b4dd6931-177f-4e7f-be5e-d924f4aed008",
+      "slug": "cross-session-a2a",
+      "status": "passed",
+      "topic_id": "T06"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 0,
+            "expected": 0,
+            "operator": "eq",
+            "passed": true,
+            "path": "normal_run.returncode"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "timeout_enforced"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "agent-sandboxes",
+        "topic_id": "T07",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 319.054,
+        "slug": "agent-sandboxes",
+        "topic_id": "T07"
+      },
+      "output_dir": "reports/topic-labs/validation-run/agent-sandboxes",
+      "run_id": "59155117-2676-4b6c-81a7-aec0739a7a0d",
+      "slug": "agent-sandboxes",
+      "status": "passed",
+      "topic_id": "T07"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "eq",
+            "passed": true,
+            "path": "candidate_count"
+          },
+          {
+            "actual": 0.95,
+            "expected": 0.9,
+            "operator": "gte",
+            "passed": true,
+            "path": "selected_score"
+          },
+          {
+            "actual": 3,
+            "expected": 3,
+            "operator": "lte",
+            "passed": true,
+            "path": "compute_units"
+          },
+          {
+            "actual": 2,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "self_consistency.vote_count"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "adaptive.stopped_early"
+          },
+          {
+            "actual": 0.98,
+            "expected": 0.9,
+            "operator": "gte",
+            "passed": true,
+            "path": "bounded_tree_search.best.verifier_score"
+          },
+          {
+            "actual": 3,
+            "expected": 6,
+            "operator": "lte",
+            "passed": true,
+            "path": "bounded_tree_search.spent"
+          }
+        ],
+        "passed": true,
+        "passed_count": 7,
+        "slug": "test-time-compute",
+        "topic_id": "T08",
+        "total_count": 7
+      },
+      "metrics": {
+        "acceptance_passed": 7,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 7,
+        "event_count": 11,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.501,
+        "slug": "test-time-compute",
+        "topic_id": "T08"
+      },
+      "output_dir": "reports/topic-labs/validation-run/test-time-compute",
+      "run_id": "2ea66f23-53c0-409a-8966-48a47f47e47d",
+      "slug": "test-time-compute",
+      "status": "passed",
+      "topic_id": "T08"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "trajectory_grade.passed"
+          },
+          {
+            "actual": 2,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "trajectory_grade.steps"
+          },
+          {
+            "actual": 1.0,
+            "expected": 1.0,
+            "operator": "eq",
+            "passed": true,
+            "path": "environment_eval.accuracy"
+          },
+          {
+            "actual": 2,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "environment_eval.total"
+          },
+          {
+            "actual": 1.0,
+            "expected": 1.0,
+            "operator": "eq",
+            "passed": true,
+            "path": "pass_at_2_from_3"
+          }
+        ],
+        "passed": true,
+        "passed_count": 5,
+        "slug": "agent-evals-trajectories",
+        "topic_id": "T09",
+        "total_count": 5
+      },
+      "metrics": {
+        "acceptance_passed": 5,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 5,
+        "event_count": 9,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.304,
+        "slug": "agent-evals-trajectories",
+        "topic_id": "T09"
+      },
+      "output_dir": "reports/topic-labs/validation-run/agent-evals-trajectories",
+      "run_id": "5b4ef566-9c8e-4438-aac3-ebff77b95acc",
+      "slug": "agent-evals-trajectories",
+      "status": "passed",
+      "topic_id": "T09"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "correct_action_probability_increased"
+          },
+          {
+            "actual": 12,
+            "expected": 1,
+            "operator": "gte",
+            "passed": true,
+            "path": "training_steps"
+          },
+          {
+            "actual": 0.62,
+            "expected": 0.5,
+            "operator": "gte",
+            "passed": true,
+            "path": "process_reward_score"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "rlvr-grpo-prm",
+        "topic_id": "T10",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.444,
+        "slug": "rlvr-grpo-prm",
+        "topic_id": "T10"
+      },
+      "output_dir": "reports/topic-labs/validation-run/rlvr-grpo-prm",
+      "run_id": "89b4c21a-4651-45f3-8fc5-14cfb385271b",
+      "slug": "rlvr-grpo-prm",
+      "status": "passed",
+      "topic_id": "T10"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 1.0,
+            "expected": 1.0,
+            "operator": "eq",
+            "passed": true,
+            "path": "retention"
+          },
+          {
+            "actual": 2,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "reference_tasks"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "continual-learning",
+        "topic_id": "T11",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.239,
+        "slug": "continual-learning",
+        "topic_id": "T11"
+      },
+      "output_dir": "reports/topic-labs/validation-run/continual-learning",
+      "run_id": "be83e399-621d-432d-8271-9590ccd334c6",
+      "slug": "continual-learning",
+      "status": "passed",
+      "topic_id": "T11"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "accepted"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "compile_ok"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "execution_ok"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "software-factories",
+        "topic_id": "T12",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 8.35,
+        "slug": "software-factories",
+        "topic_id": "T12"
+      },
+      "output_dir": "reports/topic-labs/validation-run/software-factories",
+      "run_id": "612deec6-f0d2-4694-9748-c5e5dac5a4cb",
+      "slug": "software-factories",
+      "status": "passed",
+      "topic_id": "T12"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 48,
+            "expected": 1,
+            "operator": "gte",
+            "passed": true,
+            "path": "tokens_spent"
+          },
+          {
+            "actual": 2,
+            "expected": 2,
+            "operator": "len_gte",
+            "passed": true,
+            "path": "trace"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "harness-engineering",
+        "topic_id": "T13",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.143,
+        "slug": "harness-engineering",
+        "topic_id": "T13"
+      },
+      "output_dir": "reports/topic-labs/validation-run/harness-engineering",
+      "run_id": "b4636c9a-ba99-4748-b330-f8a3a88231eb",
+      "slug": "harness-engineering",
+      "status": "passed",
+      "topic_id": "T13"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 0,
+            "expected": 0,
+            "operator": "len_eq",
+            "passed": true,
+            "path": "valid_brief_errors"
+          },
+          {
+            "actual": 3,
+            "expected": 1,
+            "operator": "len_gte",
+            "passed": true,
+            "path": "invalid_brief_errors"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "spec-driven-engineering",
+        "topic_id": "T14",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.093,
+        "slug": "spec-driven-engineering",
+        "topic_id": "T14"
+      },
+      "output_dir": "reports/topic-labs/validation-run/spec-driven-engineering",
+      "run_id": "de5c2b24-e966-4725-8447-bde8369a5972",
+      "slug": "spec-driven-engineering",
+      "status": "passed",
+      "topic_id": "T14"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "terminated"
+          },
+          {
+            "actual": 5,
+            "expected": 10,
+            "operator": "lte",
+            "passed": true,
+            "path": "steps"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "graph-loop-engineering",
+        "topic_id": "T15",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.11,
+        "slug": "graph-loop-engineering",
+        "topic_id": "T15"
+      },
+      "output_dir": "reports/topic-labs/validation-run/graph-loop-engineering",
+      "run_id": "c403eacb-2706-4b4f-bfb9-5d6d1b558b2f",
+      "slug": "graph-loop-engineering",
+      "status": "passed",
+      "topic_id": "T15"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "requires_review"
+          },
+          {
+            "actual": 1,
+            "expected": 1,
+            "operator": "len_gte",
+            "passed": true,
+            "path": "distilled_facts"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "self-improving-memory",
+        "topic_id": "T16",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 10.39,
+        "slug": "self-improving-memory",
+        "topic_id": "T16"
+      },
+      "output_dir": "reports/topic-labs/validation-run/self-improving-memory",
+      "run_id": "565cc310-7530-4cf3-a7e5-2aa2179f10aa",
+      "slug": "self-improving-memory",
+      "status": "passed",
+      "topic_id": "T16"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": 1,
+            "expected": 1,
+            "operator": "eq",
+            "passed": true,
+            "path": "operation_executions"
+          },
+          {
+            "actual": 3,
+            "expected": 2,
+            "operator": "gte",
+            "passed": true,
+            "path": "retry_attempts"
+          },
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "resume_skips_completed_step"
+          }
+        ],
+        "passed": true,
+        "passed_count": 3,
+        "slug": "long-horizon-reliability",
+        "topic_id": "T17",
+        "total_count": 3
+      },
+      "metrics": {
+        "acceptance_passed": 3,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 3,
+        "event_count": 7,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.12,
+        "slug": "long-horizon-reliability",
+        "topic_id": "T17"
+      },
+      "output_dir": "reports/topic-labs/validation-run/long-horizon-reliability",
+      "run_id": "9de4aebd-f2eb-43b2-be07-42e0e4ed66c1",
+      "slug": "long-horizon-reliability",
+      "status": "passed",
+      "topic_id": "T17"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": true,
+            "expected": true,
+            "operator": "true",
+            "passed": true,
+            "path": "protected_preserved"
+          },
+          {
+            "actual": 47,
+            "expected": 50,
+            "operator": "lte",
+            "passed": true,
+            "path": "estimated_tokens"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "context-engineering",
+        "topic_id": "T18",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 0.139,
+        "slug": "context-engineering",
+        "topic_id": "T18"
+      },
+      "output_dir": "reports/topic-labs/validation-run/context-engineering",
+      "run_id": "e71586ba-627f-4d06-873b-5a6b2ba27d78",
+      "slug": "context-engineering",
+      "status": "passed",
+      "topic_id": "T18"
+    },
+    {
+      "acceptance": {
+        "checks": [
+          {
+            "actual": "reasoner",
+            "expected": "reasoner",
+            "operator": "eq",
+            "passed": true,
+            "path": "route.selected_model"
+          },
+          {
+            "actual": 5.3e-05,
+            "expected": 0.01,
+            "operator": "lte",
+            "passed": true,
+            "path": "route.estimated_cost_usd"
+          }
+        ],
+        "passed": true,
+        "passed_count": 2,
+        "slug": "model-token-routing",
+        "topic_id": "T19",
+        "total_count": 2
+      },
+      "metrics": {
+        "acceptance_passed": 2,
+        "acceptance_rate": 1.0,
+        "acceptance_total": 2,
+        "event_count": 6,
+        "provider_mode": "deterministic/offline",
+        "runtime_ms": 2.884,
+        "slug": "model-token-routing",
+        "topic_id": "T19"
+      },
+      "output_dir": "reports/topic-labs/validation-run/model-token-routing",
+      "run_id": "abfbf2d6-4338-4821-bc86-8766d749a649",
+      "slug": "model-token-routing",
+      "status": "passed",
+      "topic_id": "T19"
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "passed"
+}

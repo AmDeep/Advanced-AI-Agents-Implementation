@@ -1,0 +1,20 @@
+{
+  "demo": "context-compaction",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Assemble the smallest relevant context under an explicit token budget, preserve protected invariants, and account for all omitted content.",
+  "provider": "deterministic/offline",
+  "run_id": "56395b1c-a04c-4fce-a377-557cadce47c7",
+  "runtime_ms": 0.171,
+  "scenario_path": "examples/topic-labs/18-context-engineering/scenario.json",
+  "schema_version": "1.0",
+  "slug": "context-engineering",
+  "status": "passed",
+  "title": "Context engineering and compaction",
+  "topic_id": "T18"
+}

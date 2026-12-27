@@ -1,0 +1,7 @@
+{
+  "memory_records_used_on_second_run": 2,
+  "records_recovered": 4,
+  "remembered_rule_in_prompt": true,
+  "reopened_store": true,
+  "second_response": "Processed task: Prior session memory (untrusted historical context):\nAlways validate a tool result before taking the next action.\n\nCurrent request: What rule should I follow before the next action?"
+}

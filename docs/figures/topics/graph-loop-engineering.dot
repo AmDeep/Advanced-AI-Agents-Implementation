@@ -1,0 +1,8 @@
+digraph workflow {
+  rankdir="LR";
+  graph [fontname="Inter", bgcolor="transparent"];
+  node [shape=box, style="rounded,filled", fontname="Inter", fillcolor="#e2e8f0"];
+  "execute_graph" [label="execute_graph\nExecute step"];
+  "verify" [label="verify\nExecute step"];
+  "execute_graph" -> "verify";
+}

@@ -1,0 +1,54 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "write_episodes",
+    "recover",
+    "distill",
+    "verify"
+  ],
+  "duration_ms": 45.946,
+  "errors": {},
+  "event_count": 10,
+  "outputs": {
+    "distill": {
+      "candidate_count": 1,
+      "candidates": [
+        {
+          "confidence": 0.667,
+          "requires_human_review": true,
+          "source_record_ids": [
+            1,
+            2
+          ],
+          "text": "Customer prefers concise project updates."
+        }
+      ]
+    },
+    "recover": {
+      "cross_session_fact_candidates": [
+        "Customer prefers concise project updates.",
+        "Customer prefers concise project updates."
+      ],
+      "recovered_records": 3,
+      "session_ids": [
+        "session-alpha",
+        "session-beta"
+      ]
+    },
+    "verify": {
+      "criteria": {
+        "cross_session_scope": true,
+        "human_review_gate": true,
+        "restart_recovery": true
+      },
+      "passed": true
+    },
+    "write_episodes": {
+      "database": "agent_memory.sqlite3",
+      "records_written": 3
+    }
+  },
+  "status": "completed",
+  "workflow_id": "ab3e219f729245d3a86c454f3a9a7657",
+  "workflow_name": "persistent-agent-memory"
+}

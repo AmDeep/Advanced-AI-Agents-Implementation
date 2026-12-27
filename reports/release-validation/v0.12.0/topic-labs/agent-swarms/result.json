@@ -1,0 +1,25 @@
+{
+  "aggregation": "ordered by original task list",
+  "results": [
+    {
+      "output": "Processed task: Role: researcher\nTask objective: Identify system requirements and risks\nReturn a concise, testable contribution and identify assumptions.",
+      "role": "researcher",
+      "success": true,
+      "task_id": "T-01"
+    },
+    {
+      "output": "Processed task: Role: architect\nTask objective: Propose a testable architecture\nReturn a concise, testable contribution and identify assumptions.",
+      "role": "architect",
+      "success": true,
+      "task_id": "T-02"
+    },
+    {
+      "output": "1. Clarify objective. 2. Split into independently verifiable tasks. 3. Execute within budget. 4. Check results.",
+      "role": "critic",
+      "success": true,
+      "task_id": "T-03"
+    }
+  ],
+  "successful": 3,
+  "task_count": 3
+}

@@ -1,0 +1,20 @@
+{
+  "demo": "memory-distillation",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Extract repeated episodes into provenance-linked memory candidates, require review before promotion, and keep semantic facts separate from raw logs.",
+  "provider": "deterministic/offline",
+  "run_id": "c589046f-8740-4a5b-ad00-8680b0d98af4",
+  "runtime_ms": 13.523,
+  "scenario_path": "examples/topic-labs/16-self-improving-memory/scenario.json",
+  "schema_version": "1.0",
+  "slug": "self-improving-memory",
+  "status": "passed",
+  "title": "Self-improving memory and distillation",
+  "topic_id": "T16"
+}

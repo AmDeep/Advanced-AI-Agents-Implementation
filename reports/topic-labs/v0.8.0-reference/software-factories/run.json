@@ -1,0 +1,20 @@
+{
+  "demo": "software-factory",
+  "environment": {
+    "execution_mode": "deterministic/offline",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python_implementation": "CPython",
+    "python_version": "3.13.5"
+  },
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "objective": "Turn an approved specification into a multi-file artifact, compile and test it in an isolated workspace, enforce acceptance gates and publish a checksummed build manifest.",
+  "provider": "deterministic/offline",
+  "run_id": "2160fde5-2edd-4e15-a199-457d87472d3d",
+  "runtime_ms": 10.686,
+  "scenario_path": "examples/topic-labs/12-software-factories/scenario.json",
+  "schema_version": "1.0",
+  "slug": "software-factories",
+  "status": "passed",
+  "title": "Software factories and dark factories",
+  "topic_id": "T12"
+}

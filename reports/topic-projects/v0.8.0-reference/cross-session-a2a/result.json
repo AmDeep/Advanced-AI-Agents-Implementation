@@ -1,0 +1,57 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "discover",
+    "execute_task",
+    "recover_and_deliver",
+    "verify"
+  ],
+  "duration_ms": 63.783,
+  "errors": {},
+  "event_count": 10,
+  "outputs": {
+    "discover": {
+      "agent_ids": [
+        "risk-reviewer"
+      ],
+      "database": "a2a.sqlite3"
+    },
+    "execute_task": {
+      "artifact_count": 1,
+      "context_id": "context-001",
+      "database": "a2a.sqlite3",
+      "revision": 3,
+      "state": "completed",
+      "task_id": "task-001"
+    },
+    "recover_and_deliver": {
+      "artifact_count": 1,
+      "message_acknowledged": true,
+      "message_inserted": true,
+      "message_status": {
+        "attempt_count": 1,
+        "created_at": 1798361218.9785738,
+        "last_error": null,
+        "message_id": "msg-001",
+        "processed_at": 1798361218.9816275,
+        "recipient": "risk-reviewer",
+        "sender": "planner",
+        "status": "processed"
+      },
+      "recovered_state": "completed"
+    },
+    "verify": {
+      "criteria": {
+        "artifact_durable": true,
+        "capability_discovery": true,
+        "message_ack": true,
+        "task_lifecycle": true
+      },
+      "passed": true,
+      "runtime_boundary": "Local study adapter; not official A2A wire-protocol conformance."
+    }
+  },
+  "status": "completed",
+  "workflow_id": "f62224b9a5284b78a0b607766faae331",
+  "workflow_name": "cross-session-a2a-task-coordination"
+}

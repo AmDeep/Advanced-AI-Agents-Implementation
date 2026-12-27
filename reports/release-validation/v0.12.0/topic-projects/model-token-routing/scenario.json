@@ -1,0 +1,8 @@
+{
+  "description": "Executable end-to-end reference workflow for model-token-routing.",
+  "evidence_mode": "deterministic/offline",
+  "external_side_effects": false,
+  "project_slug": "model-token-routing",
+  "workflow_name": "model-token-routing-budgeted-fallback",
+  "workflow_version": "1.0.0"
+}

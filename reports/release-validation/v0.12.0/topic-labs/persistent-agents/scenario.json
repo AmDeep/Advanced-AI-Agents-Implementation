@@ -1,0 +1,67 @@
+{
+  "acceptance_checks": [
+    {
+      "op": "true",
+      "path": "reopened_store"
+    },
+    {
+      "op": "gte",
+      "path": "records_recovered",
+      "value": 1
+    },
+    {
+      "op": "true",
+      "path": "remembered_rule_in_prompt"
+    }
+  ],
+  "controls": [
+    "Separate thread checkpoint state from cross-session semantic memory.",
+    "Scope every record by tenant, agent and session in production.",
+    "Use provenance, expiry, deletion and review controls for durable memory."
+  ],
+  "demo": "persistent-agents",
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Cross-tenant retrieval leaks private information.",
+    "Stale or malicious memory is treated as policy.",
+    "A store is mistaken for a workflow checkpoint or event log."
+  ],
+  "implementation_files": [
+    "src/agentlab/memory.py"
+  ],
+  "objective": "Persist episodic run information, reopen the store in a later process, retrieve only the correct thread/session scope, and treat recalled content as untrusted context.",
+  "provider": "deterministic/offline",
+  "references": [
+    "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "https://docs.letta.com/configuration/memory",
+    "https://arxiv.org/abs/2310.08560"
+  ],
+  "runtime_boundary": "Thread checkpoints and cross-session semantic memory are distinct concerns; historical memory is treated as untrusted context.",
+  "schema_version": "1.0",
+  "slug": "persistent-agents",
+  "test_files": [
+    "tests/test_memory_orchestration.py",
+    "tests/test_memory_reliability.py"
+  ],
+  "title": "Persistent agents and cross-session memory",
+  "topic_id": "T02",
+  "workflow": [
+    "Capture an episode with session and agent provenance.",
+    "Commit it to durable storage.",
+    "Close and reopen the storage layer to simulate process restart.",
+    "Retrieve only memory in the requested session scope.",
+    "Inject retrieved facts as untrusted context and keep policy in the system layer.",
+    "Record what was recalled so it can be audited."
+  ]
+}

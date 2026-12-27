@@ -1,0 +1,68 @@
+{
+  "controls": [
+    "Keep source-level provenance and review status.",
+    "Use expiry, conflict resolution and deletion workflows.",
+    "Do not autonomously promote shared memory without an explicit policy."
+  ],
+  "execution_note": "The registered deterministic demo executes as one reference workflow. The workflow_steps array is the documented process contract; it is not a claim that each prose step was independently scheduled as a separate runtime operation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ],
+  "failure_modes": [
+    "Repeated falsehoods can be distilled into a persistent misconception.",
+    "Cross-user memory can leak information.",
+    "A candidate is treated as approved merely because it recurs."
+  ],
+  "implementation_files": [
+    "src/agentlab/distillation.py",
+    "src/agentlab/memory.py"
+  ],
+  "objective": "Extract repeated episodes into provenance-linked memory candidates, require review before promotion, and keep semantic facts separate from raw logs.",
+  "runtime_boundary": "Memory candidates require provenance, conflict resolution, scope, deletion propagation and human review; repetition is not truth.",
+  "schema_version": "1.0",
+  "slug": "self-improving-memory",
+  "test_files": [
+    "tests/test_memory_reliability.py"
+  ],
+  "topic_id": "T16",
+  "workflow_steps": [
+    {
+      "description": "Capture raw episodes with timestamps, source IDs and scope.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 1
+    },
+    {
+      "description": "Normalize and cluster repeated patterns.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 2
+    },
+    {
+      "description": "Estimate recurrence/confidence and retain source references.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 3
+    },
+    {
+      "description": "Create a reviewable memory candidate.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 4
+    },
+    {
+      "description": "Approve, reject or edit the candidate before promotion.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 5
+    },
+    {
+      "description": "Retrieve approved memories by scope and monitor staleness/conflicts.",
+      "execution_binding": "mapped_reference_demo",
+      "step": 6
+    }
+  ]
+}

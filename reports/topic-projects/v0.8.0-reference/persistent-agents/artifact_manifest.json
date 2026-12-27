@@ -1,0 +1,77 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "b8d5adc4cda90987522bb59cc82ffcd8f75807e8b85fdf0e7191bfad6cd8028f",
+      "size_bytes": 802
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "8f66cbf23511407bc99e5a66e8e45a05b3e1b155421b2815ce8122c3d4f8d5de",
+      "size_bytes": 135
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "8bedcd4e53c7a4a57093771a023946768e0c190d6a65c2d2c405a8b9356dbd5d",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "68cf31e67775c2e4cb4fe2a1820e0116ed29ab46b99f5d415d2e772704c8e5ba",
+      "size_bytes": 4928
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "d6546e7c313e2da74c5c25f195255491328557be444d48c4316dcd03488eeecc",
+      "size_bytes": 124
+    },
+    {
+      "path": "result.json",
+      "sha256": "ae0640632e065d6c0bd69cbb7a133751f86bc8e462a1338e3a6cbea37f50e160",
+      "size_bytes": 1205
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "db7004a7194fb8b189056a3f118942ab9f440cc85ed9c247f2e891c735466c04",
+      "size_bytes": 990
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "961e7c8c0f5079d8cd818cc13ae534ef8c1263c6fe74c2841f10c540eb1a152d",
+      "size_bytes": 281
+    },
+    {
+      "path": "steps/distill.json",
+      "sha256": "2671e832bdaaf75907085769e0e5eadebb1c248288d648dd902402f7481c62be",
+      "size_bytes": 243
+    },
+    {
+      "path": "steps/recover.json",
+      "sha256": "344569e488db0862af9083ab739565bfeee3c1ad5ab6e3515a58111d96690334",
+      "size_bytes": 232
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "8f66cbf23511407bc99e5a66e8e45a05b3e1b155421b2815ce8122c3d4f8d5de",
+      "size_bytes": 135
+    },
+    {
+      "path": "steps/write_episodes.json",
+      "sha256": "303778f0649ba544464c5c285edda10f9fcfaa0711fcce29fc6fc37db92e5535",
+      "size_bytes": 65
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "b143b76c8c95f50b57f9a1b052b57f6cd2428c95cb229c99b68b1c2c3dd365a6",
+      "size_bytes": 870
+    },
+    {
+      "path": "workspace/agent_memory.sqlite3",
+      "sha256": "1c8b686dc0adbe14a813bdb8f189d862138a3057bbd998cb3d36665d30da2850",
+      "size_bytes": 28672
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "ab3e219f729245d3a86c454f3a9a7657",
+  "schema_version": "1.0"
+}

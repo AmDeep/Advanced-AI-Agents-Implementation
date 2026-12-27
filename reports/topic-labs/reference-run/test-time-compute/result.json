@@ -1,0 +1,68 @@
+{
+  "adaptive": {
+    "candidate_count": 2,
+    "selected": "1:candidate includes a unit test",
+    "spent": 2,
+    "stop_reason": "verifier_threshold_reached",
+    "stopped_early": true,
+    "unspent": 1
+  },
+  "best_of_n": {
+    "score": 0.95,
+    "selected": "1:candidate includes a unit test",
+    "spent": 3
+  },
+  "bounded_tree_search": {
+    "best": {
+      "depth": 2,
+      "generation_cost": 1,
+      "node_id": "node-3",
+      "parent_id": "node-1",
+      "state": "result: verified correct",
+      "verifier_score": 0.98
+    },
+    "budget": 6,
+    "depth_reached": 2,
+    "nodes": [
+      {
+        "depth": 1,
+        "generation_cost": 1,
+        "node_id": "node-1",
+        "parent_id": null,
+        "state": "plan: verify and test",
+        "verifier_score": 0.75
+      },
+      {
+        "depth": 1,
+        "generation_cost": 1,
+        "node_id": "node-2",
+        "parent_id": null,
+        "state": "plan: guess and skip",
+        "verifier_score": 0.2
+      },
+      {
+        "depth": 2,
+        "generation_cost": 1,
+        "node_id": "node-3",
+        "parent_id": "node-1",
+        "state": "result: verified correct",
+        "verifier_score": 0.98
+      }
+    ],
+    "nodes_generated": 3,
+    "spent": 3,
+    "stop_reason": "goal_score_reached"
+  },
+  "budget": 3,
+  "candidate_count": 3,
+  "compute_units": 3,
+  "evidence_note": "Deterministic synthetic search strategies with a toy verifier; not a model reasoning benchmark or a faithful reproduction of ToT/MCTS/LATS/s1.",
+  "selected": "1:candidate includes a unit test",
+  "selected_score": 0.95,
+  "self_consistency": {
+    "agreement_rate": 0.6666666666666666,
+    "selected": "answer=42",
+    "spent": 3,
+    "vote_count": 2
+  }
+}

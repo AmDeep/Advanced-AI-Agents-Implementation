@@ -1,0 +1,92 @@
+{
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "5d3d16f98ad6dda339c7b057472033bdf9d09648d14fbb9646ec804230326dc2",
+      "size_bytes": 769
+    },
+    {
+      "path": "acceptance.json",
+      "sha256": "b33059aa0a890e30786d587fd8e635ae190c362c44b94e40b8c891972e10dcd3",
+      "size_bytes": 144
+    },
+    {
+      "path": "engine.sqlite3",
+      "sha256": "72440f334ed799124df80f1a16af30a3ef6efccd1fbf1f0ecc6bc8e87d19f4bb",
+      "size_bytes": 20480
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "dda232cf80285027e365cc373bd0306c027e97cb8dba3973beb93ae0f6b311c4",
+      "size_bytes": 4926
+    },
+    {
+      "path": "inputs.json",
+      "sha256": "704fe9e427d7c86b36e23d031fcd2376c352514d6ca89b172ea606d683471dfa",
+      "size_bytes": 126
+    },
+    {
+      "path": "result.json",
+      "sha256": "bcf91be7fbe57a236e44ae3d9a96f248d3ff34a066b69dd8d6f16851090a4ff7",
+      "size_bytes": 2284
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "1efe88da863670f40d52276e8bb724d54df2490996873671e95cae5eafab1b98",
+      "size_bytes": 995
+    },
+    {
+      "path": "scenario.json",
+      "sha256": "18ce30e99789a2a3f992578591abb9b583b02cff09a8ef45fbb58418fe653aca",
+      "size_bytes": 293
+    },
+    {
+      "path": "steps/build_project.json",
+      "sha256": "be859a44ac4ffadeabc07d74b27f5908838fbe0104ad0137713777b31e865f05",
+      "size_bytes": 1302
+    },
+    {
+      "path": "steps/specify.json",
+      "sha256": "cdc65f1819a36d45bb6c1b49383d1510922e4f57269cb79c4cad86aac11fa595",
+      "size_bytes": 213
+    },
+    {
+      "path": "steps/verify.json",
+      "sha256": "b33059aa0a890e30786d587fd8e635ae190c362c44b94e40b8c891972e10dcd3",
+      "size_bytes": 144
+    },
+    {
+      "path": "workflow.json",
+      "sha256": "cfc11868098a9b26d1506323b2b0ce9b2602f87d57dea130b512ea998901bccd",
+      "size_bytes": 684
+    },
+    {
+      "path": "workspace/generated-project/README.md",
+      "sha256": "9526e2d5cfd7245039988cc694ad6f8323bd260fd453f291638b6ee91e940f3a",
+      "size_bytes": 101
+    },
+    {
+      "path": "workspace/generated-project/factory_manifest.json",
+      "sha256": "e602f03fc7425f2fe2dda5d02e75c8491c64f13bdc21fada27175b328ceb44a8",
+      "size_bytes": 1464
+    },
+    {
+      "path": "workspace/generated-project/src/metrics_service/__init__.py",
+      "sha256": "fa2ae3648c0496f11bbaf56b580ae6b2dc016f7c7f3488089830da206dca9ff1",
+      "size_bytes": 52
+    },
+    {
+      "path": "workspace/generated-project/src/metrics_service/core.py",
+      "sha256": "5a3c50f380e40449658f2a4afdc48fc8b590b49ff158bd83a82e4107e4df4036",
+      "size_bytes": 224
+    },
+    {
+      "path": "workspace/generated-project/tests/test_core.py",
+      "sha256": "d16d4d20118b1ad64e593d6f5f312bf2ed9045729b396c5399d781ed5956df8c",
+      "size_bytes": 367
+    }
+  ],
+  "hash_algorithm": "sha256",
+  "run_id": "ef9d6eb7ff2f47e9af3c8e55cb65befa",
+  "schema_version": "1.0"
+}

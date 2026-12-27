@@ -1,0 +1,41 @@
+{
+  "compensated_steps": [],
+  "completed_steps": [
+    "checkpoint",
+    "retry_and_dedupe",
+    "verify"
+  ],
+  "duration_ms": 32.034,
+  "errors": {},
+  "event_count": 8,
+  "outputs": {
+    "checkpoint": {
+      "checkpoint_path": "long_horizon.sqlite3",
+      "recovered": {
+        "artifact": "part-1.json",
+        "completed_units": 1
+      }
+    },
+    "retry_and_dedupe": {
+      "attempts": 2,
+      "first": {
+        "external_reference": "simulated-effect-001"
+      },
+      "replayed": {
+        "external_reference": "simulated-effect-001"
+      },
+      "same_result": true
+    },
+    "verify": {
+      "criteria": {
+        "checkpoint_recovered": true,
+        "idempotent_replay": true,
+        "transient_retry": true
+      },
+      "passed": true
+    }
+  },
+  "status": "completed",
+  "workflow_id": "84e901c8e0a649f8bf0025a862b8f102",
+  "workflow_name": "long-horizon-checkpoint-retry-replay"
+}

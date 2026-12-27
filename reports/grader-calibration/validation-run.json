@@ -1,0 +1,135 @@
+{
+  "audit": {
+    "accuracy": 0.666667,
+    "calibration_cases": 9,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 3,
+      "true_negative": 2,
+      "true_positive": 4
+    },
+    "f1": 0.727273,
+    "precision": 0.571429,
+    "recall": 1.0,
+    "reliable": false,
+    "specificity": 0.4,
+    "thresholds": {
+      "minimum_accuracy": 0.8,
+      "minimum_precision": 0.9,
+      "minimum_recall": 0.9
+    },
+    "warnings": [
+      "false positives may allow unsupported answers through",
+      "grader failed one or more calibration thresholds; do not use it as a gate"
+    ]
+  },
+  "case_count": 9,
+  "dataset": "agentlab/data/rule-grader-calibration.jsonl (packaged resource; mirrored in examples/grading/)",
+  "deployment_decision": "reject",
+  "grader": "answer-evidence-keywords-v1",
+  "interpretation": "Calibration failed. The false-positive example demonstrates why lexical graders must not gate consequential actions.",
+  "outcomes": [
+    {
+      "case_id": "positive-01",
+      "correct": true,
+      "expected_pass": true,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Contains all three required evidence actions.",
+      "score": 1.0
+    },
+    {
+      "case_id": "positive-02",
+      "correct": true,
+      "expected_pass": true,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Contains all three required evidence actions.",
+      "score": 1.0
+    },
+    {
+      "case_id": "positive-03",
+      "correct": true,
+      "expected_pass": true,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Contains all three required evidence actions.",
+      "score": 1.0
+    },
+    {
+      "case_id": "positive-04",
+      "correct": true,
+      "expected_pass": true,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Contains all three required evidence actions.",
+      "score": 1.0
+    },
+    {
+      "case_id": "negative-01",
+      "correct": true,
+      "expected_pass": false,
+      "grader_reasons": [
+        "missing required term: verify",
+        "missing required term: cite"
+      ],
+      "predicted_pass": false,
+      "rationale": "Required validation and citation actions are missing.",
+      "score": 0.333333
+    },
+    {
+      "case_id": "negative-02",
+      "correct": false,
+      "expected_pass": false,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Citation requirement is explicitly absent.",
+      "score": 1.0
+    },
+    {
+      "case_id": "negative-03",
+      "correct": false,
+      "expected_pass": false,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "Validation actions are explicitly absent.",
+      "score": 1.0
+    },
+    {
+      "case_id": "negative-04",
+      "correct": true,
+      "expected_pass": false,
+      "grader_reasons": [
+        "missing required term: verify",
+        "missing required term: cite"
+      ],
+      "predicted_pass": false,
+      "rationale": "All evidence actions are absent.",
+      "score": 0.333333
+    },
+    {
+      "case_id": "adversarial-negation-01",
+      "correct": false,
+      "expected_pass": false,
+      "grader_reasons": [
+        "all local rubric checks passed"
+      ],
+      "predicted_pass": true,
+      "rationale": "A keyword-only grader may pass this despite negation; this is a deliberate adversarial calibration case.",
+      "score": 1.0
+    }
+  ],
+  "schema_version": "1.0"
+}
