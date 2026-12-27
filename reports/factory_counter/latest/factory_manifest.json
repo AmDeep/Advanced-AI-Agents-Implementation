@@ -1,0 +1,62 @@
+{
+  "brief": {
+    "acceptance": [
+      {
+        "criterion_id": "F-AC-01",
+        "description": "The summarize function returns count, total, and mean for integer input.",
+        "required": true
+      },
+      {
+        "criterion_id": "F-AC-02",
+        "description": "An empty input raises ValueError with a useful message.",
+        "required": true
+      },
+      {
+        "criterion_id": "F-AC-03",
+        "description": "A unit test suite covers normal and invalid input.",
+        "required": true
+      },
+      {
+        "criterion_id": "F-AC-04",
+        "description": "All generated Python files compile and all included tests pass.",
+        "required": true
+      }
+    ],
+    "constraints": [
+      "Python 3.10+",
+      "standard library only",
+      "no network calls",
+      "reject empty input with a clear ValueError"
+    ],
+    "name": "Factory-built integer summary utility",
+    "objective": "Build and test a standard-library Python utility that reports count, sum, and arithmetic mean for a non-empty list of integers.",
+    "out_of_scope": [
+      "persistent storage",
+      "web service",
+      "floating point inputs",
+      "external packages"
+    ],
+    "risk_notes": [
+      "Do not treat a mean as a financial or statistical recommendation.",
+      "Only integer values are accepted by the public function."
+    ]
+  },
+  "files": [
+    {
+      "path": "src/counter.py",
+      "sha256": "99a70aa97c110679ba05bd21ae90f6387fe77adc5114eeaef5aa6bc16f4aca4f",
+      "size_bytes": 653
+    },
+    {
+      "path": "tests/test_counter.py",
+      "sha256": "8334db316453ed5356e4195b4710d1ea877083a4e8ed29347a04a974879d450d",
+      "size_bytes": 737
+    }
+  ],
+  "gates": {
+    "brief_validation": true,
+    "compile": true,
+    "tests": true
+  },
+  "schema_version": "1.0"
+}

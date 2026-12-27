@@ -1,0 +1,25 @@
+{
+  "actions": [
+    {
+      "accessible_name": "Report name",
+      "action_id": "action-001",
+      "action_type": "fill",
+      "role": "textbox",
+      "value": "[REDACTED]",
+      "value_length": 27,
+      "value_sha256": "78cdd7eb6003a3168623bbb7b61103636ed63b38c1700ef3722b6f4083c4f866"
+    },
+    {
+      "accessible_name": "Open report",
+      "action_id": "action-002",
+      "action_type": "click",
+      "role": "button",
+      "value": null
+    }
+  ],
+  "fixture": "report_dashboard.html",
+  "goal": "Select the quarterly operations report and verify its completion status.",
+  "max_actions": 3,
+  "max_steps": 8,
+  "task_id": "local-report-preview-001"
+}

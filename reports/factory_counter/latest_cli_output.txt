@@ -1,0 +1,40 @@
+{
+  "accepted": true,
+  "files": [
+    "src/counter.py",
+    "tests/test_counter.py"
+  ],
+  "compile_ok": true,
+  "tests_ok": true,
+  "test_output": "test_empty_values (test_counter.SummarizeTests.test_empty_values) ... ok\ntest_negative_and_zero_values (test_counter.SummarizeTests.test_negative_and_zero_values) ... ok\ntest_normal_values (test_counter.SummarizeTests.test_normal_values) ... ok\ntest_rejects_non_integer_and_boolean (test_counter.SummarizeTests.test_rejects_non_integer_and_boolean) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n",
+  "gates": [
+    {
+      "gate": "brief-validation",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "gate": "safe-paths-and-write",
+      "passed": true,
+      "files": 2
+    },
+    {
+      "gate": "python-syntax",
+      "passed": true,
+      "files_checked": 2,
+      "errors": []
+    },
+    {
+      "gate": "unit-tests",
+      "passed": true,
+      "tests_found": 1,
+      "detail": "test_empty_values (test_counter.SummarizeTests.test_empty_values) ... ok\ntest_negative_and_zero_values (test_counter.SummarizeTests.test_negative_and_zero_values) ... ok\ntest_normal_values (test_counter.SummarizeTests.test_normal_values) ... ok\ntest_rejects_non_integer_and_boolean (test_counter.SummarizeTests.test_rejects_non_integer_and_boolean) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.003s\n\nOK\n"
+    },
+    {
+      "gate": "manifest",
+      "passed": true,
+      "path": "./reports/factory_counter/latest/factory_manifest.json"
+    }
+  ],
+  "manifest": "./reports/factory_counter/latest/factory_manifest.json"
+}

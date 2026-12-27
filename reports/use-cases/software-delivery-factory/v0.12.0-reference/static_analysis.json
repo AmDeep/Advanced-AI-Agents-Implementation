@@ -1,0 +1,38 @@
+{
+  "finding_count": 0,
+  "findings": [],
+  "passed": true,
+  "policy": {
+    "allowed_source_imports": [
+      "argparse",
+      "collections.abc",
+      "dataclasses",
+      "json",
+      "pathlib",
+      "sys",
+      "typing"
+    ],
+    "allowed_test_imports": [
+      "json",
+      "pathlib",
+      "sys",
+      "unittest"
+    ],
+    "blocked_attributes": [
+      "os.popen",
+      "os.system",
+      "socket.socket",
+      "subprocess.Popen",
+      "subprocess.run",
+      "urllib.request"
+    ],
+    "blocked_names": [
+      "__import__",
+      "breakpoint",
+      "compile",
+      "eval",
+      "exec"
+    ]
+  },
+  "python_files_scanned": 9
+}

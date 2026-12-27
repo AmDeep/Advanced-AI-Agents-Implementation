@@ -1,0 +1,1 @@
+{"case_id": "smoke-case", "events": [{"event_id": "event-1", "severity": "high", "source": "generated-smoke"}, {"event_id": "event-2", "severity": "low", "source": "generated-smoke"}]}

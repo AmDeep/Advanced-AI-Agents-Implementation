@@ -1,0 +1,190 @@
+{
+  "artifact_count": 25,
+  "display_name": "RiskGuard Assessment Service",
+  "duration_ms": 3492.546,
+  "evidence_boundary": "Deterministic template-generated source; AST policy and bounded local tests are not a hostile-code sandbox.",
+  "failed_gates": 0,
+  "gate_count": 8,
+  "gates": [
+    {
+      "details": {
+        "requirement_count": 6
+      },
+      "duration_ms": 0.0,
+      "name": "brief-validation",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "generator_version": "1.0.0",
+        "planned_files": [
+          "src/riskguard/__init__.py",
+          "src/riskguard/models.py",
+          "src/riskguard/policy.py",
+          "src/riskguard/scoring.py",
+          "src/riskguard/service.py",
+          "src/riskguard/cli.py",
+          "src/riskguard/__main__.py",
+          "tests/test_scoring.py",
+          "tests/test_service.py",
+          "README.md",
+          "pyproject.toml"
+        ]
+      },
+      "duration_ms": 0.0,
+      "name": "build-plan",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "generated_file_count": 11
+      },
+      "duration_ms": 0.0,
+      "name": "generation",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "mapped_count": 6,
+        "passed": true,
+        "requirement_count": 6,
+        "requirements": [
+          {
+            "acceptance_test": "test_severity_weights_are_added",
+            "mapped": true,
+            "requirement_id": "REQ-001"
+          },
+          {
+            "acceptance_test": "test_score_is_capped_at_one_hundred",
+            "mapped": true,
+            "requirement_id": "REQ-002"
+          },
+          {
+            "acceptance_test": "test_unknown_severity_is_rejected",
+            "mapped": true,
+            "requirement_id": "REQ-003"
+          },
+          {
+            "acceptance_test": "test_empty_event_stream_is_zero",
+            "mapped": true,
+            "requirement_id": "REQ-004"
+          },
+          {
+            "acceptance_test": "test_duplicate_event_ids_are_rejected",
+            "mapped": true,
+            "requirement_id": "REQ-005"
+          },
+          {
+            "acceptance_test": "test_risk_threshold_boundaries",
+            "mapped": true,
+            "requirement_id": "REQ-006"
+          }
+        ]
+      },
+      "duration_ms": 0.0,
+      "name": "requirement-traceability",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "finding_count": 0,
+        "python_files_scanned": 9
+      },
+      "duration_ms": 0.0,
+      "name": "static-policy",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "duration_ms": 1129.622,
+        "output_truncated": false,
+        "passed": true,
+        "returncode": 0
+      },
+      "duration_ms": 1129.622,
+      "name": "compile",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "duration_ms": 1210.335,
+        "output_truncated": false,
+        "passed": true,
+        "returncode": 0,
+        "summary": "OK",
+        "tests_run": 14
+      },
+      "duration_ms": 1210.335,
+      "name": "unit-tests",
+      "passed": true,
+      "status": "passed"
+    },
+    {
+      "details": {
+        "duration_ms": 1136.015,
+        "observed_score": 35,
+        "passed": true,
+        "returncode": 0
+      },
+      "duration_ms": 1136.015,
+      "name": "cli-smoke",
+      "passed": true,
+      "status": "passed"
+    }
+  ],
+  "passed_gates": 8,
+  "project_id": "riskguard",
+  "requirement_traceability": {
+    "mapped_count": 6,
+    "passed": true,
+    "requirement_count": 6,
+    "requirements": [
+      {
+        "acceptance_test": "test_severity_weights_are_added",
+        "mapped": true,
+        "requirement_id": "REQ-001"
+      },
+      {
+        "acceptance_test": "test_score_is_capped_at_one_hundred",
+        "mapped": true,
+        "requirement_id": "REQ-002"
+      },
+      {
+        "acceptance_test": "test_unknown_severity_is_rejected",
+        "mapped": true,
+        "requirement_id": "REQ-003"
+      },
+      {
+        "acceptance_test": "test_empty_event_stream_is_zero",
+        "mapped": true,
+        "requirement_id": "REQ-004"
+      },
+      {
+        "acceptance_test": "test_duplicate_event_ids_are_rejected",
+        "mapped": true,
+        "requirement_id": "REQ-005"
+      },
+      {
+        "acceptance_test": "test_risk_threshold_boundaries",
+        "mapped": true,
+        "requirement_id": "REQ-006"
+      }
+    ]
+  },
+  "schema_version": "1.0",
+  "status": "passed",
+  "tests": {
+    "duration_ms": 1210.335,
+    "output_truncated": false,
+    "passed": true,
+    "returncode": 0,
+    "summary": "OK",
+    "tests_run": 14
+  }
+}

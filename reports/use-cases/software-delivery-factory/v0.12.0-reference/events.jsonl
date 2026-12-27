@@ -1,0 +1,5 @@
+{"event_type": "brief-loaded", "occurred_at": "2026-12-27T09:47:58.818465+00:00", "payload": {"project_id": "riskguard"}, "sequence": 1}
+{"event_type": "sources-generated", "occurred_at": "2026-12-27T09:47:58.822999+00:00", "payload": {"file_count": 11, "source_bytes": 14174}, "sequence": 2}
+{"event_type": "static-analysis", "occurred_at": "2026-12-27T09:47:58.830813+00:00", "payload": {"finding_count": 0, "passed": true}, "sequence": 3}
+{"event_type": "unit-tests", "occurred_at": "2026-12-27T09:48:01.172201+00:00", "payload": {"passed": true, "tests_run": 14}, "sequence": 4}
+{"event_type": "cli-smoke", "occurred_at": "2026-12-27T09:48:02.309013+00:00", "payload": {"passed": true}, "sequence": 5}

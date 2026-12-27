@@ -1,0 +1,39 @@
+{
+  "classification": {
+    "category": "how_to",
+    "classification_version": "rules-v1",
+    "matched_rule": "how_to",
+    "policy_version": "1.0",
+    "requires_human_review": false,
+    "severity": "low"
+  },
+  "decision": "ready_to_send",
+  "draft": "Thank you for contacting support about: Where can I download my monthly invoice?. Based on our help documentation, the recommended steps are described in the referenced article(s). Please follow the documented steps and reply if the issue remains unresolved. Evidence: [KB:billing-invoices]",
+  "input_pii_redacted_in_internal_context": false,
+  "message_sent": false,
+  "quality_gate": {
+    "citation_ids": [
+      "billing-invoices"
+    ],
+    "invalid_citations": [],
+    "missing_citations": [],
+    "passed": true,
+    "policy_version": "1.0",
+    "retrieved_article_ids": [
+      "billing-invoices"
+    ],
+    "review_required": false,
+    "unsupported_action_claims": []
+  },
+  "raw_customer_body_written_to_draft": false,
+  "retrieval": [
+    {
+      "article_id": "billing-invoices",
+      "excerpt": "# Billing history and invoice downloads\n\nCustomers can view billing history and download monthly invoices from Settings, then Billing, then Invoice History. Select the required billing period and choose Download PDF. If an invoice is missing or a duplicate charge is suspected, route the case to Billing Operations for a ledger review. Do not promise or issue a refund until the transaction is reviewed by an authorized ",
+      "path": "examples/projects/support-desk/kb/billing-invoices.md",
+      "score": 8.4525,
+      "title": "Billing history and invoice downloads"
+    }
+  ],
+  "ticket_id": "SUP-1001"
+}

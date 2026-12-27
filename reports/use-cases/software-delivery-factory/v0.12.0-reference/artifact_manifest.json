@@ -1,0 +1,131 @@
+{
+  "algorithm": "sha256",
+  "artifact_count": 25,
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "47157505e2895c567450cfa060dbaa19b2bcb9daafe8529e48b19d3f645e0010",
+      "size_bytes": 1471
+    },
+    {
+      "path": "brief.json",
+      "sha256": "dbd11656cc48dea267f1835f799f370cea090e1c4b638ca2bda3ac76523adcd4",
+      "size_bytes": 1591
+    },
+    {
+      "path": "build_plan.json",
+      "sha256": "816110b29ff3744affab0417ad90d72c854b58e9403604c9f6095251852e4b51",
+      "size_bytes": 730
+    },
+    {
+      "path": "cli_sample_case.json",
+      "sha256": "d831c56a3ecd227de446697b0a64d8f4cf22313306f1691d09b77138c0afea4f",
+      "size_bytes": 184
+    },
+    {
+      "path": "cli_smoke.json",
+      "sha256": "79a389c13a8256f861a5519296feb688d5d6c35ef079297164d4b6d809c77333",
+      "size_bytes": 91
+    },
+    {
+      "path": "cli_smoke_output.txt",
+      "sha256": "18662f105166ae9b5fbaa8863f3dc88f04b3ef94104933b563ea709582c53e91",
+      "size_bytes": 201
+    },
+    {
+      "path": "compile_output.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "compile_report.json",
+      "sha256": "d57490a8f598cffdd5498f6e09b9a34139e129924e5c704b43fd0e1f0a6086ef",
+      "size_bytes": 96
+    },
+    {
+      "path": "events.jsonl",
+      "sha256": "8a4a5a7f8838c6288e7e27cd7df3412107327be62e3efdade24482e53e844a3f",
+      "size_bytes": 706
+    },
+    {
+      "path": "generated/README.md",
+      "sha256": "f1d412c6f984bc881a7180e505b923825df77bf559e13aa8736619d8d22fd2ee",
+      "size_bytes": 1574
+    },
+    {
+      "path": "generated/pyproject.toml",
+      "sha256": "08caaed7e407f2036c403aed9407442f96f21ce1975cf00c8e7adb34efa95b2d",
+      "size_bytes": 410
+    },
+    {
+      "path": "generated/src/riskguard/__init__.py",
+      "sha256": "7340d424dfbed23320931a1f7ca45540f7d0732fcaca5bb470c0b8af1c494859",
+      "size_bytes": 323
+    },
+    {
+      "path": "generated/src/riskguard/__main__.py",
+      "sha256": "3dd52d3711da8136eb55e7f9999ba1ad0d756ab59866de357af6d488b41cba4e",
+      "size_bytes": 124
+    },
+    {
+      "path": "generated/src/riskguard/cli.py",
+      "sha256": "bf21bd784282c2c8d6f54a5df973357dbfb0a9a675b713ac5f191fadd0ad5b61",
+      "size_bytes": 766
+    },
+    {
+      "path": "generated/src/riskguard/models.py",
+      "sha256": "6c87b2f377688c1c8e26b4b236133efe388b7ed4eb3ff7a23573d08c868921ee",
+      "size_bytes": 1593
+    },
+    {
+      "path": "generated/src/riskguard/policy.py",
+      "sha256": "093e3df6e3e37aaf727b46d3b616960a24f56e78a3b493995c34e5d8d9b06881",
+      "size_bytes": 2810
+    },
+    {
+      "path": "generated/src/riskguard/scoring.py",
+      "sha256": "6ada7661f6abcc16af789b4aa782fb786870fd286e58d15d8cdad82d2e6a28e3",
+      "size_bytes": 1726
+    },
+    {
+      "path": "generated/src/riskguard/service.py",
+      "sha256": "5e678072e5e16b1e9759b9ea2e27c9b7bf3b5601bd41911df673d0e09339e3fd",
+      "size_bytes": 1158
+    },
+    {
+      "path": "generated/tests/test_scoring.py",
+      "sha256": "ede0c692061b0418e2ea0aed121c664419e05c4a79f7c715f8147fb25433224a",
+      "size_bytes": 2572
+    },
+    {
+      "path": "generated/tests/test_service.py",
+      "sha256": "3edb0ea26e7d6d7027a027406934b60da23fca950cdf75ad23438b9be08cef80",
+      "size_bytes": 1118
+    },
+    {
+      "path": "generated_sources.json",
+      "sha256": "bf7b86b0611c6bcffa9a5dd0e197d6f2b8721832641f6fe8106ce2f21866c527",
+      "size_bytes": 1805
+    },
+    {
+      "path": "release_report.json",
+      "sha256": "d00edff2585c47ec3d247289d651509e9ecb531101fa4ce53733a8180e814bbc",
+      "size_bytes": 4765
+    },
+    {
+      "path": "static_analysis.json",
+      "sha256": "d307927e03a279a4bba7f02bc7b06ef088400767c23d45bea555a12062090b36",
+      "size_bytes": 650
+    },
+    {
+      "path": "test_output.txt",
+      "sha256": "83c8912c318e3edf6518c7d8c9b9882aad797b0e3441aaac38cbff7ab5451ccf",
+      "size_bytes": 1663
+    },
+    {
+      "path": "test_report.json",
+      "sha256": "1631bd405737663b6c84a4d74ec4acc989511f073304a19aef5bd9ce50f0881b",
+      "size_bytes": 134
+    }
+  ]
+}

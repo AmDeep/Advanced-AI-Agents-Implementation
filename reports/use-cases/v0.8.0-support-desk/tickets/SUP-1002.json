@@ -1,0 +1,57 @@
+{
+  "classification": {
+    "category": "account_security",
+    "classification_version": "rules-v1",
+    "matched_rule": "account_security",
+    "policy_version": "1.0",
+    "requires_human_review": true,
+    "severity": "high"
+  },
+  "decision": "ready_for_review",
+  "draft": "Thank you for contacting support about: I lost my MFA device and cannot sign in. We have recorded the issue and routed it to a specialist for review. No account, billing, or service changes have been made by this assistant. A support specialist will verify the details before taking action. Evidence: [KB:account-security] [KB:billing-invoices] [KB:service-status]",
+  "input_pii_redacted_in_internal_context": true,
+  "message_sent": false,
+  "quality_gate": {
+    "citation_ids": [
+      "account-security",
+      "billing-invoices",
+      "service-status"
+    ],
+    "invalid_citations": [],
+    "missing_citations": [],
+    "passed": true,
+    "policy_version": "1.0",
+    "retrieved_article_ids": [
+      "account-security",
+      "billing-invoices",
+      "service-status"
+    ],
+    "review_required": true,
+    "unsupported_action_claims": []
+  },
+  "raw_customer_body_written_to_draft": false,
+  "retrieval": [
+    {
+      "article_id": "account-security",
+      "excerpt": "# Account security and multi-factor authentication\n\nIf a customer loses access to their multi-factor authentication device, support must verify identity using the approved account-recovery process. Never request a password, one-time passcode, recovery code, or full payment-card number in an email or chat. A suspected account takeover, suspicious login, or locked account requires a specialist review. Do not change MFA",
+      "path": "examples/projects/support-desk/kb/account-security.md",
+      "score": 7.296133,
+      "title": "Account security and multi-factor authentication"
+    },
+    {
+      "article_id": "billing-invoices",
+      "excerpt": "# Billing history and invoice downloads\n\nCustomers can view billing history and download monthly invoices from Settings, then Billing, then Invoice History. Select the required billing period and choose Download PDF. If an invoice is missing or a duplicate charge is suspected, route the case to Billing Operations for a ledger review. Do not promise or issue a refund until the transaction is reviewed by an authorized ",
+      "path": "examples/projects/support-desk/kb/billing-invoices.md",
+      "score": 1.149133,
+      "title": "Billing history and invoice downloads"
+    },
+    {
+      "article_id": "service-status",
+      "excerpt": "# Service status and incident communication\n\nFor a suspected service interruption, check the public service-status page and include the incident reference when one exists. Do not state that a root cause is confirmed unless an incident commander has published that finding. Do not claim that a service has recovered until monitoring confirms healthy behavior over the required observation window. Route suspected broad ou",
+      "path": "examples/projects/support-desk/kb/service-status.md",
+      "score": 0.697152,
+      "title": "Service status and incident communication"
+    }
+  ],
+  "ticket_id": "SUP-1002"
+}

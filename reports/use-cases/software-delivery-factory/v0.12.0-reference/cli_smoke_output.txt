@@ -1,0 +1,13 @@
+{
+  "band": "medium",
+  "case_id": "smoke-case",
+  "event_count": 2,
+  "score": 35,
+  "severity_counts": {
+    "critical": 0,
+    "high": 1,
+    "low": 1,
+    "medium": 0
+  },
+  "uncapped_score": 35
+}

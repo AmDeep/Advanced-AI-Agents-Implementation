@@ -1,0 +1,24 @@
+[
+  {
+    "dom_sha256": "6015e5cf405bc15e66762f83a2e23c884b4f0d4ca3f2f3f57ef6fd4441f9e01e",
+    "interactive_elements": [
+      {
+        "name": "Report name",
+        "role": "",
+        "tag": "input",
+        "type": "text"
+      },
+      {
+        "name": "Open report",
+        "role": "",
+        "tag": "button",
+        "type": "button"
+      }
+    ],
+    "redactions_count": 0,
+    "sequence": 1,
+    "title": "Local Operations Dashboard",
+    "url": "about:blank",
+    "visible_text": "Operations dashboard\n\nPreview a synthetic local report. No external service is contacted.\n\nReport name\nOpen report\nStatus: awaiting report selection"
+  }
+]

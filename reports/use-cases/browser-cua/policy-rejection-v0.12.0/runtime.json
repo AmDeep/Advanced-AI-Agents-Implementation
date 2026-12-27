@@ -1,0 +1,11 @@
+{
+  "browser": "chromium",
+  "context_is_ephemeral": true,
+  "external_network_enabled": false,
+  "network_denials": [],
+  "privacy_redactions": 0,
+  "storage_state_counts": {
+    "cookies": 0,
+    "origins": 0
+  }
+}

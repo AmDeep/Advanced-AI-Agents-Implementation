@@ -1,0 +1,26 @@
+{
+  "action_count": 2,
+  "artifact_count": 9,
+  "duration_ms": 2509.704,
+  "error": null,
+  "final_observation_sha256": "47c064301ed12311b3f715d1145d1bba6f19d4427243808a918581bb28b6943c",
+  "goal": "Select the quarterly operations report and verify its completion status.",
+  "initial_observation_sha256": "6015e5cf405bc15e66762f83a2e23c884b4f0d4ca3f2f3f57ef6fd4441f9e01e",
+  "observation_count": 3,
+  "postcondition_passed": true,
+  "runtime": {
+    "browser": "chromium",
+    "context_is_ephemeral": true,
+    "external_network_enabled": false,
+    "network_denials": [],
+    "privacy_redactions": 0,
+    "storage_state_counts": {
+      "cookies": 0,
+      "origins": 0
+    }
+  },
+  "safety_boundary": "Local HTML fixture, ephemeral browser context, network requests denied, semantic action allowlist; not a hardened OS sandbox.",
+  "schema_version": "1.0",
+  "status": "completed",
+  "task_id": "local-report-preview-001"
+}

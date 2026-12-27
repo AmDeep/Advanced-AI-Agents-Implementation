@@ -1,0 +1,22 @@
+[
+  {
+    "accessible_name": "Report name",
+    "action_id": "action-001",
+    "action_type": "fill",
+    "locator_count": 1,
+    "role": "textbox",
+    "status": "executed",
+    "value": "[REDACTED]",
+    "value_length": 27,
+    "value_sha256": "78cdd7eb6003a3168623bbb7b61103636ed63b38c1700ef3722b6f4083c4f866"
+  },
+  {
+    "accessible_name": "Open report",
+    "action_id": "action-002",
+    "action_type": "click",
+    "locator_count": 1,
+    "role": "button",
+    "status": "executed",
+    "value": null
+  }
+]

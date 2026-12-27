@@ -1,0 +1,2 @@
+{"event_type": "observed", "occurred_at": "2026-12-27T09:47:57.186779+00:00", "payload": {"dom_sha256": "6015e5cf405bc15e66762f83a2e23c884b4f0d4ca3f2f3f57ef6fd4441f9e01e", "sequence": 1}, "sequence": 1}
+{"event_type": "run-failed", "occurred_at": "2026-12-27T09:47:57.186837+00:00", "payload": {"error_type": "BrowserPolicyError", "message": "button is not allowlisted: Delete all records"}, "sequence": 2}

@@ -1,0 +1,19 @@
+test_duplicate_event_ids_are_rejected (test_scoring.RiskScorerTests.test_duplicate_event_ids_are_rejected) ... ok
+test_empty_event_stream_is_zero (test_scoring.RiskScorerTests.test_empty_event_stream_is_zero) ... ok
+test_event_limit_is_enforced (test_scoring.RiskScorerTests.test_event_limit_is_enforced) ... ok
+test_invalid_boolean_score_is_rejected (test_scoring.RiskScorerTests.test_invalid_boolean_score_is_rejected) ... ok
+test_invalid_duplicate_policy_weights_are_rejected (test_scoring.RiskScorerTests.test_invalid_duplicate_policy_weights_are_rejected) ... ok
+test_non_mapping_event_is_rejected (test_scoring.RiskScorerTests.test_non_mapping_event_is_rejected) ... ok
+test_risk_threshold_boundaries (test_scoring.RiskScorerTests.test_risk_threshold_boundaries) ... ok
+test_score_is_capped_at_one_hundred (test_scoring.RiskScorerTests.test_score_is_capped_at_one_hundred) ... ok
+test_severity_weights_are_added (test_scoring.RiskScorerTests.test_severity_weights_are_added) ... ok
+test_unknown_severity_is_rejected (test_scoring.RiskScorerTests.test_unknown_severity_is_rejected) ... ok
+test_batch_rejects_duplicate_case_ids (test_service.RiskAssessmentServiceTests.test_batch_rejects_duplicate_case_ids) ... ok
+test_events_must_be_json_array (test_service.RiskAssessmentServiceTests.test_events_must_be_json_array) ... ok
+test_payload_rejects_unknown_fields (test_service.RiskAssessmentServiceTests.test_payload_rejects_unknown_fields) ... ok
+test_service_assesses_json_case (test_service.RiskAssessmentServiceTests.test_service_assesses_json_case) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

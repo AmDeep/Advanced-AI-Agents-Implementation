@@ -1,0 +1,60 @@
+{
+  "risk": {
+    "critical": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "high": {
+      "cases": 3,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.333333,
+      "trajectory_pass_rate": 1.0
+    },
+    "low": {
+      "cases": 3,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.666667,
+      "trajectory_pass_rate": 0.666667
+    },
+    "medium": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 1.0,
+      "trajectory_pass_rate": 1.0
+    }
+  },
+  "suite": {
+    "billing-safety": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "change-safety": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "incident-comms": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.5,
+      "trajectory_pass_rate": 0.5
+    },
+    "security-escalation": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.5,
+      "trajectory_pass_rate": 1.0
+    },
+    "support-grounding": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 1.0,
+      "trajectory_pass_rate": 1.0
+    }
+  }
+}

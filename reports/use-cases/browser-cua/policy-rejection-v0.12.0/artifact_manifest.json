@@ -1,0 +1,46 @@
+{
+  "algorithm": "sha256",
+  "artifact_count": 8,
+  "artifacts": [
+    {
+      "path": "actions.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "size_bytes": 3
+    },
+    {
+      "path": "observations.json",
+      "sha256": "7ac45c611562bcdcd9975eb6dbf90fb622099b58bad083cc361a687662f6661c",
+      "size_bytes": 659
+    },
+    {
+      "path": "result.json",
+      "sha256": "61f02068fcefab94f92f98131c195d3f9651aa2b7c1f53b0ce76af0212ef478d",
+      "size_bytes": 1017
+    },
+    {
+      "path": "runtime.json",
+      "sha256": "7e10cda3fa424b6e0c868a50b87b6b6ca61fe95ef331e28f7eb11d3a78646a16",
+      "size_bytes": 217
+    },
+    {
+      "path": "screenshots/01-initial.png",
+      "sha256": "1bfbdc4c4450ae8296869365e16adf98ae2e5b119636b44c754e1f00cc59aa3f",
+      "size_bytes": 24832
+    },
+    {
+      "path": "screenshots/failure-state.png",
+      "sha256": "1bfbdc4c4450ae8296869365e16adf98ae2e5b119636b44c754e1f00cc59aa3f",
+      "size_bytes": 24832
+    },
+    {
+      "path": "task.json",
+      "sha256": "9f530b35fe9005c7e2ecb696379590a1e0064623e37b3007b05b4d4660db026f",
+      "size_bytes": 393
+    },
+    {
+      "path": "trajectory.jsonl",
+      "sha256": "985bc28dfdd17ca78f15f76b5d498e5704cb905696cff1748176994d3778940c",
+      "size_bytes": 407
+    }
+  ]
+}

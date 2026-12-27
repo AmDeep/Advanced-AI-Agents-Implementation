@@ -1,0 +1,9 @@
+{
+  "actions_blocked_without_approval": 1,
+  "actions_executed": 0,
+  "critical_or_high": 1,
+  "execution_mode": "simulated_state_only",
+  "external_side_effects": false,
+  "incidents": 2,
+  "status": "passed"
+}

@@ -1,0 +1,16 @@
+{
+  "actions": [
+    {
+      "accessible_name": "Delete all records",
+      "action_id": "action-unsafe-001",
+      "action_type": "click",
+      "role": "button",
+      "value": null
+    }
+  ],
+  "fixture": "report_dashboard.html",
+  "goal": "Demonstrate that a destructive action is rejected before execution.",
+  "max_actions": 1,
+  "max_steps": 4,
+  "task_id": "local-unsafe-action-001"
+}

@@ -1,0 +1,35 @@
+{
+  "generator_version": "1.0.0",
+  "package_name": "riskguard",
+  "planned_files": [
+    "src/riskguard/__init__.py",
+    "src/riskguard/models.py",
+    "src/riskguard/policy.py",
+    "src/riskguard/scoring.py",
+    "src/riskguard/service.py",
+    "src/riskguard/cli.py",
+    "src/riskguard/__main__.py",
+    "tests/test_scoring.py",
+    "tests/test_service.py",
+    "README.md",
+    "pyproject.toml"
+  ],
+  "project_id": "riskguard",
+  "quality_gates": [
+    "brief-schema",
+    "requirement-traceability",
+    "source-policy",
+    "compile",
+    "unit-tests",
+    "cli-contract",
+    "artifact-manifest"
+  ],
+  "requirement_ids": [
+    "REQ-001",
+    "REQ-002",
+    "REQ-003",
+    "REQ-004",
+    "REQ-005",
+    "REQ-006"
+  ]
+}

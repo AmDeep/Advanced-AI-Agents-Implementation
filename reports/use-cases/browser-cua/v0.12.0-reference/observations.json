@@ -1,0 +1,68 @@
+[
+  {
+    "dom_sha256": "6015e5cf405bc15e66762f83a2e23c884b4f0d4ca3f2f3f57ef6fd4441f9e01e",
+    "interactive_elements": [
+      {
+        "name": "Report name",
+        "role": "",
+        "tag": "input",
+        "type": "text"
+      },
+      {
+        "name": "Open report",
+        "role": "",
+        "tag": "button",
+        "type": "button"
+      }
+    ],
+    "redactions_count": 0,
+    "sequence": 1,
+    "title": "Local Operations Dashboard",
+    "url": "about:blank",
+    "visible_text": "Operations dashboard\n\nPreview a synthetic local report. No external service is contacted.\n\nReport name\nOpen report\nStatus: awaiting report selection"
+  },
+  {
+    "dom_sha256": "6015e5cf405bc15e66762f83a2e23c884b4f0d4ca3f2f3f57ef6fd4441f9e01e",
+    "interactive_elements": [
+      {
+        "name": "Report name",
+        "role": "",
+        "tag": "input",
+        "type": "text"
+      },
+      {
+        "name": "Open report",
+        "role": "",
+        "tag": "button",
+        "type": "button"
+      }
+    ],
+    "redactions_count": 0,
+    "sequence": 2,
+    "title": "Local Operations Dashboard",
+    "url": "about:blank",
+    "visible_text": "Operations dashboard\n\nPreview a synthetic local report. No external service is contacted.\n\nReport name\nOpen report\nStatus: awaiting report selection"
+  },
+  {
+    "dom_sha256": "47c064301ed12311b3f715d1145d1bba6f19d4427243808a918581bb28b6943c",
+    "interactive_elements": [
+      {
+        "name": "Report name",
+        "role": "",
+        "tag": "input",
+        "type": "text"
+      },
+      {
+        "name": "Open report",
+        "role": "",
+        "tag": "button",
+        "type": "button"
+      }
+    ],
+    "redactions_count": 0,
+    "sequence": 3,
+    "title": "Local Operations Dashboard",
+    "url": "about:blank",
+    "visible_text": "Operations dashboard\n\nPreview a synthetic local report. No external service is contacted.\n\nReport name\nOpen report\nStatus: complete \u2014 Quarterly operations report"
+  }
+]

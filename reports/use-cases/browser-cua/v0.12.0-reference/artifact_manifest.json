@@ -1,0 +1,51 @@
+{
+  "algorithm": "sha256",
+  "artifact_count": 9,
+  "artifacts": [
+    {
+      "path": "actions.json",
+      "sha256": "c4da024e4f2a5409206c8cc923b2fa07a92b573293c0422f5d4d874851f405ec",
+      "size_bytes": 515
+    },
+    {
+      "path": "observations.json",
+      "sha256": "1d8755ceefdce5f67d0cda25d6ebd7caeb4cb730f081950468af512534c3e1cb",
+      "size_bytes": 1989
+    },
+    {
+      "path": "result.json",
+      "sha256": "43ae2d2ebe23adc1b6e183c01ce8f1ffb541488a5ce53ec2b6824981e4a54ebc",
+      "size_bytes": 927
+    },
+    {
+      "path": "runtime.json",
+      "sha256": "7e10cda3fa424b6e0c868a50b87b6b6ca61fe95ef331e28f7eb11d3a78646a16",
+      "size_bytes": 217
+    },
+    {
+      "path": "screenshots/01-initial.png",
+      "sha256": "1bfbdc4c4450ae8296869365e16adf98ae2e5b119636b44c754e1f00cc59aa3f",
+      "size_bytes": 24832
+    },
+    {
+      "path": "screenshots/02-after-action.png",
+      "sha256": "eb106c91e72c13b12677a414780e73cc35677743036ad740e8d7fed061a71e45",
+      "size_bytes": 27121
+    },
+    {
+      "path": "screenshots/03-after-action.png",
+      "sha256": "a54d79df59fd5db8e40f700d4bdbbd579e828da48abec655b20acfd671b14aba",
+      "size_bytes": 28072
+    },
+    {
+      "path": "task.json",
+      "sha256": "18588fc17002c89bcd43d666ecd3fad338e9ab19039238044ec1398bb6319476",
+      "size_bytes": 669
+    },
+    {
+      "path": "trajectory.jsonl",
+      "sha256": "d87c7b9c9d3a2816f6f57d54d425ac6c8ac0bfe5a0804b605114e93d9b8fc2a0",
+      "size_bytes": 1692
+    }
+  ]
+}

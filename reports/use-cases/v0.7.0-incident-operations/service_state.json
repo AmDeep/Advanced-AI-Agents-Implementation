@@ -1,0 +1,10 @@
+{
+  "billing": {
+    "replicas": 2,
+    "status": "healthy"
+  },
+  "checkout": {
+    "replicas": 3,
+    "status": "degraded"
+  }
+}

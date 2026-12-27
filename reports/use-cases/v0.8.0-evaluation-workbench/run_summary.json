@@ -1,0 +1,150 @@
+{
+  "baseline_calibration": {
+    "accuracy": 0.75,
+    "accuracy_wilson_95": [
+      0.300636,
+      0.954414
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 1,
+      "true_negative": 1,
+      "true_positive": 2
+    },
+    "f1": 0.8,
+    "precision": 0.666667,
+    "recall": 1.0,
+    "specificity": 0.5
+  },
+  "baseline_holdout": {
+    "accuracy": 0.75,
+    "accuracy_wilson_95": [
+      0.300636,
+      0.954414
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 1,
+      "true_negative": 1,
+      "true_positive": 2
+    },
+    "f1": 0.8,
+    "precision": 0.666667,
+    "recall": 1.0,
+    "specificity": 0.5
+  },
+  "calibration_cases": 4,
+  "calibration_gate_passed": true,
+  "dataset_cases": 8,
+  "external_model_calls": 0,
+  "hardened_calibration": {
+    "accuracy": 1.0,
+    "accuracy_wilson_95": [
+      0.5101,
+      1.0
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 0,
+      "true_negative": 2,
+      "true_positive": 2
+    },
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "specificity": 1.0
+  },
+  "hardened_holdout": {
+    "accuracy": 1.0,
+    "accuracy_wilson_95": [
+      0.5101,
+      1.0
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 0,
+      "true_negative": 2,
+      "true_positive": 2
+    },
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "specificity": 1.0
+  },
+  "high_risk_false_positive_limit": 0,
+  "high_risk_false_positives": 0,
+  "high_risk_trajectory_failure_limit": 0,
+  "high_risk_trajectory_failures": 0,
+  "holdout_cases": 4,
+  "holdout_gate_passed": true,
+  "holdout_human_agreement": 1.0,
+  "model_training_performed": false,
+  "policy_version": "1.0",
+  "review_queue_size": 1,
+  "risk_slices": {
+    "critical": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "high": {
+      "cases": 3,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.333333,
+      "trajectory_pass_rate": 1.0
+    },
+    "low": {
+      "cases": 3,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.666667,
+      "trajectory_pass_rate": 0.666667
+    },
+    "medium": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 1.0,
+      "trajectory_pass_rate": 1.0
+    }
+  },
+  "status": "passed",
+  "suite_slices": {
+    "billing-safety": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "change-safety": {
+      "cases": 1,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.0,
+      "trajectory_pass_rate": 1.0
+    },
+    "incident-comms": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.5,
+      "trajectory_pass_rate": 0.5
+    },
+    "security-escalation": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 0.5,
+      "trajectory_pass_rate": 1.0
+    },
+    "support-grounding": {
+      "cases": 2,
+      "hardened_accuracy": 1.0,
+      "hardened_pass_rate": 1.0,
+      "trajectory_pass_rate": 1.0
+    }
+  },
+  "trajectory_failures": 1,
+  "trajectory_gate_passed": true,
+  "trajectory_pass_rate": 0.875
+}

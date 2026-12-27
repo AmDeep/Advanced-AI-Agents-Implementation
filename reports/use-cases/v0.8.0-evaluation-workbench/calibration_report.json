@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "accuracy": 0.75,
+    "accuracy_wilson_95": [
+      0.300636,
+      0.954414
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 1,
+      "true_negative": 1,
+      "true_positive": 2
+    },
+    "f1": 0.8,
+    "precision": 0.666667,
+    "recall": 1.0,
+    "specificity": 0.5
+  },
+  "decision": "accept_hardened_grader",
+  "hardened": {
+    "accuracy": 1.0,
+    "accuracy_wilson_95": [
+      0.5101,
+      1.0
+    ],
+    "cases": 4,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 0,
+      "true_negative": 2,
+      "true_positive": 2
+    },
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "specificity": 1.0
+  }
+}
