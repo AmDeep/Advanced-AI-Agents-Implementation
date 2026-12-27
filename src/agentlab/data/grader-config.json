@@ -1,0 +1,11 @@
+{
+  "name": "answer-evidence-keywords-v1",
+  "required_terms": ["check", "verify", "cite"],
+  "threshold": 1.0,
+  "meta_grader_thresholds": {
+    "minimum_accuracy": 0.8,
+    "minimum_precision": 0.9,
+    "minimum_recall": 0.9
+  },
+  "warning": "This lexical grader is intentionally simplistic. It does not understand negation, entailment, source validity, or task-specific correctness."
+}

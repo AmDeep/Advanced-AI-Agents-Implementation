@@ -1,0 +1,33 @@
+services:
+  agentlab-api:
+    build:
+      context: ..
+      dockerfile: Dockerfile.server
+    image: agent-systems-lab-api:0.8.0
+    environment:
+      AGENTLAB_CONTROL_TOKEN: ${AGENTLAB_CONTROL_TOKEN:?Set a high-entropy AGENTLAB_CONTROL_TOKEN in the host environment}
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - agentlab-data:/var/lib/agentlab
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    restart: unless-stopped
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/healthz', timeout=3).read()"
+      interval: 20s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  agentlab-data:
