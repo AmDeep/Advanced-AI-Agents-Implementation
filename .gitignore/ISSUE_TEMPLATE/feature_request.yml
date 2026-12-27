@@ -1,0 +1,23 @@
+name: Feature request
+description: Propose a new agent systems implementation or improvement.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and motivation
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+      description: Include interfaces, assumptions, limits, and security considerations.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Acceptance criteria and evaluation plan
+    validations:
+      required: true

@@ -1,0 +1,133 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+      - name: Install package
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[dev,server]"
+      - name: Compile source, examples, and scripts
+        run: python -m compileall -q src tests examples scripts
+      - name: Unit and integration tests
+        run: python -W error::ResourceWarning -m unittest discover -s tests -v
+      - name: Run all offline demos
+        run: python -m agentlab demo all --output reports/ci_demo_results.json
+      - name: Run all 19 independent topic projects
+        run: |
+          python -m agentlab project-lab all --output-dir reports/ci_topic_projects
+          python scripts/verify_topic_project_artifacts.py reports/ci_topic_projects
+      - name: Run grounded support-desk vertical application
+        run: python -m agentlab use-case support-desk --output-dir reports/ci_support_desk
+      - name: Run incident-operations dry-run application
+        run: python -m agentlab use-case incident-operations --output-dir reports/ci_incident_operations
+      - name: Run calibrated evaluation workbench
+        run: python -m agentlab use-case evaluation-workbench --output-dir reports/ci_evaluation_workbench
+      - name: Test authenticated local control plane
+        run: python -m unittest tests.test_control_plane -v
+      - name: Verify A2A task lifecycle and discovery
+        run: |
+          python -m unittest tests.test_a2a_lifecycle -v
+          python -m agentlab demo a2a --output reports/ci_a2a_demo.json
+      - name: Run invoice end-to-end workflow
+        run: >-
+          python -m agentlab workflow invoice-quality
+          --input examples/projects/invoice-quality/input/invoices.csv
+          --brief examples/projects/invoice-quality/specs/brief.json
+          --output-dir reports/ci_invoice_quality
+      - name: Run software factory example
+        run: python examples/run_factory_project.py
+      - name: Verify positive and negative trajectory fixtures
+        run: python scripts/verify_trajectory_fixtures.py
+      - name: Run all 19 end-to-end topic labs
+        run: python -m agentlab topic-lab all --output-dir reports/ci_topic_labs
+      - name: Verify topic-lab outputs, acceptance and traces
+        run: python scripts/verify_topic_lab_artifacts.py reports/ci_topic_labs
+      - name: Run adversarial grader calibration
+        run: python scripts/run_grader_calibration.py --output reports/ci_grader_calibration.json
+      - name: Run terminal-state environment evaluations
+        run: python scripts/run_environment_evaluation.py --output reports/ci_environment_evaluation.json
+      - name: Check formal model artifact contract (not a TLC run)
+        run: python scripts/check_formal_model_contract.py
+      - name: Verify checked-in reference artifact hashes
+        run: python scripts/verify_artifacts.py reports/end_to_end/reference_run
+      - name: Validate JSON schemas against scenarios and run evidence
+        run: python scripts/validate_topic_lab_schemas.py --runs reports/ci_topic_labs --output reports/ci_schema_validation.json
+      - name: Validate versioned vertical-application policy schemas
+        run: python scripts/validate_policy_schemas.py
+      - name: Verify telemetry sink demo
+        run: python examples/telemetry/telemetry_sink_demo.py --output-dir reports/ci_telemetry
+      - name: Check documentation and fixture contracts
+        run: python scripts/check_repository_contracts.py
+      - name: Check container deployment security contract
+        run: python scripts/check_deployment_contracts.py
+      - name: Scan for credentials
+        run: python scripts/check_secrets.py
+      - name: Upload run evidence
+        if: always() && matrix.python-version == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: agent-systems-lab-ci-evidence
+          path: |
+            reports/ci_demo_results.json
+            reports/ci_a2a_demo.json
+            reports/ci_invoice_quality/
+            reports/ci_topic_labs/
+            reports/ci_topic_projects/
+            reports/ci_support_desk/
+            reports/ci_incident_operations/
+            reports/ci_grader_calibration.json
+            reports/ci_environment_evaluation.json
+            reports/ci_schema_validation.json
+            reports/factory_counter/latest/
+            reports/trajectory_audit_fixtures.json
+          if-no-files-found: warn
+
+  browser-cua:
+    name: Chromium browser-CUA integration (Python 3.12)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install package and browser runtime
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev,cua]"
+          python -m playwright install --with-deps chromium
+      - name: Execute real-browser integration suite
+        run: python -W error::ResourceWarning -m unittest discover -s tests -p "test_browser_cua.py" -v
+      - name: Run successful and deliberately denied browser workflows
+        run: |
+          python scripts/run_browser_cua_reference.py \
+            --success-dir reports/ci_browser_cua/success \
+            --rejection-dir reports/ci_browser_cua/policy-rejection
+          python scripts/verify_browser_cua_artifacts.py \
+            --success reports/ci_browser_cua/success \
+            --rejection reports/ci_browser_cua/policy-rejection
+      - name: Upload browser CUA evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-cua-chromium-evidence
+          path: reports/ci_browser_cua/
+          if-no-files-found: warn
