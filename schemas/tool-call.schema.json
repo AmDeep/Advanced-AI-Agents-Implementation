@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentlab/tool-call.schema.json",
+  "title": "Agent Tool Call",
+  "type": "object",
+  "required": ["tool", "arguments"],
+  "properties": {
+    "tool": {"type": "string", "minLength": 1},
+    "arguments": {"type": "object"},
+    "approval_reference": {"type": ["string", "null"]},
+    "idempotency_key": {"type": ["string", "null"]},
+    "timeout_seconds": {"type": "number", "exclusiveMinimum": 0}
+  },
+  "additionalProperties": false
+}

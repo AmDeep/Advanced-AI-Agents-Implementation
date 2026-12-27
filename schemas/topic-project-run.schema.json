@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/topic-project-run.schema.json",
+  "title": "AgentLab topic project run summary",
+  "type": "object",
+  "required": ["schema_version", "run_id", "project_slug", "workflow_name", "status", "completed_steps", "event_chain", "environment"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "run_id": {"type": "string", "minLength": 1},
+    "project_slug": {"type": "string", "minLength": 1},
+    "workflow_name": {"type": "string", "minLength": 1},
+    "status": {"enum": ["passed", "failed"]},
+    "completed_steps": {"type": "array", "items": {"type": "string"}},
+    "compensated_steps": {"type": "array", "items": {"type": "string"}},
+    "errors": {"type": "object"},
+    "event_chain": {"type": "object", "required": ["valid", "event_count"], "properties": {"valid": {"type": "boolean"}, "event_count": {"type": "integer", "minimum": 0}}},
+    "environment": {"type": "object", "required": ["python", "platform", "execution_mode"]}
+  }
+}

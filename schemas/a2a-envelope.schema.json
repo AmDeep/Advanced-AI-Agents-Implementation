@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentlab/a2a-envelope.schema.json",
+  "title": "Local Agent Message Envelope",
+  "type": "object",
+  "required": ["message_id", "sender", "recipient", "payload"],
+  "properties": {
+    "message_id": {"type": "string", "minLength": 1},
+    "sender": {"type": "string", "minLength": 1},
+    "recipient": {"type": "string", "minLength": 1},
+    "payload": {"type": "object"},
+    "correlation_id": {"type": ["string", "null"]},
+    "trace_id": {"type": ["string", "null"]},
+    "created_at": {"type": "string", "format": "date-time"},
+    "expires_at": {"type": ["string", "null"], "format": "date-time"}
+  },
+  "additionalProperties": false
+}

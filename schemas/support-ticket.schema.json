@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/support-ticket.schema.json",
+  "title": "Support ticket",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["ticket_id", "subject", "body"],
+  "properties": {
+    "ticket_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "subject": {"type": "string", "minLength": 1, "maxLength": 500},
+    "body": {"type": "string", "minLength": 1, "maxLength": 20000},
+    "customer_tier": {"enum": ["standard", "premium", "enterprise"], "default": "standard"},
+    "locale": {"type": "string", "pattern": "^[a-z]{2}(-[A-Z]{2})?$", "default": "en"}
+  }
+}

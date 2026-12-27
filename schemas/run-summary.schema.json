@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentlab/run-summary.schema.json",
+  "title": "Agent Systems Lab Run Summary",
+  "type": "object",
+  "required": ["schema_version", "run_id", "project", "status", "results", "acceptance", "evidence_label"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "run_id": {"type": "string"},
+    "project": {"type": "string"},
+    "status": {"enum": ["passed", "failed", "needs_review"]},
+    "results": {"type": "object"},
+    "acceptance": {"type": "array", "items": {"type": "object"}},
+    "evidence_label": {"type": "string"},
+    "runtime_seconds": {"type": "number", "minimum": 0}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "kind": "deterministic",
+    "model": "agentlab-rule-engine",
+    "timeout_seconds": 30,
+    "max_retries": 2
+  },
+  "budgets": {
+    "max_input_tokens": 12000,
+    "max_output_tokens": 1200,
+    "max_total_tokens": 16000,
+    "max_agent_steps": 24,
+    "max_tool_calls": 32,
+    "max_wall_seconds": 120
+  },
+  "swarm": {
+    "max_workers": 4,
+    "max_agents": 8,
+    "fail_fast": false
+  },
+  "memory": {
+    "backend": "sqlite",
+    "session_scope": "explicit-session-id",
+    "message_delivery": "at-least-once",
+    "lease_seconds": 30,
+    "max_attempts": 5
+  },
+  "tool_policy": {
+    "default": "deny",
+    "allowed_tools": ["profile_csv", "remediate_csv"],
+    "high_risk_requires_approval": true
+  },
+  "evaluation": {
+    "repetitions": 3,
+    "minimum_pass_rate": 0.95,
+    "record_trajectory": true,
+    "record_artifact_hashes": true
+  },
+  "privacy": {
+    "redact_secrets_in_logs": true,
+    "do_not_log_raw_credentials": true,
+    "allow_live_provider_calls_by_default": false
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "provider": {
+    "kind": "groq",
+    "api_key_env": "GROQ_API_KEY",
+    "model_env": "AGENTLAB_GROQ_MODEL",
+    "default_model": "llama-3.3-70b-versatile",
+    "timeout_seconds": 45,
+    "max_retries": 2
+  },
+  "safety": {
+    "send_sensitive_data": false,
+    "tool_calls_enabled": false,
+    "human_approval_for_external_effects": true
+  }
+}

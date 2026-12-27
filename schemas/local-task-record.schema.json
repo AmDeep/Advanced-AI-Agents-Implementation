@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agent-systems-lab:schema:local-task-record.schema.json",
+  "title": "Agent Systems Lab local task record (not the A2A wire Task schema)",
+  "type": "object",
+  "required": ["task_id", "context_id", "state", "input_message", "status_message", "artifacts", "history", "metadata", "revision", "created_at", "updated_at"],
+  "properties": {
+    "task_id": {"type": "string", "minLength": 1},
+    "context_id": {"type": "string", "minLength": 1},
+    "state": {"enum": ["submitted", "working", "input-required", "auth-required", "completed", "failed", "canceled", "rejected"]},
+    "input_message": {"type": "object"},
+    "status_message": {"type": ["string", "null"]},
+    "artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "history": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/statusEvent"}},
+    "metadata": {"type": "object"},
+    "revision": {"type": "integer", "minimum": 0},
+    "created_at": {"type": "number", "minimum": 0},
+    "updated_at": {"type": "number", "minimum": 0}
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object",
+      "required": ["artifact_id", "name", "media_type", "content", "created_at"],
+      "properties": {
+        "artifact_id": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "media_type": {"type": "string", "minLength": 1},
+        "content": {"type": "object"},
+        "created_at": {"type": "number", "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "statusEvent": {
+      "type": "object",
+      "required": ["state", "message", "timestamp"],
+      "properties": {
+        "state": {"enum": ["submitted", "working", "input-required", "auth-required", "completed", "failed", "canceled", "rejected"]},
+        "message": {"type": "string"},
+        "timestamp": {"type": "number", "minimum": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

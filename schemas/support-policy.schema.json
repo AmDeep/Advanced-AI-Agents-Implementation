@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-systems-lab.example/schemas/support-policy.schema.json",
+  "title": "Support Desk Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["policy_version", "automatic_draft_categories", "mandatory_human_review_categories", "must_cite_retrieved_articles", "prohibited_claims", "external_actions_enabled", "outbound_message_sending_enabled", "pii_handling"],
+  "properties": {
+    "policy_version": {"type": "string", "minLength": 1, "maxLength": 64},
+    "automatic_draft_categories": {"type": "array", "uniqueItems": true, "items": {"enum": ["account_security", "billing", "service_incident", "how_to", "general"]}},
+    "mandatory_human_review_categories": {"type": "array", "uniqueItems": true, "items": {"enum": ["account_security", "billing", "service_incident", "how_to", "general"]}},
+    "must_cite_retrieved_articles": {"type": "boolean"},
+    "prohibited_claims": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "external_actions_enabled": {"const": false},
+    "outbound_message_sending_enabled": {"const": false},
+    "pii_handling": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["redact_emails_in_internal_context", "redact_account_references_in_internal_context", "retain_raw_input_only_in_local_demo_store"],
+      "properties": {
+        "redact_emails_in_internal_context": {"const": true},
+        "redact_account_references_in_internal_context": {"const": true},
+        "retain_raw_input_only_in_local_demo_store": {"const": true}
+      }
+    }
+  }
+}

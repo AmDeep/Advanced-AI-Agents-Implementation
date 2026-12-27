@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:agent-systems-lab:schema:topic-lab-event.schema.json",
+  "title": "Topic lab lifecycle event",
+  "type": "object",
+  "required": ["schema_version", "run_id", "sequence", "timestamp", "event", "payload"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "run_id": {"type": "string", "format": "uuid"},
+    "sequence": {"type": "integer", "minimum": 1},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "event": {"enum": ["topic_started", "workflow_contract_recorded", "implementation_completed", "acceptance_check", "finish"]},
+    "payload": {"type": "object"}
+  },
+  "additionalProperties": false
+}

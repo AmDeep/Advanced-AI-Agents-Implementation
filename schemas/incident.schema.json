@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/schemas/incident.schema.json",
+  "title": "Incident observation",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["incident_id", "service", "symptom", "error_rate"],
+  "properties": {
+    "incident_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "service": {"enum": ["checkout", "billing"]},
+    "symptom": {"type": "string", "minLength": 1, "maxLength": 2000},
+    "error_rate": {"type": "number", "minimum": 0, "maximum": 1},
+    "region": {"type": "string", "maxLength": 64},
+    "observed_at": {"type": "string", "format": "date-time"}
+  }
+}

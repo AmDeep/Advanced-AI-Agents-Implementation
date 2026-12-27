@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://agent-systems-lab.example/schemas/incident-approval-policy.schema.json",
+  "title": "Incident Operations Approval Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["policy_version", "allowed_services", "read_tools", "write_tools", "severity_thresholds", "approval_required_for", "max_replicas", "default_execution_mode", "simulated_state_only", "input_file_cannot_grant_approval"],
+  "properties": {
+    "policy_version": {"type": "string", "minLength": 1, "maxLength": 64},
+    "allowed_services": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["checkout", "billing"]}},
+    "read_tools": {"const": ["read_service_health"]},
+    "write_tools": {"const": ["scale_service"]},
+    "severity_thresholds": {
+      "type": "object", "additionalProperties": false, "required": ["high", "critical"],
+      "properties": {"high": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}, "critical": {"type": "number", "exclusiveMinimum": 0, "maximum": 1}}
+    },
+    "approval_required_for": {"type": "array", "uniqueItems": true, "contains": {"const": "critical"}, "items": {"enum": ["high", "critical"]}},
+    "max_replicas": {"type": "integer", "minimum": 1, "maximum": 20},
+    "default_execution_mode": {"const": "dry_run"},
+    "simulated_state_only": {"const": true},
+    "input_file_cannot_grant_approval": {"const": true}
+  }
+}

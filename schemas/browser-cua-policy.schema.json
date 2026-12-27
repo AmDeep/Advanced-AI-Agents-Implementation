@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agent-systems-lab/browser-cua-policy.schema.json",
+  "title": "Browser CUA Policy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["allowed_action_types", "allowed_button_names", "allowed_input_names", "allowed_keys", "max_action_count", "max_visible_text_chars", "max_dom_nodes_reported", "block_all_network_requests", "unique_locator_required"],
+  "properties": {
+    "allowed_action_types": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["click", "fill", "press"]}},
+    "allowed_button_names": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 200}},
+    "allowed_input_names": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1, "maxLength": 200}},
+    "allowed_keys": {"type": "array", "uniqueItems": true, "items": {"enum": ["Enter", "Escape", "Tab"]}},
+    "max_action_count": {"type": "integer", "minimum": 1, "maximum": 20},
+    "max_visible_text_chars": {"type": "integer", "minimum": 100, "maximum": 100000},
+    "max_dom_nodes_reported": {"type": "integer", "minimum": 1, "maximum": 500},
+    "block_all_network_requests": {"const": true},
+    "unique_locator_required": {"type": "boolean"}
+  }
+}

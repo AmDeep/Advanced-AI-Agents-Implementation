@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/agentlab/trajectory-event.schema.json",
+  "title": "AgentLab Trace Event",
+  "description": "Canonical JSONL event envelope emitted by RunRecorder; event-specific data belongs in payload.",
+  "type": "object",
+  "required": [
+    "sequence",
+    "run_id",
+    "event",
+    "timestamp",
+    "payload"
+  ],
+  "properties": {
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event": {
+      "type": "string",
+      "minLength": 1
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}
