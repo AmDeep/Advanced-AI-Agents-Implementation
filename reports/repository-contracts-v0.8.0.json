@@ -1,0 +1,12 @@
+{
+  "markdown_files": 200,
+  "local_links_checked": 507,
+  "json_files": 914,
+  "jsonl_files": 113,
+  "topic_documents": 19,
+  "topic_lab_scenarios": 19,
+  "issues": [
+    "reports/repository-contracts-v0.8.0.json: invalid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "passed": false
+}
