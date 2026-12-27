@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T12",
+  "slug": "software-factories",
+  "title": "Software factories and dark factories",
+  "demo": "software-factory",
+  "provider": "deterministic/offline",
+  "objective": "Turn an approved specification into a multi-file artifact, compile and test it in an isolated workspace, enforce acceptance gates and publish a checksummed build manifest.",
+  "workflow": [
+    "Ingest issue/brief and repository constraints.",
+    "Create plan and dependency-aware task list.",
+    "Generate source, tests and documentation as a patch set.",
+    "Run static checks, formatting, type checks, unit/integration tests and security scans.",
+    "Run acceptance tests against a clean checkout.",
+    "Require a release gate and produce artifact provenance."
+  ],
+  "failure_modes": [
+    "Agents may alter tests to make a patch pass.",
+    "Generated code may leak secrets or include unsafe dependencies.",
+    "A green local run may not reproduce on clean CI."
+  ],
+  "controls": [
+    "Protect test policy and critical files.",
+    "Run in an ephemeral workspace and pin dependencies.",
+    "Require independent review and signed artifacts for production release."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "accepted",
+      "op": "true"
+    },
+    {
+      "path": "compile_ok",
+      "op": "true"
+    },
+    {
+      "path": "execution_ok",
+      "op": "true"
+    }
+  ],
+  "references": [
+    "https://github.com/openhands/software-agent-sdk",
+    "https://github.com/swe-agent/SWE-agent",
+    "https://github.com/OpenHands/benchmarks",
+    "https://openai.com/index/harness-engineering/"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/factory.py",
+    "src/agentlab/pipeline.py"
+  ],
+  "test_files": [
+    "tests/test_factory_project.py",
+    "tests/test_pipeline.py"
+  ],
+  "runtime_boundary": "Generated code runs only inside the declared local validation harness; promotion requires review, dependency checks and isolated execution.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

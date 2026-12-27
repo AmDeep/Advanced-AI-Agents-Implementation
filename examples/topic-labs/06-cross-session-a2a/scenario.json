@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T06",
+  "slug": "cross-session-a2a",
+  "title": "Cross-session coordination and A2A",
+  "demo": "a2a",
+  "provider": "deterministic/offline",
+  "objective": "Discover a local specialist by declared capability, create and persist a correlated task, exercise guarded task lifecycle and artifact handling, and separately verify durable at-least-once message delivery, duplicate rejection, retry and dead-letter semantics.",
+  "workflow": [
+    "Register a versioned local capability descriptor and discover a matching specialist.",
+    "Create a task with a task ID and context ID; persist the request message and metadata.",
+    "Advance the task through submitted and working states using guarded revision checks.",
+    "Attach a typed result artifact with stable identity and conflict-safe duplicate handling.",
+    "Complete the task and reopen the store to verify task, context, history and artifact persistence.",
+    "Send a separate coordination envelope through the leased message queue and reject duplicate identity reuse.",
+    "Acknowledge only after processing; retain retry and dead-letter paths for worker failures or expired leases."
+  ],
+  "failure_modes": [
+    "A local domain-model adapter is not A2A v1.0 wire-protocol conformance.",
+    "Task lifecycle and message delivery are separate state machines; conflating them creates invalid assumptions.",
+    "At-least-once delivery can duplicate side effects after a crash between side effect and acknowledgement.",
+    "Reusing task, message or artifact IDs with different content must fail closed.",
+    "Context IDs correlate work but must not replace tenant identity or authorization boundaries.",
+    "A task in a terminal state cannot be reopened without creating a new task or explicit protocol-level continuation."
+  ],
+  "controls": [
+    "Use a task ID for a unit of work and a context ID for related interactions; do not treat either as authentication.",
+    "Validate capability descriptors and pin protocol versions before connecting to remote agents.",
+    "Keep task-state transitions guarded and revision-aware; persist an append-only status history.",
+    "Attach artifacts only to valid task states and reject conflicting artifact ID reuse.",
+    "Use transactional outbox/inbox patterns or downstream idempotency for external side effects.",
+    "Implement official Agent Cards, Parts/Artifacts, task operations, protocol bindings, streaming, push updates and security when claiming interoperability."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "first_send_accepted",
+      "op": "true"
+    },
+    {
+      "path": "duplicate_rejected",
+      "op": "true"
+    },
+    {
+      "path": "received_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "path": "agent_discovered",
+      "op": "true"
+    },
+    {
+      "path": "task_created",
+      "op": "true"
+    },
+    {
+      "path": "task_final_state",
+      "op": "eq",
+      "value": "completed"
+    },
+    {
+      "path": "artifact_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "path": "context_task_count",
+      "op": "eq",
+      "value": 1
+    },
+    {
+      "path": "task_persisted_after_store_reopen",
+      "op": "true"
+    },
+    {
+      "path": "task_state_history",
+      "op": "len_eq",
+      "value": 3
+    }
+  ],
+  "references": [
+    "https://a2a-protocol.org/v1.0.0/specification",
+    "https://github.com/a2aproject/A2A",
+    "https://modelcontextprotocol.io/specification/2026-07-28/basic"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/a2a.py",
+    "src/agentlab/memory.py",
+    "src/agentlab/orchestration.py"
+  ],
+  "test_files": [
+    "tests/test_a2a_lifecycle.py",
+    "tests/test_memory_reliability.py",
+    "tests/test_memory_orchestration.py"
+  ],
+  "runtime_boundary": "The local SQLite adapter demonstrates capability discovery, task/context/artifact persistence and a separate at-least-once message queue. It is not A2A 1.0 protocol conformance: no official wire bindings, authentication exchange, streaming, push notification, or interop suite is implemented.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json",
+    "local agent descriptor, task lifecycle history, task artifacts, and queue delivery evidence in demo result"
+  ]
+}

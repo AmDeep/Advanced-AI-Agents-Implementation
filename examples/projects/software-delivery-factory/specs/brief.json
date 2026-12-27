@@ -1,0 +1,37 @@
+{
+  "project_id": "riskguard",
+  "display_name": "RiskGuard Assessment Service",
+  "purpose": "A deterministic, dependency-free risk assessment service that validates event records, applies a transparent severity policy, returns an explainable bounded score, and exposes both a Python API and a JSON command-line interface.",
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "statement": "The service adds the configured severity weights and exposes the uncapped total for explanation.",
+      "acceptance_test": "test_severity_weights_are_added"
+    },
+    {
+      "id": "REQ-002",
+      "statement": "The final risk score is capped at 100 while the uncapped total remains available.",
+      "acceptance_test": "test_score_is_capped_at_one_hundred"
+    },
+    {
+      "id": "REQ-003",
+      "statement": "Unknown severity labels are rejected rather than silently assigned a default weight.",
+      "acceptance_test": "test_unknown_severity_is_rejected"
+    },
+    {
+      "id": "REQ-004",
+      "statement": "An empty event stream produces a zero score and the lowest risk band.",
+      "acceptance_test": "test_empty_event_stream_is_zero"
+    },
+    {
+      "id": "REQ-005",
+      "statement": "Duplicate event identifiers within one case are rejected.",
+      "acceptance_test": "test_duplicate_event_ids_are_rejected"
+    },
+    {
+      "id": "REQ-006",
+      "statement": "Classification remains stable at each risk threshold boundary.",
+      "acceptance_test": "test_risk_threshold_boundaries"
+    }
+  ]
+}

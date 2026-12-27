@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "task_id": "local-report-preview-001",
+  "status": "completed",
+  "goal": "Select the quarterly operations report and verify its completion status.",
+  "action_count": 2,
+  "observation_count": 3,
+  "postcondition_passed": true,
+  "runtime": {
+    "browser": "chromium",
+    "context_is_ephemeral": true,
+    "storage_state_counts": {
+      "cookies": 0,
+      "origins": 0
+    },
+    "external_network_enabled": false
+  },
+  "expected_artifacts": [
+    "task.json",
+    "observations.json",
+    "actions.json",
+    "runtime.json",
+    "trajectory.jsonl",
+    "result.json",
+    "artifact_manifest.json",
+    "screenshots/01-initial.png",
+    "screenshots/02-after-action.png",
+    "screenshots/03-after-action.png"
+  ],
+  "evidence_note": "Portable acceptance contract only. Runtime hashes and duration vary by browser and environment."
+}

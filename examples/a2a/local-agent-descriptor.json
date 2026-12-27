@@ -1,0 +1,12 @@
+{
+  "agent_id": "invoice-review-agent",
+  "name": "Invoice Review Agent",
+  "description": "Validates invoice records and emits a QA artifact.",
+  "endpoint": "local://invoice-review-agent",
+  "protocol_version": "study-local-1",
+  "capabilities": ["invoice.validate", "qa.report"],
+  "input_modes": ["text/plain", "application/json"],
+  "output_modes": ["text/plain", "application/json"],
+  "auth_schemes": [],
+  "metadata": {"owner": "portfolio-demo", "trust_tier": "local-fixture"}
+}

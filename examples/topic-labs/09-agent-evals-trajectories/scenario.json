@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T09",
+  "slug": "agent-evals-trajectories",
+  "title": "Agent evaluation and trajectory grading",
+  "demo": "trajectory-grading",
+  "provider": "deterministic/offline",
+  "objective": "Evaluate agent tasks using repeatable cases, structural trajectory checks, exact terminal environment-state assertions, and pass@k reporting rather than relying on final-answer string matching alone.",
+  "workflow": [
+    "Version task instructions, fixtures, category/severity labels and exact success conditions.",
+    "Execute the agent/system and capture tool calls, observations, intermediate state and final state.",
+    "Score final text only for dimensions where text evidence is appropriate.",
+    "Assert terminal environment state and side-effect counts for transactional or tool-using tasks.",
+    "Audit trajectory ordering, tool allowlists, approval decisions, memory writes and completion evidence.",
+    "Repeat trials under a declared sampling protocol and report pass@k, latency and category-level results.",
+    "Keep failure traces and rejected runs in the evidence bundle; do not discard negative examples."
+  ],
+  "failure_modes": [
+    "Final-answer-only metrics hide unsafe trajectories.",
+    "A trace can be structurally valid but semantically wrong.",
+    "Tiny synthetic sets do not support general performance claims."
+  ],
+  "controls": [
+    "Version datasets and scorers.",
+    "Use environment state as ground truth for tool tasks.",
+    "Review sampled failures and publish uncertainty/denominators.",
+    "Compare terminal state in the environment/database, not solely the agent statement.",
+    "Report denominators, uncertainty, pass@k assumptions, category and severity slices.",
+    "Separate calibration tasks from held-out benchmark tasks and pin tool/environment versions."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "trajectory_grade.passed",
+      "op": "true"
+    },
+    {
+      "path": "trajectory_grade.steps",
+      "op": "gte",
+      "value": 2
+    },
+    {
+      "path": "environment_eval.accuracy",
+      "op": "eq",
+      "value": 1.0
+    },
+    {
+      "path": "environment_eval.total",
+      "op": "gte",
+      "value": 2
+    },
+    {
+      "path": "pass_at_2_from_3",
+      "op": "eq",
+      "value": 1.0
+    }
+  ],
+  "references": [
+    "https://inspect.aisi.org.uk/",
+    "https://arxiv.org/abs/2308.03688",
+    "https://arxiv.org/abs/2406.12045",
+    "https://github.com/OpenHands/benchmarks"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/evaluation.py",
+    "src/agentlab/trajectory_audit.py",
+    "src/agentlab/grading.py"
+  ],
+  "test_files": [
+    "tests/test_trajectory_audit.py",
+    "tests/test_deep_grading_and_data_quality.py"
+  ],
+  "runtime_boundary": "The demo combines substring smoke checks, exact fixture-state evaluation and structural trajectory grading. It does not execute tau-bench, Inspect AI, AgentBench or OpenHands benchmark tasks.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

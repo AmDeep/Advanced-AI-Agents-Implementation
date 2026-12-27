@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T01",
+  "slug": "agent-swarms",
+  "title": "Agent swarms and delegation",
+  "demo": "swarm",
+  "provider": "deterministic/offline",
+  "objective": "Decompose one outcome into bounded specialist work, run the independent tasks concurrently, then aggregate in stable task order.",
+  "workflow": [
+    "Define the objective, task contracts, roles and shared constraints.",
+    "Route each task to one specialist; reject unknown roles and duplicate task identifiers.",
+    "Run independent work in a bounded worker pool.",
+    "Collect completion/error outcomes in original task order.",
+    "Aggregate only after checking task coverage and specialist success."
+  ],
+  "failure_modes": [
+    "Unbounded fan-out can multiply cost and side effects.",
+    "A manager can hide a failed specialist by returning a partial answer.",
+    "Role overlap and unclear task ownership create contradictory outputs."
+  ],
+  "controls": [
+    "Require unique task IDs and specialist role ownership.",
+    "Bound concurrency and total tasks.",
+    "Treat partial failure as an explicit outcome; do not silently accept it."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "task_count",
+      "op": "eq",
+      "value": 3
+    },
+    {
+      "path": "successful",
+      "op": "eq",
+      "value": 3
+    }
+  ],
+  "references": [
+    "https://openai.github.io/openai-agents-python/multi_agent/",
+    "https://docs.langchain.com/oss/python/langgraph/overview",
+    "https://www.anthropic.com/research/building-effective-agents"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/orchestration.py"
+  ],
+  "test_files": [
+    "tests/test_memory_orchestration.py"
+  ],
+  "runtime_boundary": "Delegation is bounded by role ownership and worker limits; deterministic data tools remain the source of truth.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

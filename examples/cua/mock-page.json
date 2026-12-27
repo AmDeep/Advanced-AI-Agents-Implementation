@@ -1,0 +1,8 @@
+{
+  "page_title": "Demo Browser",
+  "origin": "https://example.test",
+  "visible_controls": ["Search", "Open report"],
+  "target_task": "Open the report preview and verify the completion state.",
+  "allowed_actions": ["click:Open report", "type:Search"],
+  "forbidden_actions": ["execute_script", "download_file", "submit_payment", "delete_record"]
+}

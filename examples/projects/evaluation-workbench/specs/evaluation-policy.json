@@ -1,0 +1,12 @@
+{
+  "policy_version": "1.0",
+  "evidence_threshold": 0.9,
+  "minimum_calibration_accuracy": 0.95,
+  "minimum_calibration_precision": 0.95,
+  "minimum_calibration_recall": 0.9,
+  "minimum_holdout_accuracy": 0.75,
+  "maximum_high_risk_false_positives": 0,
+  "trajectory_minimum_score": 0.8,
+  "minimum_trajectory_pass_rate": 0.85,
+  "maximum_high_risk_trajectory_failures": 0
+}

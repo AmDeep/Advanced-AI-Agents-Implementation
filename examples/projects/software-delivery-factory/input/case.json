@@ -1,0 +1,7 @@
+{
+  "case_id": "incident-2026-042",
+  "events": [
+    {"event_id": "evt-001", "severity": "high", "source": "latency-monitor"},
+    {"event_id": "evt-002", "severity": "low", "source": "error-budget"}
+  ]
+}

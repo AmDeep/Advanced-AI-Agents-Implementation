@@ -1,0 +1,2 @@
+{"incident_id":"INC-2026-001","service":"checkout","symptom":"Elevated 5xx response rate and failed payment submissions","error_rate":0.24,"region":"ca-central-1","observed_at":"2026-12-26T19:05:00Z"}
+{"incident_id":"INC-2026-002","service":"billing","symptom":"Delayed invoice generation queue","error_rate":0.08,"region":"ca-central-1","observed_at":"2026-12-26T19:10:00Z"}

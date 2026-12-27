@@ -1,0 +1,5 @@
+{"event": "observe", "payload": {"agent": "planner", "observation": "Input has 14 rows and the expected seven columns."}, "run_id": "sample-good-run", "sequence": 1, "timestamp": "2026-12-27T12:00:01Z"}
+{"event": "tool_call", "payload": {"agent": "data-agent", "decision": "allow", "status": "success", "tool_name": "profile_csv"}, "run_id": "sample-good-run", "sequence": 2, "timestamp": "2026-12-27T12:00:02Z"}
+{"event": "handoff", "payload": {"agent": "planner", "message_id": "sample-run:profile:1", "recipient": "remediation-agent", "status": "acknowledged"}, "run_id": "sample-good-run", "sequence": 3, "timestamp": "2026-12-27T12:00:03Z"}
+{"event": "tool_call", "payload": {"agent": "remediation-agent", "decision": "allow", "status": "success", "tool_name": "remediate_csv"}, "run_id": "sample-good-run", "sequence": 4, "timestamp": "2026-12-27T12:00:04Z"}
+{"event": "finish", "payload": {"acceptance_passed": 5, "acceptance_total": 5, "agent": "auditor", "final_answer": "All acceptance checks passed."}, "run_id": "sample-good-run", "sequence": 5, "timestamp": "2026-12-27T12:00:05Z"}

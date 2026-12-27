@@ -1,0 +1,11 @@
+{
+  "allowed_action_types": ["click", "fill"],
+  "allowed_button_names": ["Open report"],
+  "allowed_input_names": ["Report name"],
+  "allowed_keys": [],
+  "max_action_count": 4,
+  "max_visible_text_chars": 12000,
+  "max_dom_nodes_reported": 80,
+  "block_all_network_requests": true,
+  "unique_locator_required": true
+}

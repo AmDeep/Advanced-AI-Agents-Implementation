@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local Operations Dashboard</title>
+  <style>body{font:16px system-ui;margin:3rem auto;max-width:48rem;padding:0 1.5rem;color:#172554}label{display:block;margin:1rem 0 .4rem}input{padding:.6rem;width:20rem;max-width:100%}button{display:block;margin-top:1rem;padding:.65rem 1rem}#report-status{margin-top:1.5rem;padding:1rem;background:#ecfdf5;border:1px solid #86efac;min-height:1.5rem}</style>
+</head>
+<body>
+  <main>
+    <h1>Operations dashboard</h1>
+    <p>Preview a synthetic local report. No external service is contacted.</p>
+    <label for="report-name">Report name</label>
+    <input id="report-name" aria-label="Report name" type="text" value="">
+    <button type="button" aria-label="Open report" id="open-report">Open report</button>
+    <section id="report-status" aria-live="polite">Status: awaiting report selection</section>
+  </main>
+  <script>
+    document.getElementById('open-report').addEventListener('click', () => {
+      const name = document.getElementById('report-name').value.trim();
+      if (!name) {
+        document.getElementById('report-status').textContent = 'Status: report name required';
+        return;
+      }
+      document.getElementById('report-status').textContent = 'Status: complete — ' + name;
+    });
+  </script>
+</body>
+</html>

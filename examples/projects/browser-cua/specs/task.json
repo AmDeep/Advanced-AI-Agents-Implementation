@@ -1,0 +1,12 @@
+{
+  "task_id": "local-report-preview-001",
+  "goal": "Select the quarterly operations report and verify its completion status.",
+  "html_fixture": "report_dashboard.html",
+  "actions": [
+    {"action_id": "action-001", "action_type": "fill", "role": "textbox", "accessible_name": "Report name", "value": "Quarterly operations report"},
+    {"action_id": "action-002", "action_type": "click", "role": "button", "accessible_name": "Open report"}
+  ],
+  "success_text": "Status: complete",
+  "max_actions": 3,
+  "max_steps": 8
+}

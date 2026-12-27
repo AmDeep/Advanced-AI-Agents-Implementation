@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T07",
+  "slug": "agent-sandboxes",
+  "title": "Agent execution sandboxes",
+  "demo": "sandbox",
+  "provider": "deterministic/offline",
+  "objective": "Execute a controlled code sample in a temporary workspace, enforce time/output/resource budgets, test timeout behavior, and document the boundary between a process harness and hardened isolation.",
+  "workflow": [
+    "Create a per-task ephemeral workspace.",
+    "Pass only declared files and environment values.",
+    "Execute in a child process with explicit timeout and output ceilings.",
+    "Capture exit status, stdout/stderr, timeout and resource-limit metadata.",
+    "Destroy the workspace and verify cleanup.",
+    "For untrusted workloads, delegate to a hardened VM/container sandbox with network and syscall policy."
+  ],
+  "failure_modes": [
+    "A subprocess is not a security boundary.",
+    "Network access, inherited credentials or host mounts can expose the host.",
+    "Output flooding and process trees can exhaust resources."
+  ],
+  "controls": [
+    "Use Firecracker microVMs, gVisor or a sandbox service for hostile code.",
+    "Apply egress allowlists, non-root identity, read-only mounts and quotas.",
+    "Test escape, denial-of-service and cleanup scenarios independently."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "normal_run.returncode",
+      "op": "eq",
+      "value": 0
+    },
+    {
+      "path": "timeout_enforced",
+      "op": "true"
+    }
+  ],
+  "references": [
+    "https://gvisor.dev/docs/architecture_guide/intro/",
+    "https://github.com/firecracker-microvm/firecracker/blob/main/docs/design.md",
+    "https://docs.e2b.dev/"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/sandbox.py"
+  ],
+  "test_files": [
+    "tests/test_runtime_sandbox_cua.py"
+  ],
+  "runtime_boundary": "Subprocess controls are best-effort and are not a hostile-code isolation boundary; use hardened microVMs or equivalent isolation for untrusted code.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

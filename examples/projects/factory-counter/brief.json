@@ -1,0 +1,38 @@
+{
+  "name": "Factory-built integer summary utility",
+  "objective": "Build and test a standard-library Python utility that reports count, sum, and arithmetic mean for a non-empty list of integers.",
+  "constraints": [
+    "Python 3.10+",
+    "standard library only",
+    "no network calls",
+    "reject empty input with a clear ValueError"
+  ],
+  "acceptance": [
+    {
+      "description": "The summarize function returns count, total, and mean for integer input.",
+      "criterion_id": "F-AC-01"
+    },
+    {
+      "description": "An empty input raises ValueError with a useful message.",
+      "criterion_id": "F-AC-02"
+    },
+    {
+      "description": "A unit test suite covers normal and invalid input.",
+      "criterion_id": "F-AC-03"
+    },
+    {
+      "description": "All generated Python files compile and all included tests pass.",
+      "criterion_id": "F-AC-04"
+    }
+  ],
+  "out_of_scope": [
+    "persistent storage",
+    "web service",
+    "floating point inputs",
+    "external packages"
+  ],
+  "risk_notes": [
+    "Do not treat a mean as a financial or statistical recommendation.",
+    "Only integer values are accepted by the public function."
+  ]
+}

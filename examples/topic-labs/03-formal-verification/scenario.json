@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T03",
+  "slug": "formal-verification",
+  "title": "Formal verification of agent workflows",
+  "demo": "formal-verification",
+  "provider": "deterministic/offline",
+  "objective": "Represent the workflow as a finite transition system and exhaustively check safety invariants, including a deliberately unsafe variant that must produce a counterexample.",
+  "workflow": [
+    "State the system state, initial state and transition relation.",
+    "Write safety invariants as executable predicates.",
+    "Explore all reachable states within the finite model.",
+    "Fail on the first invariant violation and preserve a counterexample trace.",
+    "Review model assumptions and state-space bounds before interpreting the result."
+  ],
+  "failure_modes": [
+    "An incomplete model omits real transitions.",
+    "A finite check does not prove unbounded or arbitrary program correctness.",
+    "Safety properties are confused with liveness properties."
+  ],
+  "controls": [
+    "Keep the model small and explicit.",
+    "Document assumptions and bounds.",
+    "Use TLC/Apalache/TLAPS or an appropriate verifier for production specifications; do not present Python predicates as TLA+ proof."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "passed",
+      "op": "true"
+    },
+    {
+      "path": "visited_states",
+      "op": "gte",
+      "value": 2
+    },
+    {
+      "path": "counterexample",
+      "op": "null"
+    }
+  ],
+  "references": [
+    "https://lamport.azurewebsites.net/tla/tla.html",
+    "https://apalache-mc.org/docs/apalache/index.html",
+    "https://github.com/tlaplus/Examples",
+    "https://arxiv.org/abs/2605.21434"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/verification.py",
+    "formal/AgentQueue.tla"
+  ],
+  "test_files": [
+    "tests/test_verification_edges.py",
+    "tests/test_verification_grading.py"
+  ],
+  "runtime_boundary": "The Python checker explores a finite transition system. TLC is an optional external tool and is not claimed to have run in bundled validation.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

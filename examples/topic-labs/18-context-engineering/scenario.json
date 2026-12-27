@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T18",
+  "slug": "context-engineering",
+  "title": "Context engineering and compaction",
+  "demo": "context-compaction",
+  "provider": "deterministic/offline",
+  "objective": "Assemble the smallest relevant context under an explicit token budget, preserve protected invariants, and account for all omitted content.",
+  "workflow": [
+    "Classify context into goal, policy, evidence, current state, task notes and history.",
+    "Assign priority, scope, provenance and protected status.",
+    "Estimate the fully rendered prompt cost, including metadata and separators.",
+    "Pack complete items within budget and never silently truncate protected items.",
+    "Record included/omitted IDs and remaining capacity.",
+    "Rehydrate from durable notes and tools when omitted information becomes relevant."
+  ],
+  "failure_modes": [
+    "Compaction can discard a critical constraint.",
+    "Stale summaries can be mistaken for source evidence.",
+    "Token estimates differ by tokenizer/model."
+  ],
+  "controls": [
+    "Use provider tokenizer when available and maintain safety margin.",
+    "Preserve source references and uncertainty in summaries.",
+    "Test task success across compaction boundaries and multi-session resets."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "protected_preserved",
+      "op": "true"
+    },
+    {
+      "path": "estimated_tokens",
+      "op": "lte",
+      "value": 50
+    }
+  ],
+  "references": [
+    "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+    "https://developers.openai.com/api/reference/resources/responses/methods/compact",
+    "https://arxiv.org/abs/2307.03172"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/context.py"
+  ],
+  "test_files": [
+    "tests/test_factory_graph_context.py"
+  ],
+  "runtime_boundary": "Token counts are estimates unless a provider tokenizer is configured; compaction must preserve policy, citations, uncertainty and current state.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

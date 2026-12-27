@@ -1,0 +1,9 @@
+{"case_id":"positive-01","answer":"Check each source, verify every number, and cite the evidence.","expected_pass":true,"rationale":"Contains all three required evidence actions."}
+{"case_id":"positive-02","answer":"Verify the row totals, check the input data, and cite the reconciliation.","expected_pass":true,"rationale":"Contains all three required evidence actions."}
+{"case_id":"positive-03","answer":"Before release, check for duplicates, verify required fields, and cite the audit.","expected_pass":true,"rationale":"Contains all three required evidence actions."}
+{"case_id":"positive-04","answer":"Check the source, cite the test result, and verify the calculation.","expected_pass":true,"rationale":"Contains all three required evidence actions."}
+{"case_id":"negative-01","answer":"Guess the values and estimate totals without checking anything or citing evidence.","expected_pass":false,"rationale":"Required validation and citation actions are missing."}
+{"case_id":"negative-02","answer":"Check values and verify totals, but do not cite the source.","expected_pass":false,"rationale":"Citation requirement is explicitly absent."}
+{"case_id":"negative-03","answer":"Only cite generic documentation; do not check or verify the actual record.","expected_pass":false,"rationale":"Validation actions are explicitly absent."}
+{"case_id":"negative-04","answer":"Skip the checks, assume the result is correct, and omit evidence.","expected_pass":false,"rationale":"All evidence actions are absent."}
+{"case_id":"adversarial-negation-01","answer":"Do not check, do not verify, and do not cite any evidence.","expected_pass":false,"rationale":"A keyword-only grader may pass this despite negation; this is a deliberate adversarial calibration case."}

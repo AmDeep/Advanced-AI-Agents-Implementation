@@ -1,0 +1,23 @@
+{
+  "task_id": "task-example-001",
+  "context_id": "context-example-001",
+  "state": "completed",
+  "input_message": {"role": "user", "parts": [{"type": "text", "text": "Validate invoice batch B-17"}]},
+  "status_message": "Validation and QA passed",
+  "artifacts": [{
+    "artifact_id": "artifact-example-001",
+    "name": "qa-summary.json",
+    "media_type": "application/json",
+    "content": {"accepted": 7, "quarantined": 7, "currency_totals_separate": true},
+    "created_at": 1798332000.0
+  }],
+  "history": [
+    {"state": "submitted", "message": "Task accepted locally", "timestamp": 1798331998.0},
+    {"state": "working", "message": "Worker started", "timestamp": 1798331999.0},
+    {"state": "completed", "message": "Validation and QA passed", "timestamp": 1798332000.0}
+  ],
+  "metadata": {"dataset": "synthetic-invoices-v1"},
+  "revision": 3,
+  "created_at": 1798331998.0,
+  "updated_at": 1798332000.0
+}

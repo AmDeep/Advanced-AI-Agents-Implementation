@@ -1,0 +1,11 @@
+{
+  "policy_version": "1.0",
+  "default_mode": "dry_run",
+  "rules": [
+    {"severity": "critical", "require_human_approval": true, "max_replica_delta": 2},
+    {"severity": "high", "require_human_approval": true, "max_replica_delta": 2},
+    {"severity": "medium", "require_human_approval": false, "max_replica_delta": 0}
+  ],
+  "forbidden_actions": ["delete_database", "disable_authentication", "rotate_customer_credentials"],
+  "notes": ["All state mutations in this reference project are simulated.", "Never execute production remediation solely from an LLM-generated proposal."]
+}

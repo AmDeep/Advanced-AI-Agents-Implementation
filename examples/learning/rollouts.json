@@ -1,0 +1,9 @@
+{
+  "experiment": "synthetic-grpo-action-selection",
+  "evidence_label": "synthetic pedagogical experiment; no neural model training",
+  "actions": ["incorrect", "correct"],
+  "groups": [
+    {"group_id": "g-001", "rollouts": [{"action": "correct", "reward": 1.0, "steps": ["derive", "verify expected result"]}, {"action": "incorrect", "reward": 0.0, "steps": ["guess"]}]},
+    {"group_id": "g-002", "rollouts": [{"action": "correct", "reward": 1.0, "steps": ["check", "compare"]}, {"action": "incorrect", "reward": 0.0, "steps": ["skip validation"]}]}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "policy_version": "1.0",
+  "automatic_draft_categories": ["how_to"],
+  "mandatory_human_review_categories": ["account_security", "billing", "service_incident", "general"],
+  "must_cite_retrieved_articles": true,
+  "prohibited_claims": ["refund issued", "account unlocked", "password changed", "payment reversed", "issue resolved"],
+  "external_actions_enabled": false,
+  "outbound_message_sending_enabled": false,
+  "pii_handling": {
+    "redact_emails_in_internal_context": true,
+    "redact_account_references_in_internal_context": true,
+    "retain_raw_input_only_in_local_demo_store": true
+  }
+}

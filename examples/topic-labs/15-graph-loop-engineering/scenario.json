@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T15",
+  "slug": "graph-loop-engineering",
+  "title": "Graph and loop engineering",
+  "demo": "graph-loops",
+  "provider": "deterministic/offline",
+  "objective": "Model an agent workflow as explicit nodes, guarded edges and bounded feedback loops with measurable termination and error states.",
+  "workflow": [
+    "Define typed workflow state and node responsibilities.",
+    "Connect nodes with explicit guarded edges.",
+    "Use conditional routes for retry, review, escalation and completion.",
+    "Define termination criteria and a maximum step count.",
+    "Trace every node visit and state update.",
+    "Test no-path, node failure, infinite-loop and exhausted-budget cases."
+  ],
+  "failure_modes": [
+    "Cycles can run forever without a stop condition.",
+    "Parallel branches can race on shared state.",
+    "A guard may inspect stale or partial state."
+  ],
+  "controls": [
+    "Use typed state and deterministic reducers.",
+    "Set per-node and whole-run budgets.",
+    "Persist checkpoints before long-running or irreversible work."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "terminated",
+      "op": "true"
+    },
+    {
+      "path": "steps",
+      "op": "lte",
+      "value": 10
+    }
+  ],
+  "references": [
+    "https://docs.langchain.com/oss/python/langgraph/overview",
+    "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "https://docs.temporal.io/design-patterns"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/graph.py"
+  ],
+  "test_files": [
+    "tests/test_factory_graph_context.py"
+  ],
+  "runtime_boundary": "The graph runner bounds cycles and steps; production engines additionally need durable checkpoints, cancellation, concurrency and typed state merges.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

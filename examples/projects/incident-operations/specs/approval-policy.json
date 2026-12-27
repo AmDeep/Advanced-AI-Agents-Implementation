@@ -1,0 +1,12 @@
+{
+  "policy_version": "1.0",
+  "allowed_services": ["checkout", "billing"],
+  "read_tools": ["read_service_health"],
+  "write_tools": ["scale_service"],
+  "severity_thresholds": {"high": 0.1, "critical": 0.2},
+  "approval_required_for": ["high", "critical"],
+  "max_replicas": 20,
+  "default_execution_mode": "dry_run",
+  "simulated_state_only": true,
+  "input_file_cannot_grant_approval": true
+}

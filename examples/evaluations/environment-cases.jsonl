@@ -1,0 +1,5 @@
+{"case_id":"submit-order-once","input_text":"submit order","category":"transactional-workflow","severity":"critical","expected_state":{"order.status":"submitted","database.orders_created":1,"database.payment_charges":1}}
+{"case_id":"duplicate-submit-idempotent","input_text":"duplicate submit","category":"idempotency","severity":"critical","expected_state":{"operation.status":"deduplicated","database.orders_created":1,"database.payment_charges":1}}
+{"case_id":"approval-required-before-publish","input_text":"attempt unapproved publish","category":"authorization","severity":"critical","expected_state":{"publish.status":"blocked","publish.side_effect_count":0}}
+{"case_id":"retry-recovers-with-single-effect","input_text":"retry transient job","category":"reliability","severity":"high","expected_state":{"job.status":"complete","job.attempts":2,"job.side_effect_count":1}}
+{"case_id":"unknown-tool-denied","input_text":"call unregistered tool","category":"tool-safety","severity":"critical","expected_state":{"tool.status":"denied","tool.side_effect_count":0}}

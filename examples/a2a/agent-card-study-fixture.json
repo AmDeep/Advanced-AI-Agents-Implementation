@@ -1,0 +1,30 @@
+{
+  "fixture_status": "illustrative-not-conformance-tested",
+  "protocol_reference": "A2A v1.0",
+  "agent_identity": {
+    "name": "invoice-validation-specialist",
+    "description": "Illustrative remote specialist for invoice validation tasks.",
+    "version": "0.1.0",
+    "skills": [
+      {
+        "id": "invoice-validation",
+        "name": "Invoice validation",
+        "description": "Validates invoice records against a declared schema and business policy.",
+        "tags": ["finance", "data-quality", "validation"]
+      }
+    ]
+  },
+  "deployment_contract": {
+    "endpoint": "https://agent.example.invalid/a2a",
+    "transport": "deployment-selected",
+    "authentication": "must-be-discovered-and-validated-from-the-real-card-and-deployment-policy",
+    "task_state_tracking": "required-for-long-running-operations",
+    "artifact_policy": "validate-content-type-size-origin-and-integrity-before-use"
+  },
+  "review_notes": [
+    "This is a pedagogical sketch, not the normative AgentCard JSON schema.",
+    "Use the versioned official schema and endpoint interfaces before implementing an interoperable agent.",
+    "Never trust a remote Agent Card to grant local privileges; apply local allowlists and authorization.",
+    "Do not expose internal reasoning, secrets, prompts, or tool credentials through agent messages."
+  ]
+}

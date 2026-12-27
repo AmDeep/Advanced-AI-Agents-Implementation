@@ -1,0 +1,9 @@
+{
+  "token_budget": 80,
+  "items": [
+    {"id":"objective","text":"Complete the invoice quality run and produce evidence.","priority":100,"protected":true,"kind":"goal"},
+    {"id":"security-policy","text":"Do not execute unapproved external side effects.","priority":100,"protected":true,"kind":"constraint"},
+    {"id":"latest-evidence","text":"The CSV profile detected duplicated invoice IDs.","priority":90,"protected":false,"kind":"evidence"},
+    {"id":"old-debug-log","text":"Verbose historical trace content is not required for this task.","priority":5,"protected":false,"kind":"history"}
+  ]
+}

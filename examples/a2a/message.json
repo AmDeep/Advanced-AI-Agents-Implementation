@@ -1,0 +1,14 @@
+{
+  "message_id": "example-run:profile:remediation",
+  "sender": "planner-agent",
+  "recipient": "remediation-agent",
+  "correlation_id": "example-run",
+  "trace_id": "trace-example-001",
+  "created_at": "2026-12-27T12:00:00Z",
+  "expires_at": null,
+  "payload": {
+    "task": "remediate-invoice-csv",
+    "input_artifact": "input/invoices.csv",
+    "policy": "keep latest updated_at; quarantine invalid rows"
+  }
+}

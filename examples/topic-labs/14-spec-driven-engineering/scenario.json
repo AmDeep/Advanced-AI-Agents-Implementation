@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T14",
+  "slug": "spec-driven-engineering",
+  "title": "Spec-driven and brief engineering",
+  "demo": "spec-driven",
+  "provider": "deterministic/offline",
+  "objective": "Validate a brief before implementation, convert it into acceptance criteria and ensure vague or incomplete inputs are rejected before work begins.",
+  "workflow": [
+    "Capture outcome, stakeholders, constraints, non-goals, risks and dependencies.",
+    "Make acceptance criteria measurable and uniquely identified.",
+    "Validate completeness and reject ambiguity.",
+    "Derive implementation plan and task breakdown.",
+    "Tie tests and deliverables back to each acceptance criterion.",
+    "Record changes to the brief and re-run affected checks."
+  ],
+  "failure_modes": [
+    "Vague acceptance criteria allow untestable completion claims.",
+    "Scope creep enters as unreviewed assumptions.",
+    "A plan is mistaken for implementation evidence."
+  ],
+  "controls": [
+    "Keep spec, plan, task list and implementation separate.",
+    "Use traceability from requirement to test and artifact.",
+    "Require review for changes to signed-off acceptance criteria."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "valid_brief_errors",
+      "op": "len_eq",
+      "value": 0
+    },
+    {
+      "path": "invalid_brief_errors",
+      "op": "len_gte",
+      "value": 1
+    }
+  ],
+  "references": [
+    "https://github.github.com/spec-kit/",
+    "https://github.com/github/spec-kit",
+    "https://openai.com/index/harness-engineering/"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/specs.py",
+    "src/agentlab/factory.py"
+  ],
+  "test_files": [
+    "tests/test_factory_graph_context.py",
+    "tests/test_factory_project.py"
+  ],
+  "runtime_boundary": "A structured brief is not a complete requirements process; stakeholder approval, change control and traceability remain required.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}

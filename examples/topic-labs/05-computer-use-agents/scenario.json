@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "topic_id": "T05",
+  "slug": "computer-use-agents",
+  "title": "Computer-use agents (CUA)",
+  "demo": "cua",
+  "provider": "deterministic/offline",
+  "objective": "Operate a mock desktop through observe-plan-act-observe, validate every action schema, verify visible postconditions, and stop when a control is absent or the action budget is exhausted.",
+  "workflow": [
+    "Observe the current screen and allowed controls.",
+    "Select an action only from the registered action vocabulary.",
+    "Validate target and arguments before dispatch.",
+    "Apply step and action budgets plus idempotency keys.",
+    "Observe again and verify the requested state transition.",
+    "Stop on unexpected page state, missing control or failed verification."
+  ],
+  "failure_modes": [
+    "Screenshots and page text are untrusted content.",
+    "Blind retries can submit duplicate transactions.",
+    "Model-generated coordinates or targets can escape intended scope."
+  ],
+  "controls": [
+    "Use isolated browser/VM accounts with least privilege.",
+    "Require human approval for sensitive or irreversible side effects.",
+    "Bind the approval to the exact action, target and arguments.",
+    "Keep screenshot, action, observation and verification evidence."
+  ],
+  "acceptance_checks": [
+    {
+      "path": "success",
+      "op": "true"
+    },
+    {
+      "path": "steps_in_trace",
+      "op": "gte",
+      "value": 4
+    },
+    {
+      "path": "final_title",
+      "op": "eq",
+      "value": "Report Preview"
+    }
+  ],
+  "references": [
+    "https://developers.openai.com/api/docs/guides/tools-computer-use",
+    "https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool",
+    "https://arxiv.org/abs/2404.07972"
+  ],
+  "evidence_boundary": "This scenario is a deterministic local reference implementation. It does not claim protocol conformance or research-paper reproduction unless explicitly stated in the topic guide.",
+  "implementation_files": [
+    "src/agentlab/cua.py"
+  ],
+  "test_files": [
+    "tests/test_runtime_sandbox_cua.py"
+  ],
+  "runtime_boundary": "The implementation uses a mock desktop. Real CUA requires a dedicated session, bounded permissions, action-bound approvals and cleanup.",
+  "expected_artifacts": [
+    "scenario.json",
+    "run.json",
+    "workflow.json",
+    "result.json",
+    "acceptance.json",
+    "metrics.json",
+    "events.jsonl",
+    "README.md",
+    "artifact_manifest.json"
+  ]
+}
